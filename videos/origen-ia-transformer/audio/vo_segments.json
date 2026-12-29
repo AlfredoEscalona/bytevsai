@@ -1,0 +1,47 @@
+[
+  {
+    "id": "E-01",
+    "tts": "La IA actual nació en 2017… gracias a un paper para traducir frases.",
+    "sub": "La IA actual nació en 2017… gracias a un paper para traducir frases."
+  },
+  {
+    "id": "E-02",
+    "tts": "Era un artículo científico de ocho investigadores de Google llamado 'Attention Is All You Need'. Querían traducir idiomas mejor y más rápido, y publicaron el estudio y su código para que cualquiera pudiera usarlo.",
+    "sub": "Era un artículo científico de ocho investigadores de Google llamado 'Attention Is All You Need'. Querían traducir idiomas mejor y más rápido, y publicaron el estudio y su código para que cualquiera pudiera usarlo."
+  },
+  {
+    "id": "E-03",
+    "tts": "Antes se usaban erre ene enes: redes neuronales recurrentes. Leían una frase palabra por palabra, pasando un pequeño resumen a la siguiente. Como un teléfono escacharrado: en frases largas se perdía el principio, y no dejaban trabajar a la GPU en paralelo.",
+    "sub": "Antes se usaban RNN: redes neuronales recurrentes. Leían una frase palabra por palabra, pasando un pequeño resumen a la siguiente. Como un teléfono escacharrado: en frases largas se perdía el principio, y no dejaban trabajar a la GPU en paralelo."
+  },
+  {
+    "id": "E-04",
+    "tts": "El Transformer es un tipo de red neuronal diseñado para leer la frase entera de golpe, en vez de hacer fila. Usa self-attention: calcula qué palabras importan para entender a cada otra. Así distingue si 'banco' es de dinero… o del parque.",
+    "sub": "El Transformer es un tipo de red neuronal diseñado para leer la frase entera de golpe, en vez de hacer fila. Usa self-attention: calcula qué palabras importan para entender a cada otra. Así distingue si 'banco' es de dinero… o del parque."
+  },
+  {
+    "id": "E-05",
+    "tts": "Al poder paralelizar, entrenaron con ocho GPUs P cien en tres días y medio y batieron el récord inglés-francés.",
+    "sub": "Al poder paralelizar, entrenaron con ocho GPUs P100 en tres días y medio y batieron el récord inglés-francés."
+  },
+  {
+    "id": "E-06",
+    "tts": "Pero no es magia: comparar cada palabra con todas escala al cuadrado, O de ene cuadrado. Duplicar el texto multiplica el coste por cuatro.",
+    "sub": "Pero no es magia: comparar cada palabra con todas escala al cuadrado, O de n cuadrado. Duplicar el texto multiplica el coste por cuatro."
+  },
+  {
+    "id": "E-07",
+    "tts": "Al ser de código abierto, la industria lo adaptó: BERT para entender texto y ge pe te para generarlo. En dos años, ge pe te pasó de 117 millones de parámetros a 175 mil millones.",
+    "sub": "Al ser de código abierto, la industria lo adaptó: BERT para entender texto y GPT para generarlo. En dos años, GPT pasó de 117 millones de parámetros a 175 mil millones."
+  },
+  {
+    "id": "E-08",
+    "tts": "Faltaba hacerlo útil para conversar: InstructGPT añadió feedback humano para seguir órdenes, y el 30 de noviembre de 2022 salió ChatGPT.",
+    "sub": "Faltaba hacerlo útil para conversar: InstructGPT añadió feedback humano para seguir órdenes, y el 30 de noviembre de 2022 salió ChatGPT."
+  },
+  {
+    "id": "E-09",
+    "tts": "Misma arquitectura de 2017, mucha más escala y alineación. La próxima vez que uses un chat de IA, ya sabes qué hay debajo. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "Misma arquitectura de 2017, mucha más escala y alineación. La próxima vez que uses un chat de IA, ya sabes qué hay debajo. En ByteVsAI la desmontamos paso a paso."
+  }
+]

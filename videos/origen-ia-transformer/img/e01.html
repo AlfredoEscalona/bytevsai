@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  background: #0B0F14; color: #F5F7FA;
+  font-family: "SF Compact Display", "SF Pro Display", -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.bg-grid {
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(circle at 22% 18%, rgba(34,211,238,0.10), transparent 42%),
+    radial-gradient(circle at 82% 72%, rgba(245,158,11,0.09), transparent 44%),
+    linear-gradient(rgba(245,247,250,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,247,250,0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 60px 60px, 60px 60px;
+}
+/* Contenido dentro de zona segura común (brand.md): x 60..920 (860px), y 250..1440 */
+/* Reservamos y 1200..1440 libre para subtítulos .ass */
+.safe {
+  position: absolute;
+  left: 60px; top: 260px; width: 860px; height: 920px;
+  display: flex; flex-direction: column;
+}
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 26px;
+}
+.pill {
+  font-family: "Menlo", monospace; font-size: 24px; font-weight: 700;
+  letter-spacing: 0.08em; padding: 10px 18px; border-radius: 8px;
+  text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px;
+}
+.pill-cyan { color: #22D3EE; background: rgba(34,211,238,0.12); border: 2px solid rgba(34,211,238,0.55); }
+.pill-amber { color: #F59E0B; background: rgba(245,158,11,0.12); border: 2px solid rgba(245,158,11,0.55); }
+.pill-red { color: #EF4444; background: rgba(239,68,68,0.12); border: 2px solid rgba(239,68,68,0.55); }
+.pill-green { color: #22C55E; background: rgba(34,197,94,0.12); border: 2px solid rgba(34,197,94,0.55); }
+.step {
+  font-family: "Menlo", monospace; font-size: 22px; color: rgba(245,247,250,0.55);
+  letter-spacing: 0.06em;
+}
+.h1 {
+  font-size: 68px; font-weight: 800; line-height: 1.06; letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+.h2 {
+  font-size: 46px; font-weight: 700; line-height: 1.12; letter-spacing: -0.015em;
+}
+.muted { color: rgba(245,247,250,0.68); }
+.cyan { color: #22D3EE; }
+.amber { color: #F59E0B; }
+.red { color: #EF4444; }
+.green { color: #22C55E; }
+.mono { font-family: "Menlo", monospace; }
+.card {
+  background: rgba(15, 22, 31, 0.92);
+  border: 2px solid rgba(245,247,250,0.14);
+  border-radius: 20px; padding: 30px;
+}
+.card-cyan { border-color: rgba(34,211,238,0.45); }
+.card-amber { border-color: rgba(245,158,11,0.45); }
+.card-red { border-color: rgba(239,68,68,0.50); }
+.card-green { border-color: rgba(34,197,94,0.45); }
+.term-dots { display: flex; gap: 10px; margin-bottom: 18px; }
+.dot { width: 14px; height: 14px; border-radius: 50%; background: rgba(245,247,250,0.22); }
+.dot.r { background: #EF4444; } .dot.y { background: #F59E0B; } .dot.g { background: #22C55E; }
+.footer-brand {
+  position: absolute; left: 60px; top: 186px; width: 860px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: "Menlo", monospace; font-size: 20px; color: rgba(245,247,250,0.42);
+  letter-spacing: 0.08em;
+}
+</style></head>
+<body><div class="bg-grid"></div>
+<div class="safe">
+      <div class="topbar">
+        <span class="pill pill-amber">2017 → IA ACTUAL</span>
+        <span class="step">01 / 09</span>
+      </div>
+      <div class="h1"><span class="amber">2017:</span> todo empezó<br>con un paper</div>
+      <div class="card card-amber" style="background:#F8FAFC; color:#0F172A; border:3px solid #F59E0B; padding:38px 34px; margin-top:12px;">
+        <div class="mono" style="font-size:21px; color:#991B1B; font-weight:700; margin-bottom:14px;">arXiv:1706.03762 [cs.CL] · 12 Jun 2017</div>
+        <div style="font-size:52px; font-weight:900; line-height:1.08; color:#0B0F14; margin-bottom:20px;">
+          <span style="background:#FDE68A; padding:2px 8px; border-radius:6px;">Attention Is All You Need</span>
+        </div>
+        <div style="font-size:25px; line-height:1.4; color:#334155; font-weight:500;">
+          Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit,<br>
+          Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin
+        </div>
+        <div style="margin-top:26px; padding-top:20px; border-top:2px solid #CBD5E1; font-size:24px; color:#1E293B; line-height:1.38;">
+          <em>“We propose a new simple network architecture,<br>the <strong>Transformer</strong>, based solely on attention mechanisms…”</em>
+        </div>
+      </div>
+      <div style="margin-top:28px; display:flex; gap:16px;">
+        <div class="card" style="flex:1; padding:20px 24px; text-align:center;">
+          <div class="mono amber" style="font-size:36px; font-weight:700;">8</div>
+          <div class="muted" style="font-size:22px; margin-top:4px;">autores</div>
+        </div>
+        <div class="card" style="flex:1; padding:20px 24px; text-align:center;">
+          <div class="mono cyan" style="font-size:36px; font-weight:700;">2017</div>
+          <div class="muted" style="font-size:22px; margin-top:4px;">junio</div>
+        </div>
+        <div class="card" style="flex:1.4; padding:20px 24px; text-align:center;">
+          <div class="mono green" style="font-size:30px; font-weight:700;">EN → DE / FR</div>
+          <div class="muted" style="font-size:22px; margin-top:6px;">traducción</div>
+        </div>
+      </div>
+    </div>
+</body></html>

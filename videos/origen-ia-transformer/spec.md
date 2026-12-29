@@ -1,15 +1,15 @@
 # Especificación — origen-ia-transformer
 
-- Estado del vídeo: planificado (guion aprobado; producción pendiente)
-- Fecha y revisión: 2026-12-29 · r2
-- Petición y alcance autorizado: guion y planificación SDD del primer vídeo (sin producir, exportar ni publicar todavía). Guion aprobado el 2026-12-29.
+- Estado del vídeo: producido (másteres y exports generados y validados el 2026-12-29; pendiente solo la prueba en las apps reales, T-10; no publicado)
+- Fecha y revisión: 2026-12-29 · r3 (producción)
+- Petición y alcance autorizado: guion y planificación SDD del primer vídeo. Guion aprobado el 2026-12-29; producción (voz TTS, gráficos, subtítulos, másteres y exports) autorizada por el usuario al retomar la tarea ese mismo día. Publicación no autorizada.
 - Tema y objetivo observable: explicar el origen de la IA generativa actual desde el algoritmo Transformer (2017) hasta la llegada de ChatGPT (2022), incluyendo qué era el paper original, qué son las RNN, qué es el Transformer (*self-attention* con ejemplo concreto), su ventaja real en GPU, su coste cuadrático (`O(n²)`) y por qué se popularizó al publicarse el estudio y su código en abierto.
 - Audiencia y conocimiento previo: público tech curioso o general con interés en IA, sin necesidad de conocimientos previos de redes neuronales ni álgebra lineal.
 - Mensaje principal: la IA generativa actual descansa en una arquitectura de 2017 (Transformer) combinada con escala (2018–2020) y alineación con feedback humano (2022).
 - Duración objetivo y tolerancia: `~95 s` (`90–105 s`, según ritmo real de locución; `253` palabras = `~101,2 s` a `150 ppm` / `~94,9 s` a `160 ppm`).
 - Idioma, voz y tratamiento del audio: español (neutro/España según locutor), voz en off clara y ágil sin silencios muertos; referencia interna de sonoridad de los skills (`-14 LUFS ±1 LU`, `<= -1 dBTP`).
 - Incluido: guion aprobado (`r2`) por escenas, texto/subtítulos base alineados a la identidad **Terminal Nítido**, tabla de hechos verificados (`F-01` a `F-09`), plan de recursos y tareas SDD.
-- Fuera de alcance: grabación de voz, diseño/renderizado de gráficos finales, exportación MP4 (`outputs/reels/`, `outputs/tiktok/`), publicación en redes y cobertura de arquitecturas posteriores a 2022 (p. ej. modelos de razonamiento, MoE avanzados o variantes *linear attention*).
+- Fuera de alcance: publicación en redes y cobertura de arquitecturas posteriores a 2022 (p. ej. modelos de razonamiento, MoE avanzados o variantes *linear attention*).
 
 ## Hechos y fuentes
 
@@ -28,11 +28,12 @@
 ## Entregables
 
 - **En esta fase (planificación):** `videos/origen-ia-transformer/spec.md`, `plan.md` y `tasks.md`.
-- **En producción (pendiente de autorización):**
-  - Guion de voz final y pista de audio en `videos/origen-ia-transformer/`.
-  - Subtítulos adaptados desde fuente común: `subtitles-reels.ass` y `subtitles-tiktok.ass` (basados en `templates/`).
-  - Másters `master-reels.mp4` y `master-tiktok.mp4` en `videos/origen-ia-transformer/`.
-  - Exports finales: `outputs/reels/origen-ia-transformer-reels.mp4` y `outputs/tiktok/origen-ia-transformer-tiktok.mp4`.
+- **Producción (generada el 2026-12-29):**
+  - Voz TTS y pista de audio: `audio/vo-master.wav` y `audio/timeline.json` (`96,17 s`, `-14,03 LUFS`, `-1,60 dBTP`).
+  - Gráficos de escena: `img/e01.png`–`img/e09.png` (HTML/CSS renderizados con `img/render_scenes.py`).
+  - Subtítulos desde fuente común: `subs/source-cues.json` → `subs/subtitles-reels.ass` y `subs/subtitles-tiktok.ass` (basados en `templates/`).
+  - Másters `master-reels.mp4` y `master-tiktok.mp4`, clips por escena en `clips/` y script `compose_and_export.py`.
+  - Exports finales: `outputs/reels/origen-ia-transformer-reels.mp4` y `outputs/tiktok/origen-ia-transformer-tiktok.mp4` (`96,167 s`, validados; ver [tasks.md](tasks.md)).
 - **Publicación:** fuera del alcance salvo petición explícita.
 
 ## Criterios de aceptación
@@ -50,9 +51,9 @@
 
 | Asunto | Supuesto o dato pendiente | Impacto | ¿Bloquea? | Resolución |
 | --- | --- | --- | --- | --- |
-| Origen de la voz en off | Pendiente decidir si será voz humana grabada o TTS. | Define la tarea de audio y la sincronización de timestamps `.ass`. | No (no bloquea el guion). | Decidir antes de iniciar producción. |
-| Herramienta de gráficos/diagramas | Los diagramas simples (RNN vs Attention, ejemplo `banco`, matriz `n×n`, barras GPT) pueden hacerse como PNG/SVG o vídeo con FFmpeg/HTML. | Afecta al tiempo de producción visual. | No (no bloquea el guion). | Decidir en fase de producción. |
-| Música de fondo | Opcional y muy sutil por debajo de la voz (`-18` a `-24 dB` relativos) o sin música para máxima claridad. | Solo afecta a la mezcla final. | No | Decidir al mezclar audio. |
+| Origen de la voz en off | Resuelto: TTS `edge-tts`, voz `es-ES-AlvaroNeural` a `+12%`, con `WordBoundary` por palabra para sincronizar subtítulos. | Define la tarea de audio y la sincronización de timestamps `.ass`. | No | TTS `+12%` para ritmo ágil (~158 ppm); escucha humana completa pendiente antes de publicar. |
+| Herramienta de gráficos/diagramas | Resuelto: HTML/CSS renderizado a PNG `1080×1920` con `img/render_scenes.py`. | Afecta al tiempo de producción visual. | No | HTML/CSS → PNG; la cabecera del paper es una reconstrucción propia con atribución visible. |
+| Música de fondo | Resuelto: sin música, solo voz, para máxima claridad de locución y subtítulos. | Solo afecta a la mezcla final. | No | Sin pista musical en `vo-master.wav`. |
 
 ## Cambios de alcance
 
@@ -60,4 +61,5 @@
 | --- | --- | --- |
 | 2026-12-29 | Creación inicial (`r1`) — solo guion y planificación SDD (`~46 s`). | `spec.md`, `plan.md`, `tasks.md` |
 | 2026-12-29 | Revisión `r2` — guion ampliado y aprobado por el usuario (`253` palabras, `~95 s @ 160 ppm` / `~101 s @ 150 ppm`) para explicar el paper + código abierto (`F-09`), RNN, Transformer con ejemplo cotidiano y nuevo cierre de ByteVsAI. | `spec.md` (`F-09`, duración, `CA-01`, `CA-03`), `plan.md`, `tasks.md` |
+| 2026-12-29 | Producción `r3` — el usuario autoriza retomar y terminar la producción: voz TTS, gráficos HTML→PNG, subtítulos por `WordBoundary`, másteres y exports validados (`96,167 s`). Publicación sigue fuera de alcance (T-10 en apps reales). | `spec.md` (estado, alcance, entregables, supuestos), `plan.md`, `tasks.md`, `MEMORY.md` |
 

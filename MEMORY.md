@@ -39,12 +39,14 @@
 
 | ID | Tema | Estado | Aprendizajes |
 | :--- | :--- | :--- | :--- |
-| `origen-ia-transformer` | Origen de la IA actual desde el algoritmo Transformer (2017–2022) | planificado (guion `r2` aprobado) | SDD en `videos/origen-ia-transformer/`; 9 hechos verificados (`F-01`–`F-09`, incluido `tensor2tensor` Apache 2.0), guion `253` palabras (`~95 s @ 160 ppm` / `~101 s @ 150 ppm`). Pendiente decidir voz y gráficos. |
+| `origen-ia-transformer` | Origen de la IA actual desde el algoritmo Transformer (2017–2022) | producido (exports validados 2026-12-29; sin publicar, pendiente T-10) | SDD en `videos/origen-ia-transformer/`; 9 hechos verificados (`F-01`–`F-09`). Producción: TTS `edge-tts` (`es-ES-AlvaroNeural +12%`, `96,17 s`, `-14,03 LUFS`, TP máster `-1,60` / export `-1,57 dBTP`), gráficos HTML/CSS→PNG (`img/e01–e09.png`), subtítulos por `WordBoundary` (`subs/`), composición con `compose_and_export.py`. Exports: `outputs/reels/origen-ia-transformer-reels.mp4` y `outputs/tiktok/origen-ia-transformer-tiktok.mp4` (`96,167 s`, H.264 High/BT.709/30 fps/AAC 48 kHz, decodificación OK). Pendiente: escucha humana completa y prueba como borrador en las apps reales; la cabecera del paper es reconstrucción propia, no captura. |
 
 ## Errores conocidos y soluciones aplicadas
 
 - **`libass` `BorderStyle=3` con alpha + cambios de color inline:** genera franjas verticales más oscuras por solapamiento entre spans. **Solución:** usar `OutlineColour` opaco (`&H00140F0B`) en los estilos con caja (`SubtitleBox`, `Hook`, `TechTag`, `AITag`, `Code`) y `Default` con `BorderStyle=1` (`Outline=5, Shadow=2`) cuando se quiera estética limpia sin caja.
 - **Metadatos `BT.709` en `libx264` desde entrada sin etiquetar:** pasar solo `-color_primaries`/`-color_trc`/`-colorspace` deja `color_transfer=unknown` y `color_primaries=unknown`. **Solución:** añadir `out_color_matrix=bt709:out_range=tv` en `scale` y `setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv` en `-vf` junto a los flags de codificación (solo para fuentes SDR; aplicar *tone mapping* previo en HDR).
+- **Pico verdadero tras AAC (`origen-ia-transformer`, 2026-12-29):** un WAV a `TP=-1,0 dBTP` produjo un export con `input_tp=-0,97 dBTP` (incumple `<= -1`). **Solución:** objetivo de mezcla `loudnorm … TP=-1.6` en `assemble_audio.py`; el export quedó en `-1,57 dBTP` con `-14,03 LUFS`. Medir siempre el export final, no solo el máster WAV.
+- **Barra de progreso animada en `compose_and_export.py`:** `drawbox` con `w='…min(t/T,1)'` no evalúa el ancho por fotograma (barra estática), y enmascarar el desbordamiento con un `drawbox` sólido dejaba una costura oscura sobre el degradado. **Solución que funciona:** barra emisora por `overlay` desplazada y máscara con una franja recortada del propio fotograma (`crop=60:6:0:236` + `overlay=0:236`), sin costura.
 
 ## Mantenimiento de configuración — 2026-12-29
 

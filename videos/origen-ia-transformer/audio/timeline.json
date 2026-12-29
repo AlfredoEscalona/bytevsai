@@ -1,0 +1,1401 @@
+{
+  "total_duration": 96.174,
+  "loudness_input_i": "-14.03",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 5.116,
+      "scene_end": 5.336,
+      "duration": 5.016,
+      "sub": "La IA actual nació en 2017… gracias a un paper para traducir frases.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.197,
+          "end": 0.421
+        },
+        {
+          "text": "IA",
+          "start": 0.432,
+          "end": 0.566
+        },
+        {
+          "text": "actual",
+          "start": 0.577,
+          "end": 0.889
+        },
+        {
+          "text": "nació",
+          "start": 0.9,
+          "end": 1.157
+        },
+        {
+          "text": "en",
+          "start": 1.168,
+          "end": 1.235
+        },
+        {
+          "text": "2017",
+          "start": 1.246,
+          "end": 2.084
+        },
+        {
+          "text": "gracias",
+          "start": 2.273,
+          "end": 2.619
+        },
+        {
+          "text": "a",
+          "start": 2.63,
+          "end": 2.664
+        },
+        {
+          "text": "un",
+          "start": 2.675,
+          "end": 2.787
+        },
+        {
+          "text": "paper",
+          "start": 2.798,
+          "end": 3.121
+        },
+        {
+          "text": "para",
+          "start": 3.133,
+          "end": 3.3
+        },
+        {
+          "text": "traducir",
+          "start": 3.311,
+          "end": 3.735
+        },
+        {
+          "text": "frases",
+          "start": 3.746,
+          "end": 4.338
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 5.336,
+      "end": 16.832,
+      "scene_end": 17.052,
+      "duration": 11.496,
+      "sub": "Era un artículo científico de ocho investigadores de Google llamado 'Attention Is All You Need'. Querían traducir idiomas mejor y más rápido, y publicaron el estudio y su código para que cualquiera pudiera usarlo.",
+      "words": [
+        {
+          "text": "Era",
+          "start": 5.436,
+          "end": 5.682
+        },
+        {
+          "text": "un",
+          "start": 5.693,
+          "end": 5.782
+        },
+        {
+          "text": "artículo",
+          "start": 5.793,
+          "end": 6.217
+        },
+        {
+          "text": "científico",
+          "start": 6.228,
+          "end": 6.731
+        },
+        {
+          "text": "de",
+          "start": 6.742,
+          "end": 6.842
+        },
+        {
+          "text": "ocho",
+          "start": 6.853,
+          "end": 7.054
+        },
+        {
+          "text": "investigadores",
+          "start": 7.065,
+          "end": 7.679
+        },
+        {
+          "text": "de",
+          "start": 7.69,
+          "end": 7.757
+        },
+        {
+          "text": "Google",
+          "start": 7.769,
+          "end": 8.014
+        },
+        {
+          "text": "llamado",
+          "start": 8.025,
+          "end": 8.416
+        },
+        {
+          "text": "Attention",
+          "start": 8.595,
+          "end": 9.041
+        },
+        {
+          "text": "Is",
+          "start": 9.052,
+          "end": 9.164
+        },
+        {
+          "text": "All",
+          "start": 9.175,
+          "end": 9.253
+        },
+        {
+          "text": "You",
+          "start": 9.264,
+          "end": 9.376
+        },
+        {
+          "text": "Need",
+          "start": 9.387,
+          "end": 9.655
+        },
+        {
+          "text": "Querían",
+          "start": 10.419,
+          "end": 10.788
+        },
+        {
+          "text": "traducir",
+          "start": 10.799,
+          "end": 11.201
+        },
+        {
+          "text": "idiomas",
+          "start": 11.212,
+          "end": 11.547
+        },
+        {
+          "text": "mejor",
+          "start": 11.558,
+          "end": 11.859
+        },
+        {
+          "text": "y",
+          "start": 11.87,
+          "end": 11.904
+        },
+        {
+          "text": "más",
+          "start": 11.915,
+          "end": 12.071
+        },
+        {
+          "text": "rápido",
+          "start": 12.082,
+          "end": 12.507
+        },
+        {
+          "text": "y",
+          "start": 12.763,
+          "end": 12.919
+        },
+        {
+          "text": "publicaron",
+          "start": 12.931,
+          "end": 13.388
+        },
+        {
+          "text": "el",
+          "start": 13.399,
+          "end": 13.478
+        },
+        {
+          "text": "estudio",
+          "start": 13.489,
+          "end": 13.835
+        },
+        {
+          "text": "y",
+          "start": 13.846,
+          "end": 13.902
+        },
+        {
+          "text": "su",
+          "start": 13.913,
+          "end": 14.024
+        },
+        {
+          "text": "código",
+          "start": 14.036,
+          "end": 14.393
+        },
+        {
+          "text": "para",
+          "start": 14.404,
+          "end": 14.605
+        },
+        {
+          "text": "que",
+          "start": 14.616,
+          "end": 14.728
+        },
+        {
+          "text": "cualquiera",
+          "start": 14.739,
+          "end": 15.14
+        },
+        {
+          "text": "pudiera",
+          "start": 15.152,
+          "end": 15.486
+        },
+        {
+          "text": "usarlo",
+          "start": 15.498,
+          "end": 16.056
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 17.052,
+      "end": 32.652,
+      "scene_end": 32.872,
+      "duration": 15.6,
+      "sub": "Antes se usaban RNN: redes neuronales recurrentes. Leían una frase palabra por palabra, pasando un pequeño resumen a la siguiente. Como un teléfono escacharrado: en frases largas se perdía el principio, y no dejaban trabajar a la GPU en paralelo.",
+      "words": [
+        {
+          "text": "Antes",
+          "start": 17.152,
+          "end": 17.531
+        },
+        {
+          "text": "se",
+          "start": 17.543,
+          "end": 17.632
+        },
+        {
+          "text": "usaban",
+          "start": 17.643,
+          "end": 18.0
+        },
+        {
+          "text": "erre",
+          "start": 18.011,
+          "end": 18.246
+        },
+        {
+          "text": "ene",
+          "start": 18.257,
+          "end": 18.424
+        },
+        {
+          "text": "enes",
+          "start": 18.435,
+          "end": 18.748
+        },
+        {
+          "text": "redes",
+          "start": 18.927,
+          "end": 19.228
+        },
+        {
+          "text": "neuronales",
+          "start": 19.239,
+          "end": 19.708
+        },
+        {
+          "text": "recurrentes",
+          "start": 19.719,
+          "end": 20.467
+        },
+        {
+          "text": "Leían",
+          "start": 21.229,
+          "end": 21.619
+        },
+        {
+          "text": "una",
+          "start": 21.631,
+          "end": 21.787
+        },
+        {
+          "text": "frase",
+          "start": 21.798,
+          "end": 22.077
+        },
+        {
+          "text": "palabra",
+          "start": 22.088,
+          "end": 22.423
+        },
+        {
+          "text": "por",
+          "start": 22.434,
+          "end": 22.579
+        },
+        {
+          "text": "palabra",
+          "start": 22.59,
+          "end": 22.981
+        },
+        {
+          "text": "pasando",
+          "start": 23.171,
+          "end": 23.517
+        },
+        {
+          "text": "un",
+          "start": 23.528,
+          "end": 23.606
+        },
+        {
+          "text": "pequeño",
+          "start": 23.617,
+          "end": 23.918
+        },
+        {
+          "text": "resumen",
+          "start": 23.93,
+          "end": 24.309
+        },
+        {
+          "text": "a",
+          "start": 24.32,
+          "end": 24.343
+        },
+        {
+          "text": "la",
+          "start": 24.354,
+          "end": 24.421
+        },
+        {
+          "text": "siguiente",
+          "start": 24.432,
+          "end": 25.001
+        },
+        {
+          "text": "Como",
+          "start": 25.774,
+          "end": 26.053
+        },
+        {
+          "text": "un",
+          "start": 26.064,
+          "end": 26.176
+        },
+        {
+          "text": "teléfono",
+          "start": 26.187,
+          "end": 26.555
+        },
+        {
+          "text": "escacharrado",
+          "start": 26.566,
+          "end": 27.202
+        },
+        {
+          "text": "en",
+          "start": 27.426,
+          "end": 27.548
+        },
+        {
+          "text": "frases",
+          "start": 27.56,
+          "end": 27.894
+        },
+        {
+          "text": "largas",
+          "start": 27.906,
+          "end": 28.196
+        },
+        {
+          "text": "se",
+          "start": 28.207,
+          "end": 28.296
+        },
+        {
+          "text": "perdía",
+          "start": 28.307,
+          "end": 28.598
+        },
+        {
+          "text": "el",
+          "start": 28.609,
+          "end": 28.664
+        },
+        {
+          "text": "principio",
+          "start": 28.676,
+          "end": 29.234
+        },
+        {
+          "text": "y",
+          "start": 29.521,
+          "end": 29.677
+        },
+        {
+          "text": "no",
+          "start": 29.689,
+          "end": 29.8
+        },
+        {
+          "text": "dejaban",
+          "start": 29.811,
+          "end": 30.18
+        },
+        {
+          "text": "trabajar",
+          "start": 30.191,
+          "end": 30.581
+        },
+        {
+          "text": "a",
+          "start": 30.593,
+          "end": 30.615
+        },
+        {
+          "text": "la",
+          "start": 30.626,
+          "end": 30.727
+        },
+        {
+          "text": "GPU",
+          "start": 30.738,
+          "end": 31.162
+        },
+        {
+          "text": "en",
+          "start": 31.173,
+          "end": 31.262
+        },
+        {
+          "text": "paralelo",
+          "start": 31.273,
+          "end": 31.865
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 32.872,
+      "end": 47.248,
+      "scene_end": 47.468,
+      "duration": 14.376,
+      "sub": "El Transformer es un tipo de red neuronal diseñado para leer la frase entera de golpe, en vez de hacer fila. Usa self-attention: calcula qué palabras importan para entender a cada otra. Así distingue si 'banco' es de dinero… o del parque.",
+      "words": [
+        {
+          "text": "El",
+          "start": 32.969,
+          "end": 33.159
+        },
+        {
+          "text": "Transformer",
+          "start": 33.17,
+          "end": 33.684
+        },
+        {
+          "text": "es",
+          "start": 33.695,
+          "end": 33.818
+        },
+        {
+          "text": "un",
+          "start": 33.829,
+          "end": 33.94
+        },
+        {
+          "text": "tipo",
+          "start": 33.951,
+          "end": 34.152
+        },
+        {
+          "text": "de",
+          "start": 34.164,
+          "end": 34.253
+        },
+        {
+          "text": "red",
+          "start": 34.264,
+          "end": 34.42
+        },
+        {
+          "text": "neuronal",
+          "start": 34.431,
+          "end": 34.8
+        },
+        {
+          "text": "diseñado",
+          "start": 34.811,
+          "end": 35.268
+        },
+        {
+          "text": "para",
+          "start": 35.28,
+          "end": 35.469
+        },
+        {
+          "text": "leer",
+          "start": 35.48,
+          "end": 35.681
+        },
+        {
+          "text": "la",
+          "start": 35.693,
+          "end": 35.793
+        },
+        {
+          "text": "frase",
+          "start": 35.804,
+          "end": 36.072
+        },
+        {
+          "text": "entera",
+          "start": 36.083,
+          "end": 36.329
+        },
+        {
+          "text": "de",
+          "start": 36.34,
+          "end": 36.418
+        },
+        {
+          "text": "golpe",
+          "start": 36.429,
+          "end": 36.786
+        },
+        {
+          "text": "en",
+          "start": 37.021,
+          "end": 37.11
+        },
+        {
+          "text": "vez",
+          "start": 37.121,
+          "end": 37.277
+        },
+        {
+          "text": "de",
+          "start": 37.289,
+          "end": 37.355
+        },
+        {
+          "text": "hacer",
+          "start": 37.367,
+          "end": 37.568
+        },
+        {
+          "text": "fila",
+          "start": 37.579,
+          "end": 38.036
+        },
+        {
+          "text": "Usa",
+          "start": 38.801,
+          "end": 39.08
+        },
+        {
+          "text": "self-attention",
+          "start": 39.091,
+          "end": 39.839
+        },
+        {
+          "text": "calcula",
+          "start": 40.018,
+          "end": 40.352
+        },
+        {
+          "text": "qué",
+          "start": 40.364,
+          "end": 40.464
+        },
+        {
+          "text": "palabras",
+          "start": 40.475,
+          "end": 40.866
+        },
+        {
+          "text": "importan",
+          "start": 40.877,
+          "end": 41.301
+        },
+        {
+          "text": "para",
+          "start": 41.312,
+          "end": 41.468
+        },
+        {
+          "text": "entender",
+          "start": 41.48,
+          "end": 41.826
+        },
+        {
+          "text": "a",
+          "start": 41.837,
+          "end": 41.87
+        },
+        {
+          "text": "cada",
+          "start": 41.881,
+          "end": 42.071
+        },
+        {
+          "text": "otra",
+          "start": 42.082,
+          "end": 42.451
+        },
+        {
+          "text": "Así",
+          "start": 43.223,
+          "end": 43.536
+        },
+        {
+          "text": "distingue",
+          "start": 43.547,
+          "end": 43.971
+        },
+        {
+          "text": "si",
+          "start": 43.982,
+          "end": 44.194
+        },
+        {
+          "text": "banco",
+          "start": 44.462,
+          "end": 44.83
+        },
+        {
+          "text": "es",
+          "start": 45.031,
+          "end": 45.132
+        },
+        {
+          "text": "de",
+          "start": 45.143,
+          "end": 45.21
+        },
+        {
+          "text": "dinero",
+          "start": 45.221,
+          "end": 45.601
+        },
+        {
+          "text": "o",
+          "start": 45.824,
+          "end": 45.846
+        },
+        {
+          "text": "del",
+          "start": 45.857,
+          "end": 45.991
+        },
+        {
+          "text": "parque",
+          "start": 46.002,
+          "end": 46.471
+        }
+      ]
+    },
+    {
+      "id": "E-05",
+      "slug": "e05",
+      "start": 47.468,
+      "end": 54.284,
+      "scene_end": 54.504,
+      "duration": 6.816,
+      "sub": "Al poder paralelizar, entrenaron con ocho GPUs P100 en tres días y medio y batieron el récord inglés-francés.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 47.568,
+          "end": 47.791
+        },
+        {
+          "text": "poder",
+          "start": 47.802,
+          "end": 48.059
+        },
+        {
+          "text": "paralelizar",
+          "start": 48.07,
+          "end": 48.684
+        },
+        {
+          "text": "entrenaron",
+          "start": 48.91,
+          "end": 49.48
+        },
+        {
+          "text": "con",
+          "start": 49.491,
+          "end": 49.636
+        },
+        {
+          "text": "ocho",
+          "start": 49.647,
+          "end": 49.848
+        },
+        {
+          "text": "GPUs",
+          "start": 49.859,
+          "end": 50.451
+        },
+        {
+          "text": "P",
+          "start": 50.462,
+          "end": 50.596
+        },
+        {
+          "text": "cien",
+          "start": 50.607,
+          "end": 50.797
+        },
+        {
+          "text": "en",
+          "start": 50.808,
+          "end": 50.908
+        },
+        {
+          "text": "tres",
+          "start": 50.919,
+          "end": 51.098
+        },
+        {
+          "text": "días",
+          "start": 51.109,
+          "end": 51.366
+        },
+        {
+          "text": "y",
+          "start": 51.377,
+          "end": 51.422
+        },
+        {
+          "text": "medio",
+          "start": 51.433,
+          "end": 51.734
+        },
+        {
+          "text": "y",
+          "start": 51.745,
+          "end": 51.779
+        },
+        {
+          "text": "batieron",
+          "start": 51.79,
+          "end": 52.169
+        },
+        {
+          "text": "el",
+          "start": 52.181,
+          "end": 52.292
+        },
+        {
+          "text": "récord",
+          "start": 52.303,
+          "end": 52.605
+        },
+        {
+          "text": "inglés-francés",
+          "start": 52.616,
+          "end": 53.509
+        }
+      ]
+    },
+    {
+      "id": "E-06",
+      "slug": "e06",
+      "start": 54.504,
+      "end": 63.048,
+      "scene_end": 63.268,
+      "duration": 8.544,
+      "sub": "Pero no es magia: comparar cada palabra con todas escala al cuadrado, O de n cuadrado. Duplicar el texto multiplica el coste por cuatro.",
+      "words": [
+        {
+          "text": "Pero",
+          "start": 54.604,
+          "end": 54.85
+        },
+        {
+          "text": "no",
+          "start": 54.861,
+          "end": 54.972
+        },
+        {
+          "text": "es",
+          "start": 54.983,
+          "end": 55.084
+        },
+        {
+          "text": "magia",
+          "start": 55.095,
+          "end": 55.475
+        },
+        {
+          "text": "comparar",
+          "start": 55.698,
+          "end": 56.088
+        },
+        {
+          "text": "cada",
+          "start": 56.1,
+          "end": 56.289
+        },
+        {
+          "text": "palabra",
+          "start": 56.3,
+          "end": 56.635
+        },
+        {
+          "text": "con",
+          "start": 56.646,
+          "end": 56.814
+        },
+        {
+          "text": "todas",
+          "start": 56.825,
+          "end": 57.082
+        },
+        {
+          "text": "escala",
+          "start": 57.093,
+          "end": 57.416
+        },
+        {
+          "text": "al",
+          "start": 57.428,
+          "end": 57.517
+        },
+        {
+          "text": "cuadrado",
+          "start": 57.528,
+          "end": 57.986
+        },
+        {
+          "text": "O",
+          "start": 58.242,
+          "end": 58.276
+        },
+        {
+          "text": "de",
+          "start": 58.287,
+          "end": 58.399
+        },
+        {
+          "text": "ene",
+          "start": 58.41,
+          "end": 58.555
+        },
+        {
+          "text": "cuadrado",
+          "start": 58.566,
+          "end": 59.135
+        },
+        {
+          "text": "Duplicar",
+          "start": 59.9,
+          "end": 60.391
+        },
+        {
+          "text": "el",
+          "start": 60.402,
+          "end": 60.491
+        },
+        {
+          "text": "texto",
+          "start": 60.503,
+          "end": 60.782
+        },
+        {
+          "text": "multiplica",
+          "start": 60.793,
+          "end": 61.273
+        },
+        {
+          "text": "el",
+          "start": 61.284,
+          "end": 61.362
+        },
+        {
+          "text": "coste",
+          "start": 61.373,
+          "end": 61.641
+        },
+        {
+          "text": "por",
+          "start": 61.652,
+          "end": 61.797
+        },
+        {
+          "text": "cuatro",
+          "start": 61.808,
+          "end": 62.277
+        }
+      ]
+    },
+    {
+      "id": "E-07",
+      "slug": "e07",
+      "start": 63.268,
+      "end": 75.076,
+      "scene_end": 75.296,
+      "duration": 11.808,
+      "sub": "Al ser de código abierto, la industria lo adaptó: BERT para entender texto y GPT para generarlo. En dos años, GPT pasó de 117 millones de parámetros a 175 mil millones.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 63.365,
+          "end": 63.566
+        },
+        {
+          "text": "ser",
+          "start": 63.577,
+          "end": 63.734
+        },
+        {
+          "text": "de",
+          "start": 63.745,
+          "end": 63.823
+        },
+        {
+          "text": "código",
+          "start": 63.834,
+          "end": 64.147
+        },
+        {
+          "text": "abierto",
+          "start": 64.158,
+          "end": 64.548
+        },
+        {
+          "text": "la",
+          "start": 64.794,
+          "end": 64.861
+        },
+        {
+          "text": "industria",
+          "start": 64.872,
+          "end": 65.274
+        },
+        {
+          "text": "lo",
+          "start": 65.285,
+          "end": 65.352
+        },
+        {
+          "text": "adaptó",
+          "start": 65.363,
+          "end": 65.709
+        },
+        {
+          "text": "BERT",
+          "start": 66.01,
+          "end": 66.189
+        },
+        {
+          "text": "para",
+          "start": 66.2,
+          "end": 66.345
+        },
+        {
+          "text": "entender",
+          "start": 66.356,
+          "end": 66.769
+        },
+        {
+          "text": "texto",
+          "start": 66.781,
+          "end": 67.115
+        },
+        {
+          "text": "y",
+          "start": 67.126,
+          "end": 67.171
+        },
+        {
+          "text": "ge",
+          "start": 67.182,
+          "end": 67.339
+        },
+        {
+          "text": "pe",
+          "start": 67.35,
+          "end": 67.472
+        },
+        {
+          "text": "te",
+          "start": 67.484,
+          "end": 67.584
+        },
+        {
+          "text": "para",
+          "start": 67.595,
+          "end": 67.752
+        },
+        {
+          "text": "generarlo",
+          "start": 67.763,
+          "end": 68.388
+        },
+        {
+          "text": "En",
+          "start": 69.152,
+          "end": 69.342
+        },
+        {
+          "text": "dos",
+          "start": 69.353,
+          "end": 69.532
+        },
+        {
+          "text": "años",
+          "start": 69.543,
+          "end": 69.867
+        },
+        {
+          "text": "ge",
+          "start": 70.068,
+          "end": 70.213
+        },
+        {
+          "text": "pe",
+          "start": 70.224,
+          "end": 70.347
+        },
+        {
+          "text": "te",
+          "start": 70.358,
+          "end": 70.447
+        },
+        {
+          "text": "pasó",
+          "start": 70.458,
+          "end": 70.693
+        },
+        {
+          "text": "de",
+          "start": 70.704,
+          "end": 70.804
+        },
+        {
+          "text": "117 millones",
+          "start": 70.815,
+          "end": 71.887
+        },
+        {
+          "text": "de",
+          "start": 71.898,
+          "end": 71.976
+        },
+        {
+          "text": "parámetros",
+          "start": 71.987,
+          "end": 72.478
+        },
+        {
+          "text": "a",
+          "start": 72.489,
+          "end": 72.545
+        },
+        {
+          "text": "175 mil",
+          "start": 72.556,
+          "end": 73.684
+        },
+        {
+          "text": "millones",
+          "start": 73.695,
+          "end": 74.286
+        }
+      ]
+    },
+    {
+      "id": "E-08",
+      "slug": "e08",
+      "start": 75.296,
+      "end": 83.792,
+      "scene_end": 84.012,
+      "duration": 8.496,
+      "sub": "Faltaba hacerlo útil para conversar: InstructGPT añadió feedback humano para seguir órdenes, y el 30 de noviembre de 2022 salió ChatGPT.",
+      "words": [
+        {
+          "text": "Faltaba",
+          "start": 75.393,
+          "end": 75.817
+        },
+        {
+          "text": "hacerlo",
+          "start": 75.829,
+          "end": 76.141
+        },
+        {
+          "text": "útil",
+          "start": 76.152,
+          "end": 76.364
+        },
+        {
+          "text": "para",
+          "start": 76.375,
+          "end": 76.532
+        },
+        {
+          "text": "conversar",
+          "start": 76.543,
+          "end": 77.023
+        },
+        {
+          "text": "InstructGPT",
+          "start": 77.213,
+          "end": 77.938
+        },
+        {
+          "text": "añadió",
+          "start": 77.949,
+          "end": 78.295
+        },
+        {
+          "text": "feedback",
+          "start": 78.306,
+          "end": 78.641
+        },
+        {
+          "text": "humano",
+          "start": 78.652,
+          "end": 78.954
+        },
+        {
+          "text": "para",
+          "start": 78.965,
+          "end": 79.132
+        },
+        {
+          "text": "seguir",
+          "start": 79.143,
+          "end": 79.411
+        },
+        {
+          "text": "órdenes",
+          "start": 79.422,
+          "end": 79.846
+        },
+        {
+          "text": "y",
+          "start": 80.109,
+          "end": 80.243
+        },
+        {
+          "text": "el",
+          "start": 80.254,
+          "end": 80.354
+        },
+        {
+          "text": "30",
+          "start": 80.366,
+          "end": 80.645
+        },
+        {
+          "text": "de",
+          "start": 80.656,
+          "end": 80.734
+        },
+        {
+          "text": "noviembre de 2022",
+          "start": 80.745,
+          "end": 81.995
+        },
+        {
+          "text": "salió",
+          "start": 82.006,
+          "end": 82.263
+        },
+        {
+          "text": "ChatGPT",
+          "start": 82.274,
+          "end": 83.011
+        }
+      ]
+    },
+    {
+      "id": "E-09",
+      "slug": "e09",
+      "start": 84.012,
+      "end": 95.724,
+      "scene_end": 96.174,
+      "duration": 11.712,
+      "sub": "Misma arquitectura de 2017, mucha más escala y alineación. La próxima vez que uses un chat de IA, ya sabes qué hay debajo. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Misma",
+          "start": 84.109,
+          "end": 84.433
+        },
+        {
+          "text": "arquitectura",
+          "start": 84.444,
+          "end": 85.002
+        },
+        {
+          "text": "de",
+          "start": 85.013,
+          "end": 85.103
+        },
+        {
+          "text": "2017",
+          "start": 85.114,
+          "end": 85.962
+        },
+        {
+          "text": "mucha",
+          "start": 86.208,
+          "end": 86.431
+        },
+        {
+          "text": "más",
+          "start": 86.442,
+          "end": 86.62
+        },
+        {
+          "text": "escala",
+          "start": 86.632,
+          "end": 86.944
+        },
+        {
+          "text": "y",
+          "start": 86.955,
+          "end": 87.011
+        },
+        {
+          "text": "alineación",
+          "start": 87.022,
+          "end": 87.658
+        },
+        {
+          "text": "La",
+          "start": 88.423,
+          "end": 88.624
+        },
+        {
+          "text": "próxima",
+          "start": 88.635,
+          "end": 89.003
+        },
+        {
+          "text": "vez",
+          "start": 89.015,
+          "end": 89.204
+        },
+        {
+          "text": "que",
+          "start": 89.216,
+          "end": 89.305
+        },
+        {
+          "text": "uses",
+          "start": 89.316,
+          "end": 89.584
+        },
+        {
+          "text": "un",
+          "start": 89.595,
+          "end": 89.695
+        },
+        {
+          "text": "chat",
+          "start": 89.707,
+          "end": 89.896
+        },
+        {
+          "text": "de",
+          "start": 89.908,
+          "end": 89.997
+        },
+        {
+          "text": "IA",
+          "start": 90.008,
+          "end": 90.254
+        },
+        {
+          "text": "ya",
+          "start": 90.566,
+          "end": 90.7
+        },
+        {
+          "text": "sabes",
+          "start": 90.711,
+          "end": 91.035
+        },
+        {
+          "text": "qué",
+          "start": 91.046,
+          "end": 91.146
+        },
+        {
+          "text": "hay",
+          "start": 91.158,
+          "end": 91.258
+        },
+        {
+          "text": "debajo",
+          "start": 91.269,
+          "end": 91.816
+        },
+        {
+          "text": "En",
+          "start": 92.586,
+          "end": 92.776
+        },
+        {
+          "text": "Byte",
+          "start": 92.787,
+          "end": 92.966
+        },
+        {
+          "text": "Versus",
+          "start": 92.977,
+          "end": 93.345
+        },
+        {
+          "text": "A",
+          "start": 93.356,
+          "end": 93.401
+        },
+        {
+          "text": "I",
+          "start": 93.412,
+          "end": 93.446
+        },
+        {
+          "text": "la",
+          "start": 93.457,
+          "end": 93.535
+        },
+        {
+          "text": "desmontamos",
+          "start": 93.546,
+          "end": 94.126
+        },
+        {
+          "text": "paso",
+          "start": 94.137,
+          "end": 94.394
+        },
+        {
+          "text": "a",
+          "start": 94.405,
+          "end": 94.439
+        },
+        {
+          "text": "paso",
+          "start": 94.45,
+          "end": 94.952
+        }
+      ]
+    }
+  ]
+}

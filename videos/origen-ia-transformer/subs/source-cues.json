@@ -1,0 +1,266 @@
+[
+  {
+    "scene": "E-01",
+    "start": 0.197,
+    "end": 2.204,
+    "text": "La {\\c&H000B9EF5&}IA actual{\\c&H00FAF7F5&} nació en {\\c&H000B9EF5&}2017{\\c&H00FAF7F5&}…"
+  },
+  {
+    "scene": "E-01",
+    "start": 2.273,
+    "end": 4.458,
+    "text": "gracias a un paper para traducir frases."
+  },
+  {
+    "scene": "E-02",
+    "start": 5.436,
+    "end": 8.005,
+    "text": "Era un artículo científico\\Nde 8 investigadores de Google"
+  },
+  {
+    "scene": "E-02",
+    "start": 8.025,
+    "end": 9.775,
+    "text": "llamado {\\c&H000B9EF5&}'Attention Is All You Need'{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-02",
+    "start": 10.419,
+    "end": 12.627,
+    "text": "Querían traducir idiomas mejor y más rápido,"
+  },
+  {
+    "scene": "E-02",
+    "start": 12.763,
+    "end": 14.384,
+    "text": "y publicaron el estudio y su {\\c&H005EC522&}código{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-02",
+    "start": 14.404,
+    "end": 16.176,
+    "text": "para que cualquiera pudiera usarlo."
+  },
+  {
+    "scene": "E-03",
+    "start": 17.152,
+    "end": 18.868,
+    "text": "Antes se usaban {\\c&H00EED322&}RNN{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-03",
+    "start": 18.927,
+    "end": 20.587,
+    "text": "{\\c&H00EED322&}redes neuronales recurrentes{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 21.229,
+    "end": 23.101,
+    "text": "Leían una frase palabra por palabra,"
+  },
+  {
+    "scene": "E-03",
+    "start": 23.171,
+    "end": 25.121,
+    "text": "pasando un pequeño resumen\\Na la siguiente."
+  },
+  {
+    "scene": "E-03",
+    "start": 25.774,
+    "end": 27.322,
+    "text": "Como un teléfono escacharrado:"
+  },
+  {
+    "scene": "E-03",
+    "start": 27.426,
+    "end": 29.354,
+    "text": "en frases largas se {\\c&H004444EF&}perdía el principio{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-03",
+    "start": 29.521,
+    "end": 31.985,
+    "text": "y no dejaban trabajar a la {\\c&H00EED322&}GPU en paralelo{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 32.969,
+    "end": 34.791,
+    "text": "El {\\c&H000B9EF5&}Transformer{\\c&H00FAF7F5&} es un tipo de red neuronal"
+  },
+  {
+    "scene": "E-04",
+    "start": 34.811,
+    "end": 36.906,
+    "text": "diseñado para leer la frase\\Nentera de golpe,"
+  },
+  {
+    "scene": "E-04",
+    "start": 37.021,
+    "end": 38.156,
+    "text": "en vez de hacer fila."
+  },
+  {
+    "scene": "E-04",
+    "start": 38.801,
+    "end": 39.959,
+    "text": "Usa {\\c&H000B9EF5&}self-attention{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-04",
+    "start": 40.018,
+    "end": 42.571,
+    "text": "calcula qué palabras importan\\Npara entender a cada otra."
+  },
+  {
+    "scene": "E-04",
+    "start": 43.223,
+    "end": 45.721,
+    "text": "Así distingue si {\\c&H000B9EF5&}'banco'{\\c&H00FAF7F5&} es de dinero…"
+  },
+  {
+    "scene": "E-04",
+    "start": 45.824,
+    "end": 46.591,
+    "text": "o del {\\c&H00EED322&}parque{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-05",
+    "start": 47.568,
+    "end": 48.804,
+    "text": "Al poder {\\c&H005EC522&}paralelizar{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-05",
+    "start": 48.91,
+    "end": 50.788,
+    "text": "entrenaron con {\\c&H000B9EF5&}8 GPUs P100{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-05",
+    "start": 50.808,
+    "end": 51.725,
+    "text": "en tres días y medio"
+  },
+  {
+    "scene": "E-05",
+    "start": 51.745,
+    "end": 53.629,
+    "text": "y batieron el {\\c&H005EC522&}récord inglés-francés{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-06",
+    "start": 54.604,
+    "end": 55.595,
+    "text": "Pero no es magia:"
+  },
+  {
+    "scene": "E-06",
+    "start": 55.698,
+    "end": 58.106,
+    "text": "comparar cada palabra con todas\\Nescala al {\\c&H004444EF&}cuadrado{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-06",
+    "start": 58.242,
+    "end": 59.255,
+    "text": "{\\c&H004444EF&}O(n²){\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-06",
+    "start": 59.9,
+    "end": 62.397,
+    "text": "Duplicar el texto multiplica\\Nel coste {\\c&H004444EF&}por cuatro{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-07",
+    "start": 63.365,
+    "end": 64.668,
+    "text": "Al ser de {\\c&H005EC522&}código abierto{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-07",
+    "start": 64.794,
+    "end": 65.829,
+    "text": "la industria lo adaptó:"
+  },
+  {
+    "scene": "E-07",
+    "start": 66.01,
+    "end": 67.106,
+    "text": "{\\c&H00EED322&}BERT{\\c&H00FAF7F5&} para entender texto"
+  },
+  {
+    "scene": "E-07",
+    "start": 67.126,
+    "end": 68.508,
+    "text": "y {\\c&H000B9EF5&}GPT{\\c&H00FAF7F5&} para generarlo."
+  },
+  {
+    "scene": "E-07",
+    "start": 69.152,
+    "end": 69.987,
+    "text": "En dos años,"
+  },
+  {
+    "scene": "E-07",
+    "start": 70.068,
+    "end": 72.469,
+    "text": "{\\c&H000B9EF5&}GPT{\\c&H00FAF7F5&} pasó de {\\c&H00EED322&}117M de parámetros{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-07",
+    "start": 72.489,
+    "end": 74.406,
+    "text": "a {\\c&H005EC522&}175.000 millones{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-08",
+    "start": 75.393,
+    "end": 77.143,
+    "text": "Faltaba hacerlo útil para conversar:"
+  },
+  {
+    "scene": "E-08",
+    "start": 77.213,
+    "end": 79.966,
+    "text": "{\\c&H000B9EF5&}InstructGPT{\\c&H00FAF7F5&} añadió feedback humano\\Npara seguir órdenes,"
+  },
+  {
+    "scene": "E-08",
+    "start": 80.109,
+    "end": 83.131,
+    "text": "y el 30 de noviembre de 2022\\Nsalió {\\c&H005EC522&}ChatGPT{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-09",
+    "start": 84.109,
+    "end": 86.082,
+    "text": "Misma arquitectura de 2017,"
+  },
+  {
+    "scene": "E-09",
+    "start": 86.208,
+    "end": 87.778,
+    "text": "mucha más {\\c&H000B9EF5&}escala y alineación{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-09",
+    "start": 88.423,
+    "end": 90.374,
+    "text": "La próxima vez que uses\\Nun chat de IA,"
+  },
+  {
+    "scene": "E-09",
+    "start": 90.566,
+    "end": 91.936,
+    "text": "ya sabes qué hay debajo."
+  },
+  {
+    "scene": "E-09",
+    "start": 92.586,
+    "end": 95.302,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&} la desmontamos\\Npaso a paso."
+  }
+]

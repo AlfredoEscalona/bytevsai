@@ -1,0 +1,212 @@
+[
+  {
+    "text": "El",
+    "start": 0.097,
+    "end": 0.287
+  },
+  {
+    "text": "Transformer",
+    "start": 0.298,
+    "end": 0.812
+  },
+  {
+    "text": "es",
+    "start": 0.823,
+    "end": 0.946
+  },
+  {
+    "text": "un",
+    "start": 0.957,
+    "end": 1.068
+  },
+  {
+    "text": "tipo",
+    "start": 1.079,
+    "end": 1.28
+  },
+  {
+    "text": "de",
+    "start": 1.292,
+    "end": 1.381
+  },
+  {
+    "text": "red",
+    "start": 1.392,
+    "end": 1.548
+  },
+  {
+    "text": "neuronal",
+    "start": 1.559,
+    "end": 1.928
+  },
+  {
+    "text": "diseñado",
+    "start": 1.939,
+    "end": 2.396
+  },
+  {
+    "text": "para",
+    "start": 2.408,
+    "end": 2.597
+  },
+  {
+    "text": "leer",
+    "start": 2.608,
+    "end": 2.809
+  },
+  {
+    "text": "la",
+    "start": 2.821,
+    "end": 2.921
+  },
+  {
+    "text": "frase",
+    "start": 2.932,
+    "end": 3.2
+  },
+  {
+    "text": "entera",
+    "start": 3.211,
+    "end": 3.457
+  },
+  {
+    "text": "de",
+    "start": 3.468,
+    "end": 3.546
+  },
+  {
+    "text": "golpe",
+    "start": 3.557,
+    "end": 3.914
+  },
+  {
+    "text": "en",
+    "start": 4.149,
+    "end": 4.238
+  },
+  {
+    "text": "vez",
+    "start": 4.249,
+    "end": 4.405
+  },
+  {
+    "text": "de",
+    "start": 4.417,
+    "end": 4.483
+  },
+  {
+    "text": "hacer",
+    "start": 4.495,
+    "end": 4.696
+  },
+  {
+    "text": "fila",
+    "start": 4.707,
+    "end": 5.164
+  },
+  {
+    "text": "Usa",
+    "start": 5.929,
+    "end": 6.208
+  },
+  {
+    "text": "self-attention",
+    "start": 6.219,
+    "end": 6.967
+  },
+  {
+    "text": "calcula",
+    "start": 7.146,
+    "end": 7.48
+  },
+  {
+    "text": "qué",
+    "start": 7.492,
+    "end": 7.592
+  },
+  {
+    "text": "palabras",
+    "start": 7.603,
+    "end": 7.994
+  },
+  {
+    "text": "importan",
+    "start": 8.005,
+    "end": 8.429
+  },
+  {
+    "text": "para",
+    "start": 8.44,
+    "end": 8.596
+  },
+  {
+    "text": "entender",
+    "start": 8.608,
+    "end": 8.954
+  },
+  {
+    "text": "a",
+    "start": 8.965,
+    "end": 8.998
+  },
+  {
+    "text": "cada",
+    "start": 9.009,
+    "end": 9.199
+  },
+  {
+    "text": "otra",
+    "start": 9.21,
+    "end": 9.579
+  },
+  {
+    "text": "Así",
+    "start": 10.351,
+    "end": 10.664
+  },
+  {
+    "text": "distingue",
+    "start": 10.675,
+    "end": 11.099
+  },
+  {
+    "text": "si",
+    "start": 11.11,
+    "end": 11.322
+  },
+  {
+    "text": "banco",
+    "start": 11.59,
+    "end": 11.958
+  },
+  {
+    "text": "es",
+    "start": 12.159,
+    "end": 12.26
+  },
+  {
+    "text": "de",
+    "start": 12.271,
+    "end": 12.338
+  },
+  {
+    "text": "dinero",
+    "start": 12.349,
+    "end": 12.729
+  },
+  {
+    "text": "o",
+    "start": 12.952,
+    "end": 12.974
+  },
+  {
+    "text": "del",
+    "start": 12.985,
+    "end": 13.119
+  },
+  {
+    "text": "parque",
+    "start": 13.13,
+    "end": 13.599
+  }
+]

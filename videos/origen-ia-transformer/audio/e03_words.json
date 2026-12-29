@@ -1,0 +1,212 @@
+[
+  {
+    "text": "Antes",
+    "start": 0.1,
+    "end": 0.479
+  },
+  {
+    "text": "se",
+    "start": 0.491,
+    "end": 0.58
+  },
+  {
+    "text": "usaban",
+    "start": 0.591,
+    "end": 0.948
+  },
+  {
+    "text": "erre",
+    "start": 0.959,
+    "end": 1.194
+  },
+  {
+    "text": "ene",
+    "start": 1.205,
+    "end": 1.372
+  },
+  {
+    "text": "enes",
+    "start": 1.383,
+    "end": 1.696
+  },
+  {
+    "text": "redes",
+    "start": 1.875,
+    "end": 2.176
+  },
+  {
+    "text": "neuronales",
+    "start": 2.187,
+    "end": 2.656
+  },
+  {
+    "text": "recurrentes",
+    "start": 2.667,
+    "end": 3.415
+  },
+  {
+    "text": "Leían",
+    "start": 4.177,
+    "end": 4.567
+  },
+  {
+    "text": "una",
+    "start": 4.579,
+    "end": 4.735
+  },
+  {
+    "text": "frase",
+    "start": 4.746,
+    "end": 5.025
+  },
+  {
+    "text": "palabra",
+    "start": 5.036,
+    "end": 5.371
+  },
+  {
+    "text": "por",
+    "start": 5.382,
+    "end": 5.527
+  },
+  {
+    "text": "palabra",
+    "start": 5.538,
+    "end": 5.929
+  },
+  {
+    "text": "pasando",
+    "start": 6.119,
+    "end": 6.465
+  },
+  {
+    "text": "un",
+    "start": 6.476,
+    "end": 6.554
+  },
+  {
+    "text": "pequeño",
+    "start": 6.565,
+    "end": 6.866
+  },
+  {
+    "text": "resumen",
+    "start": 6.878,
+    "end": 7.257
+  },
+  {
+    "text": "a",
+    "start": 7.268,
+    "end": 7.291
+  },
+  {
+    "text": "la",
+    "start": 7.302,
+    "end": 7.369
+  },
+  {
+    "text": "siguiente",
+    "start": 7.38,
+    "end": 7.949
+  },
+  {
+    "text": "Como",
+    "start": 8.722,
+    "end": 9.001
+  },
+  {
+    "text": "un",
+    "start": 9.012,
+    "end": 9.124
+  },
+  {
+    "text": "teléfono",
+    "start": 9.135,
+    "end": 9.503
+  },
+  {
+    "text": "escacharrado",
+    "start": 9.514,
+    "end": 10.15
+  },
+  {
+    "text": "en",
+    "start": 10.374,
+    "end": 10.496
+  },
+  {
+    "text": "frases",
+    "start": 10.508,
+    "end": 10.842
+  },
+  {
+    "text": "largas",
+    "start": 10.854,
+    "end": 11.144
+  },
+  {
+    "text": "se",
+    "start": 11.155,
+    "end": 11.244
+  },
+  {
+    "text": "perdía",
+    "start": 11.255,
+    "end": 11.546
+  },
+  {
+    "text": "el",
+    "start": 11.557,
+    "end": 11.612
+  },
+  {
+    "text": "principio",
+    "start": 11.624,
+    "end": 12.182
+  },
+  {
+    "text": "y",
+    "start": 12.469,
+    "end": 12.625
+  },
+  {
+    "text": "no",
+    "start": 12.637,
+    "end": 12.748
+  },
+  {
+    "text": "dejaban",
+    "start": 12.759,
+    "end": 13.128
+  },
+  {
+    "text": "trabajar",
+    "start": 13.139,
+    "end": 13.529
+  },
+  {
+    "text": "a",
+    "start": 13.541,
+    "end": 13.563
+  },
+  {
+    "text": "la",
+    "start": 13.574,
+    "end": 13.675
+  },
+  {
+    "text": "GPU",
+    "start": 13.686,
+    "end": 14.11
+  },
+  {
+    "text": "en",
+    "start": 14.121,
+    "end": 14.21
+  },
+  {
+    "text": "paralelo",
+    "start": 14.221,
+    "end": 14.813
+  }
+]

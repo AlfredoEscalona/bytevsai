@@ -1,6 +1,6 @@
 # Plan de producción — origen-ia-transformer
 
-- Revisión de especificación utilizada: [spec.md](spec.md) (`r2`, 2026-12-29 — guion aprobado)
+- Revisión de especificación utilizada: [spec.md](spec.md) (`r3`, 2026-12-29 — producción ejecutada)
 - Enfoque narrativo y demostración: arco **Tech vs IA** didáctico y directo, con evidencia documental real (`arXiv:1706.03762` + `tensorflow/tensor2tensor`), explicación clara de **RNN** y **Transformer** (*self-attention* con ejemplo visual `"banco"`), comparativa técnica real en GPU, honestidad ante el límite (`O(n²)`) y línea temporal verificable hasta ChatGPT.
 - Decisiones visuales específicas del vídeo:
   - Estética **Terminal Nítido** (paleta y tipografía consolidadas en `MEMORY.md`): `SF Compact Display` + `Menlo`, fondo `#0B0F14`, acento **Tech / previo** `#22D3EE` (RNN, datos base), acento **IA / Transformer** `#F59E0B` (Self-Attention, hitos GPT/ChatGPT), límite/coste `#EF4444` (`O(n²)`), mejora/récord `#22C55E` (`41.8 BLEU`).
@@ -31,14 +31,14 @@
 
 | Recurso | Ruta o fuente | Disponible / pendiente | Procedencia y permiso de uso | Derivado previsto |
 | --- | --- | --- | --- | --- |
-| Encabezado `arXiv:1706.03762` | https://arxiv.org/abs/1706.03762 | Pendiente (captura) | Paper público en arXiv (cita informativa con atribución visible). | `videos/origen-ia-transformer/img/arxiv-header.png` |
-| Referencia `tensorflow/tensor2tensor` | https://github.com/tensorflow/tensor2tensor | Pendiente (captura/ficha) | Repositorio público Apache 2.0. | `videos/origen-ia-transformer/img/t2t-ref.png` |
-| Diagrama RNN + GPU (`E-03`) | Gráfico propio (HTML/CSS o SVG → PNG/vídeo) | Pendiente | Producción propia ByteVsAI. | `videos/origen-ia-transformer/clips/` |
-| Ejemplo *self-attention* `"banco"` (`E-04`) | Gráfico propio | Pendiente | Producción propia ByteVsAI. | `videos/origen-ia-transformer/clips/` |
-| Ficha benchmarks + matriz `O(n²)` (`E-05`, `E-06`) | Reconstrucción propia desde `arXiv:1706.03762` | Pendiente | Datos públicos del paper; gráfico propio. | `videos/origen-ia-transformer/clips/` |
-| Gráfica de escala GPT-1/2/3 y línea temporal `2018–2022` (`E-07`, `E-08`) | Gráfico propio desde `F-05`–`F-08` | Pendiente | Producción propia ByteVsAI. | `videos/origen-ia-transformer/clips/` |
-| Pista de voz en off | Grabación propia o TTS | Pendiente | Definir origen y licencia si se usa TTS. | `videos/origen-ia-transformer/audio/vo-master.wav` |
-| Plantillas de subtítulos | `templates/subtitles-reels.ass`, `templates/subtitles-tiktok.ass` | Disponible | Proyecto ByteVsAI. | `subtitles-reels.ass`, `subtitles-tiktok.ass` |
+| Encabezado `arXiv:1706.03762` | https://arxiv.org/abs/1706.03762 | Disponible (reconstrucción propia con atribución visible, no captura) | Paper público en arXiv (cita informativa). | `videos/origen-ia-transformer/img/e01.png` |
+| Referencia `tensorflow/tensor2tensor` | https://github.com/tensorflow/tensor2tensor | Disponible (ficha en `E-02`) | Repositorio público Apache 2.0. | `videos/origen-ia-transformer/img/e02.png` |
+| Diagrama RNN + GPU (`E-03`) | Gráfico propio HTML/CSS → PNG | Disponible | Producción propia ByteVsAI. | `videos/origen-ia-transformer/img/e03.png`, clip en `clips/e03.mp4` |
+| Ejemplo *self-attention* `"banco"` (`E-04`) | Gráfico propio HTML/CSS → PNG | Disponible | Producción propia ByteVsAI. | `videos/origen-ia-transformer/img/e04.png`, clip en `clips/e04.mp4` |
+| Ficha benchmarks + matriz `O(n²)` (`E-05`, `E-06`) | Reconstrucción propia desde `arXiv:1706.03762` | Disponible | Datos públicos del paper; gráfico propio. | `img/e05.png`, `img/e06.png` |
+| Gráfica de escala GPT-1/2/3 y línea temporal `2018–2022` (`E-07`, `E-08`) | Gráfico propio desde `F-05`–`F-08` | Disponible | Producción propia ByteVsAI. | `img/e07.png`, `img/e08.png` |
+| Pista de voz en off | TTS `edge-tts` (`es-ES-AlvaroNeural`, `+12%`), sin música | Disponible | Voz sintética generada con `audio/generate_tts.py`; mezcla en `audio/assemble_audio.py`. | `videos/origen-ia-transformer/audio/vo-master.wav` |
+| Plantillas de subtítulos | `templates/subtitles-reels.ass`, `templates/subtitles-tiktok.ass` | Disponible | Proyecto ByteVsAI. | `subs/subtitles-reels.ass`, `subs/subtitles-tiktok.ass` (desde `subs/source-cues.json`) |
 
 Guardar derivados en `videos/origen-ia-transformer/`; los originales de `assets/` son inmutables.
 
@@ -53,7 +53,7 @@ Guardar derivados en `videos/origen-ia-transformer/`; los originales de `assets/
 
 ## Validación prevista
 
-- **Dependencias y bloqueos:** guion aprobado (`r2`). Para iniciar producción falta decidir el origen de la voz en off y la herramienta para generar los diagramas/animaciones (`HTML/CSS` vs `SVG` vs `FFmpeg`).
-- **Orden de ejecución:** decidir voz/gráficos → generar audio y timestamps → crear gráficos y montaje base → generar `subtitles-reels.ass` y `subtitles-tiktok.ass` → renderizar másters → exportar con ambos skills → validar `CA-01`–`CA-06` y probar en las apps reales.
+- **Dependencias y bloqueos:** ninguno para la producción (ejecutada el 2026-12-29). Pendiente solo la prueba en las apps reales (T-10) y la escucha humana completa antes de publicar.
+- **Orden de ejecución (ejecutado):** voz TTS + gráficos HTML→PNG → audio y timestamps → subtítulos → másteres → exports con ambos skills → validación `CA-01`–`CA-06` (ver [tasks.md](tasks.md)). Correcciones aplicadas en la primera validación: objetivo TP `-1,6 dBTP` en la mezcla (el AAC subía el pico a `-0,97 dBTP`) y máscara de la barra de progreso con una franja del propio fotograma.
 - **Comprobaciones a repetir si cambia guion, audio o composición:** `CA-01` (si cambia texto/datos), `CA-03` (si cambia duración), `CA-04` (si se reexporta), `CA-05` (si cambian subtítulos o gráficos), `CA-06` (si cambia voz o mezcla).
 
