@@ -4,13 +4,10 @@
 .LSOverride
 ._*
 
-# Renders finales y medios intermedios pesados
-outputs/**/*.mp4
-outputs/**/*.mov
-outputs/**/*.mkv
-outputs/**/*.wav
-outputs/**/*.m4a
-outputs/**/*.mp3
+# Renders y exports finales (no se suben a Git)
+outputs/
+
+# Medios intermedios pesados
 videos/**/*.mp4
 videos/**/*.mov
 videos/**/*.mkv
