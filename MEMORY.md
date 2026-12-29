@@ -1,0 +1,58 @@
+# ByteVsAI — Memoria del Proyecto
+
+> Consultar este archivo **antes** de crear un nuevo vídeo y actualizarlo al cerrar cada producción o resolver un problema técnico.
+
+## Estado del proyecto y entorno
+
+- **Fecha de verificación:** 2026-12-29
+- **FFmpeg:**
+  - Build base: `ffmpeg 8.1.1` (`/opt/homebrew/bin/ffmpeg`, sin `drawtext`/`subtitles`/`ass`).
+  - Build completa (*keg-only*): `ffmpeg-full 9.1_1` (`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`, `/opt/homebrew/opt/ffmpeg-full/bin/ffprobe`).
+  - Códecs clave verificados: `libx264` (H.264), `aac` y `aac_at` (AAC).
+  - Filtros clave verificados en `ffmpeg-full`: `ass`, `subtitles`, `drawtext`, `whisper` (`whisper.cpp 1.9.6`), `ebur128`, `loudnorm`, `scale` y `pad`.
+  - Prueba de quemado `.ass` + export (`1080x1920`, H.264 `High`, `yuv420p`, `SAR 1:1`, `30 fps`, AAC `48 kHz`, estéreo) validada con `ffprobe` y decodificación completa (`ffmpeg -f null -`).
+- **Fuentes disponibles:**
+  - Seleccionadas para marca (verificadas con `fc-match` / `libass`): `SF Compact Display` (`Bold`/`Black`) y `Menlo` (`Regular`/`Bold`). Otras verificadas en `/Library/Fonts`: `Arial Unicode.ttf`.
+
+## Flujo de producción consolidado
+
+- **2026-12-29 — SDD:** cada nuevo vídeo se define con `spec.md`, se planifica con `plan.md` y se ejecuta/valida mediante `tasks.md` dentro de `videos/<id>/`. Plantillas en `templates/sdd/` y procedimiento en `.agents/skills/video-sdd/SKILL.md`.
+- Los criterios de aceptación se enlazan con tareas y evidencias. La planificación terminada no implica un vídeo producido o validado. Los cambios de alcance actualizan primero la especificación y después los documentos y comprobaciones afectados.
+- `MEMORY.md` conserva decisiones y aprendizajes reutilizables; los detalles de cada vídeo viven en sus documentos SDD. No se requiere aprobación rutinaria entre fases cuando la petición ya autoriza continuar.
+
+## Decisiones de estilo consolidadas
+
+- **Subtítulos y textos:** flujo `ffmpeg-full` (`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`) + archivos `.ass` (ASS/SSA) con `libass`, manteniendo una única fuente de texto/timestamps y estilos/márgenes diferenciados para Instagram Reels y TikTok según `.agents/rules/brand.md`.
+- **Identidad visual — Terminal Nítido:**
+  - **Tipografía:** `SF Compact Display` (titulares/subtítulos en Bold) + `Menlo` (código, comandos y métricas). Nota de portabilidad: si en el futuro se versionan fuentes en el repo o se renderiza fuera de macOS, valorar fuentes abiertas equivalentes (p. ej. `Inter` + `JetBrains Mono`).
+  - **Paleta (`Hex` → `ASS` `&H00BBGGRR`):**
+    - Base / caja: `#0B0F14` → `&H00140F0B` (opaca en estilos `BorderStyle=3` para evitar costuras en `libass`)
+    - Texto principal: `#F5F7FA` → `&H00FAF7F5`
+    - Acento **Tech**: `#22D3EE` → `&H00EED322`
+    - Acento **IA**: `#F59E0B` → `&H000B9EF5`
+    - Error / fallo real: `#EF4444` → `&H004444EF`
+    - Éxito / ganador: `#22C55E` → `&H005EC522`
+  - **Plantillas base:** `templates/subtitles-reels.ass` y `templates/subtitles-tiktok.ass` (compensando `Outline`/`Shadow` en los márgenes para que la caja completa respete `brand.md`; `Hook` usa la zona segura común `x: 60–920, y: 250–1440`).
+<!-- Pendiente: ritmo, música/LUFS por género, estilo de transiciones, etc. -->
+
+## Vídeos producidos
+
+| ID | Tema | Estado | Aprendizajes |
+| :--- | :--- | :--- | :--- |
+
+## Errores conocidos y soluciones aplicadas
+
+- **`libass` `BorderStyle=3` con alpha + cambios de color inline:** genera franjas verticales más oscuras por solapamiento entre spans. **Solución:** usar `OutlineColour` opaco (`&H00140F0B`) en los estilos con caja (`SubtitleBox`, `Hook`, `TechTag`, `AITag`, `Code`) y `Default` con `BorderStyle=1` (`Outline=5, Shadow=2`) cuando se quiera estética limpia sin caja.
+- **Metadatos `BT.709` en `libx264` desde entrada sin etiquetar:** pasar solo `-color_primaries`/`-color_trc`/`-colorspace` deja `color_transfer=unknown` y `color_primaries=unknown`. **Solución:** añadir `out_color_matrix=bt709:out_range=tv` en `scale` y `setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv` en `-vf` junto a los flags de codificación (solo para fuentes SDR; aplicar *tone mapping* previo en HDR).
+
+## Mantenimiento de configuración — 2026-12-29
+
+- Corregida la cabecera YAML de `export-tiktok` y cerrados los bloques Markdown de ambos skills.
+- Activada la regla de marca con `trigger: always_on`; `AGENTS.md` exige leerla junto a esta memoria e incluye las instrucciones de Context7.
+- Centralizados los márgenes en `brand.md`, con valores conservadores tomados de las referencias previas. Son convenciones internas pendientes de validación en las interfaces reales.
+- Los skills distinguen composición del máster y codificación final; fijan perfil, FPS y canales, evitan sobrescrituras e incluyen validación y registro de resultados.
+- La referencia de audio de Reels se aplica a ambos exports como objetivo interno: `-14 LUFS ±1 LU`, pico verdadero máximo `-1 dBTP`.
+- Eliminada la equivalencia entre duración y elegibilidad para monetización; verificar requisitos vigentes cuando una producción tenga ese objetivo.
+- Actualizados `export-reels` y `export-tiktok` para usar `ffmpeg-full`, etiquetado explícito SDR `BT.709` (`tv`) y medición de sonoridad con `loudnorm=I=-14:TP=-1:LRA=11:print_format=json`.
+- Inicializado repositorio Git (`main`) con `.gitignore` para excluir artefactos multimedia pesados y archivos temporales.
+- Pendiente: validar visualmente los márgenes reales en las apps de Instagram Reels y TikTok (primera prueba con un vídeo real). Esta corrección no produce un vídeo final.

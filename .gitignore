@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Renders finales y medios intermedios pesados
+outputs/**/*.mp4
+outputs/**/*.mov
+outputs/**/*.mkv
+outputs/**/*.wav
+outputs/**/*.m4a
+outputs/**/*.mp3
+videos/**/*.mp4
+videos/**/*.mov
+videos/**/*.mkv
+videos/**/*.wav
+videos/**/*.m4a
+videos/**/*.mp3
+videos/**/tmp/
+
+# Archivos fuente pesados (opcional: quitar si se usa Git LFS)
+assets/**/*.mp4
+assets/**/*.mov
+assets/**/*.mkv
+assets/**/*.wav
+assets/**/*.m4a
+assets/**/*.mp3
+
+# Temporales / entorno
+*.tmp
+*.log
+__pycache__/
+*.pyc
+.venv/
+node_modules/
