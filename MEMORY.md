@@ -39,6 +39,7 @@
 
 | ID | Tema | Estado | Aprendizajes |
 | :--- | :--- | :--- | :--- |
+| `origen-ia-transformer` | Origen de la IA actual desde el algoritmo Transformer (2017–2022) | planificado (guion `r2` aprobado) | SDD en `videos/origen-ia-transformer/`; 9 hechos verificados (`F-01`–`F-09`, incluido `tensor2tensor` Apache 2.0), guion `253` palabras (`~95 s @ 160 ppm` / `~101 s @ 150 ppm`). Pendiente decidir voz y gráficos. |
 
 ## Errores conocidos y soluciones aplicadas
 
