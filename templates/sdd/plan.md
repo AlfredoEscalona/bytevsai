@@ -12,12 +12,23 @@
 
 | Escena | Tiempo inicio–fin | Visual o demostración | Voz | Texto/subtítulos | Hechos y criterios cubiertos |
 | --- | --- | --- | --- | --- | --- |
-| E-01 | 0–3 s | Por definir | Por definir | Gancho por definir | CA-02 |
+| E-01 | 0–3 s | Gancho con logo original visible desde el fotograma 0 | Por definir | Título editorial exacto de `spec.md` desde el fotograma 0 | CA-02, CA-08 |
+
+- Apertura: definir posición y tamaño del logo y título según `brand.md`, duración de su permanencia para permitir lectura y relación con el gancho. Evitar fundidos o transiciones iniciales que los oculten en el fotograma 0.
+
+## Dirección visual
+
+- Propuesta y decisión: [direccion-visual.md](direccion-visual.md).
+- Escenas elegidas para las 2–3 muestras y motivo de su representatividad:
+- Orden: preparar muestras → revisión de estilo → producir gráficos restantes → comprobar coherencia en montaje.
+- Tareas que pueden avanzar mientras se revisa el estilo:
+- Definir por escena el método, el aporte narrativo y las capas de texto/datos exactos en `direccion-visual.md`; no asumir el método del vídeo anterior.
 
 ## Recursos
 
 | Recurso | Ruta o fuente | Disponible / pendiente | Procedencia y permiso de uso | Derivado previsto |
 | --- | --- | --- | --- | --- |
+| Logo ByteVsAI | `assets/bytevsai_logo.jpeg` (desde la raíz) | Comprobar antes de producir | Recurso de marca aportado por el usuario; original inmutable | Composición de apertura; derivados en la carpeta del vídeo si son necesarios |
 
 Guardar derivados en la carpeta del vídeo; los originales de `assets/` son inmutables.
 

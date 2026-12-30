@@ -6,12 +6,21 @@
 - Fecha y revisión:
 - Petición y alcance autorizado:
 - Tema y objetivo observable:
+- Título editorial exacto que aparecerá desde el primer fotograma:
 - Audiencia y conocimiento previo:
 - Mensaje principal:
 - Duración objetivo y tolerancia:
 - Idioma, voz y tratamiento del audio:
 - Incluido:
 - Fuera de alcance:
+
+## Objetivo visual
+
+- Qué debe mostrar o ayudar a comprender la imagen, además de repetir la narración:
+- Acabado y referencias deseadas; aspectos que evitar:
+- Identidad vigente que conservar (ver `MEMORY.md` y `brand.md`):
+- Dirección nueva o reutilizada (enlace a muestras y decisión previa si existe):
+- Tiempo/presupuesto indicado por el usuario y limitaciones reales de herramientas:
 
 ## Hechos y fuentes
 
@@ -23,6 +32,7 @@
 
 - Por defecto: `outputs/reels/<id>-reels.mp4` y `outputs/tiktok/<id>-tiktok.mp4`.
 - Documentos: `spec.md`, `plan.md` y `tasks.md` en la carpeta del vídeo.
+- Dirección visual: `direccion-visual.md` y 2–3 muestras en `visual/` al producir una dirección nueva; si se reutiliza una aprobada, enlazar la evidencia previa.
 - Recursos intermedios que deban entregarse (guion, subtítulos, portada): especificar.
 - Publicación: fuera del alcance salvo petición explícita.
 
@@ -38,6 +48,8 @@ Adaptar estos criterios al vídeo. Conservar IDs estables para enlazarlos desde 
 | CA-04 | Cada export cumple las especificaciones del skill de su plataforma. | Inspección técnica y decodificación según el skill. |
 | CA-05 | Textos y elementos clave cumplen `brand.md` en cada versión. | Revisión visual de escenas y cambios de subtítulos; anotar aparte si falta previsualización en la app. |
 | CA-06 | Voz y subtítulos están sincronizados y el audio cumple la referencia del skill, o se documenta una pieza silenciosa. | Escucha, revisión de subtítulos y medición de audio. |
+| CA-07 | La dirección visual cuenta con muestras revisadas por el usuario o con una delegación explícita de la elección; los gráficos finales mantienen el acabado elegido y explican la escena, con datos y etiquetas exactos. | Registrar la decisión en `direccion-visual.md` y comparar fotogramas finales por escena con las muestras, incluyendo revisión a tamaño móvil y de artefactos. |
+| CA-08 | El fotograma 0 de ambos exports muestra el logo original `assets/bytevsai_logo.jpeg` y el título editorial exacto, completos y legibles en la zona segura común; permanecen durante el tiempo de lectura definido en el plan, integrados en el gancho. | Inspeccionar y guardar el primer fotograma decodificado de cada export, cotejar logo y título y revisar la apertura en reproducción conforme a `brand.md`. |
 
 ## Supuestos y decisiones pendientes
 

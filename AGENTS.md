@@ -44,11 +44,14 @@ Para crear un vídeo o modificar sustancialmente su objetivo, guion o composici�
 
 - `spec.md`: qué se quiere conseguir, alcance, hechos y fuentes, entregables y criterios de aceptación medibles.
 - `plan.md`: cómo producirlo, guion por escenas, recursos y decisiones técnicas.
+- `direccion-visual.md`: propuesta visual, técnica por escena, fotogramas de prueba y resultado de la revisión de estilo.
 - `tasks.md`: tareas vinculadas a criterios, estado y evidencias de validación.
 
 Partir de las plantillas en [templates/sdd/](./templates/sdd/). Completar la especificación antes de producir; hacer explícitos los supuestos y resolver solo las dudas que bloqueen el trabajo. No exigir aprobación entre fases si la petición ya autoriza continuar. Una petición de planificación no autoriza producir ni publicar.
 
 Para una reexportación puntual, usar el skill de exportación y actualizar los documentos SDD existentes sin crear un proceso completo innecesario. Si cambia el alcance, actualizar primero `spec.md`, después el plan y las tareas afectados; repetir las validaciones afectadas. No rebajar criterios para ocultar fallos.
+
+Para un vídeo con dirección visual nueva o un rediseño, preparar 2–3 fotogramas representativos y presentarlos al usuario antes de producir todos los gráficos. Esta revisión concreta de estilo es la excepción a no pedir aprobaciones entre fases; no repetirla si el usuario ya aprobó esa dirección y el vídeo mantiene su alcance. Mientras tanto pueden avanzar fuentes, guion y otras tareas independientes. Elegir la técnica por necesidad narrativa, sin adoptar HTML/CSS por defecto ni reducir calidad por rapidez. Registrar la decisión en `direccion-visual.md` según `brand.md`.
 
 `brand.md` conserva las reglas visuales comunes; `MEMORY.md`, las decisiones y aprendizajes reutilizables; los documentos SDD, la definición y evidencia de cada vídeo. Marcar un vídeo como terminado solo cuando los criterios aplicables tengan evidencia; señalar expresamente cualquier bloqueo o comprobación pendiente.
 

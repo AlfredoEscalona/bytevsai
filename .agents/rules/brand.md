@@ -18,7 +18,25 @@ description: Identidad de marca ByteVsAI, criterios editoriales (Tech vs IA sin 
 - **Honestidad ante limitaciones:** si una herramienta o modelo falla o no merece la pena, se muestra tal cual.
 - **Ritmo ágil:** eliminar silencios innecesarios y planos estáticos largos; cada plano debe aportar información o evidencia visual nueva.
 
+## Dirección visual y calidad gráfica
+
+- Conservar la paleta y tipografías vigentes de `MEMORY.md` como identidad; «Terminal Nítido» no obliga a convertir todas las escenas en tarjetas de interfaz.
+- Priorizar una composición específica para la idea: foco visual claro, jerarquía, relaciones espaciales y variedad entre escenas. Añadir profundidad, iluminación, textura o movimiento cuando ayuden a explicar; complejidad decorativa no equivale a calidad.
+- Elegir el método por escena: ilustración generada para metáforas y ambientes; vector para diagramas exactos; gráficos trazados desde datos verificables para cifras; capturas reales para demos; composición o 3D cuando aporten una explicación espacial. Usar las herramientas y skills disponibles para el método elegido. HTML/CSS queda como opción justificada para interfaces o composición, no como sustituto automático de dirección artística.
+- Separar ilustración y evidencia: una imagen generada no prueba el funcionamiento de una herramienta. No presentar reconstrucciones como capturas reales. Componer textos, etiquetas técnicas, cifras y conexiones que deban ser exactas en capas controladas y verificarlas.
+- Evitar que barras o tamaños arbitrarios aparenten mediciones: cuando no haya datos, preferir un esquema cualitativo sin proporciones numéricas y etiquetarlo como ilustrativo.
+- Antes de extender una dirección nueva, crear 2–3 fotogramas finales de muestra (gancho, explicación y, si aporta variedad, cierre) con zona reservada o muestra de subtítulos. Revisarlos a tamaño móvil y solicitar al usuario su elección o ajustes sobre esas imágenes concretas. Registrar la respuesta; no asumir aprobación por silencio.
+- Tras aprobar las muestras, mantener coherencia de formas, color, materiales y composición. Revisar que los exports conservan esa calidad, además de cumplir los parámetros técnicos. Si una herramienta no está disponible, registrar la limitación y proponer una alternativa visual concreta antes de rebajar el acabado.
+
 ## Regla de los primeros 3 segundos (Gancho)
+
+### Identidad desde el primer fotograma
+
+En cada nuevo vídeo, el **primer fotograma del archivo final (fotograma 0)** debe mostrar simultáneamente el logo original `assets/bytevsai_logo.jpeg` y el **título editorial exacto** definido en `spec.md` (no el ID técnico de la carpeta). Ambos deben estar completos, reconocibles y legibles dentro de la zona segura común de Reels y TikTok, sin tapar la demostración ni los subtítulos.
+
+Integrarlos en la escena de apertura junto al gancho, sin una intro adicional ni un fundido desde negro que oculte el logo o el título al comienzo. Mantenerlos el tiempo necesario para leerlos y registrar esa duración en `plan.md`; no limitar su aparición a un único fotograma imperceptible.
+
+Usar el archivo de marca como recurso, sin redibujarlo con IA, deformarlo ni sobrescribirlo. Cualquier derivado necesario se guarda en `videos/<id>/`. La muestra de apertura debe incluir logo y título reales. Validar el fotograma 0 de **ambos exports finales**, además de revisar la apertura en reproducción; no basta con comprobar el máster o una portada independiente.
 
 Todo vídeo debe abrir en los **primeros 3 segundos** con:
 1. Un **conflicto, comparativa o resultado concreto** (ej. fallo real, métrica inesperada o contraste directo Tech vs IA).

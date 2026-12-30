@@ -23,6 +23,12 @@
 
 ## Decisiones de estilo consolidadas
 
+- **2026-12-30 — Logo y título en apertura:** por petición del usuario, cada nuevo vídeo mostrará desde el fotograma 0 el logo original `assets/bytevsai_logo.jpeg` y el título editorial definido en `spec.md`, integrados en el gancho y dentro de la zona segura común. Mantenerlos durante un tiempo legible definido en el plan. Criterio CA-08: comprobar el primer fotograma de ambos exports y la apertura en reproducción. Recurso localizado en `assets/`; no se modifica ni se reexportan vídeos anteriores con este cambio de configuración.
+
+- **2026-12-30 — Dirección visual antes de producción completa:** el usuario solicita gráficos más elaborados y acepta dedicar más tiempo e iteración. HTML/CSS→PNG fue el método de las dos primeras producciones, no una obligación para vídeos futuros. Conservar paleta y tipografías, elegir técnica por escena y separar ilustraciones de texto/datos exactos.
+- Para una dirección nueva o rediseño, preparar 2–3 fotogramas representativos y revisarlos con el usuario antes de extenderlos al resto. Registrar muestras, decisión y comparación final en `videos/<id>/direccion-visual.md` (plantilla en `templates/sdd/`), con criterio CA-07 en nuevas especificaciones. Una dirección ya aprobada puede reutilizarse con su evidencia; no se exige otra aprobación rutinaria.
+- **Alcance de esta actualización:** revisados planes y registros de ambas producciones, además de los gráficos `modelos-razonamiento-inferencia/img/e03.png` y `origen-ia-transformer/img/e04.png`. Se añade el flujo de dirección visual; no se rediseñan ni reexportan los vídeos existentes ni se modifica su historial de validación. Sus métodos registrados describen lo que se hizo, no la política futura.
+
 - **Subtítulos y textos:** flujo `ffmpeg-full` (`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`) + archivos `.ass` (ASS/SSA) con `libass`, manteniendo una única fuente de texto/timestamps y estilos/márgenes diferenciados para Instagram Reels y TikTok según `.agents/rules/brand.md`.
 - **Identidad visual — Terminal Nítido:**
   - **Tipografía:** `SF Compact Display` (titulares/subtítulos en Bold) + `Menlo` (código, comandos y métricas). Nota de portabilidad: si en el futuro se versionan fuentes en el repo o se renderiza fuera de macOS, valorar fuentes abiertas equivalentes (p. ej. `Inter` + `JetBrains Mono`).
