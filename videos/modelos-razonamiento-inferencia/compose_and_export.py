@@ -1,0 +1,125 @@
+import json
+import subprocess
+from pathlib import Path
+
+FF = "/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg"
+FP = "/opt/homebrew/opt/ffmpeg-full/bin/ffprobe"
+VIDEO_DIR = Path(__file__).parent
+ROOT_DIR = VIDEO_DIR.parent.parent
+IMG_DIR = VIDEO_DIR / "img"
+AUDIO_DIR = VIDEO_DIR / "audio"
+SUBS_DIR = VIDEO_DIR / "subs"
+CLIPS_DIR = VIDEO_DIR / "clips"
+FPS = 30
+
+
+def main() -> None:
+    CLIPS_DIR.mkdir(exist_ok=True)
+    tl = json.loads((AUDIO_DIR / "timeline.json").read_text())
+    total_dur = tl["total_duration"]
+    scenes = tl["scenes"]
+
+    # 1. Build per-scene video clips with crisp timing aligned to timeline.json
+    clip_paths = []
+    prev_end = 0.0
+    for i, sc in enumerate(scenes):
+        start_t = 0.0 if i == 0 else prev_end
+        end_t = total_dur if i == len(scenes) - 1 else sc["scene_end"]
+        dur = round(end_t - start_t, 3)
+        prev_end = end_t
+
+        img_path = IMG_DIR / f"{sc['slug']}.png"
+        clip_path = CLIPS_DIR / f"{sc['slug']}.mp4"
+
+        # Hook E-01 starts crisp at frame 0 (no fade-in); subsequent scenes have short 0.16s fade-in
+        vf_parts = [f"fps={FPS}", "format=yuv420p"]
+        if i > 0:
+            vf_parts.append("fade=t=in:st=0:d=0.16")
+        if i < len(scenes) - 1:
+            vf_parts.append(f"fade=t=out:st={max(0.0, dur - 0.14):.3f}:d=0.14")
+        vf = ",".join(vf_parts)
+
+        subprocess.check_call([
+            FF, "-y", "-v", "error",
+            "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}",
+            "-i", str(img_path),
+            "-vf", vf,
+            "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-pix_fmt", "yuv420p",
+            str(clip_path),
+        ])
+        clip_paths.append(clip_path)
+        print(f"clip {clip_path.name}: {dur:.2f}s ({start_t:.2f}->{end_t:.2f})")
+
+    # 2. Concatenate scene clips into base_video.mp4
+    concat_txt = CLIPS_DIR / "_clips.txt"
+    concat_txt.write_text("\n".join(f"file '{p.name}'" for p in clip_paths) + "\n")
+    base_video = VIDEO_DIR / "base_video.mp4"
+    subprocess.check_call([
+        FF, "-y", "-v", "error", "-f", "concat", "-safe", "0",
+        "-i", str(concat_txt), "-c", "copy", str(base_video),
+    ])
+    concat_txt.unlink(missing_ok=True)
+    print(f"base_video.mp4 ready ({total_dur:.2f}s)")
+
+    # 3. Compose platform masters (base + vo-master + progress bar + platform ASS subtitles)
+    vo_master = AUDIO_DIR / "vo-master.wav"
+    for platform in ("reels", "tiktok"):
+        ass_path = SUBS_DIR / f"subtitles-{platform}.ass"
+        master_path = VIDEO_DIR / f"master-{platform}.mp4"
+        out_dir = ROOT_DIR / "outputs" / platform
+        out_dir.mkdir(parents=True, exist_ok=True)
+        out_path = out_dir / f"{VIDEO_DIR.name}-{platform}.mp4"
+
+        # Subtle reading progress bar along y=240 (inside upper margin, just above content safe box)
+        # x=60, width up to 860 (common safe width)
+        bar_bg = "drawbox=x=60:y=236:w=860:h=6:color=#F5F7FA@0.16:t=fill"
+        # Use overlay of a solid amber strip moving via x offset cropped, simpler and supported everywhere:
+        vf_master = (
+            f"{bar_bg},"
+            f"ass={ass_path}"
+        )
+
+        # Actually animate progress bar using color source overlay
+        filter_complex = (
+            f"[0:v]{bar_bg}[bg];"
+            f"color=c=#F59E0B:s=860x6:r={FPS}:d={total_dur:.3f}[bar];"
+            f"[bg][bar]overlay=x='-860+860*min(t/{total_dur:.3f},1)+60':y=236:shortest=1[prog];"
+            # Mask left overflow (x < 60) with a slice of the base frame itself:
+            # a solid drawbox left a visible seam against the gradient background.
+            f"[0:v]crop=60:6:0:236[mask];"
+            f"[prog][mask]overlay=0:236,ass={ass_path}[vout]"
+        )
+
+        subprocess.check_call([
+            FF, "-y", "-v", "error",
+            "-i", str(base_video),
+            "-i", str(vo_master),
+            "-filter_complex", filter_complex,
+            "-map", "[vout]", "-map", "1:a:0",
+            "-r", str(FPS),
+            "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p",
+            "-c:a", "pcm_s16le" if False else "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2",
+            "-shortest",
+            str(master_path),
+        ])
+        print(f"master ready: {master_path.relative_to(ROOT_DIR)}")
+
+        # 4. Final export matching export-reels / export-tiktok skill command exactly
+        if out_path.exists():
+            out_path.unlink()  # explicit clean rebuild during first production run
+        subprocess.check_call([
+            FF, "-n", "-v", "error", "-i", str(master_path),
+            "-map", "0:v:0", "-map", "0:a:0",
+            "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease:force_divisible_by=2:reset_sar=1:out_color_matrix=bt709:out_range=tv,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv",
+            "-r", str(FPS),
+            "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
+            "-movflags", "+faststart",
+            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+            str(out_path),
+        ])
+        print(f"EXPORT ready: {out_path.relative_to(ROOT_DIR)}")
+
+
+if __name__ == "__main__":
+    main()

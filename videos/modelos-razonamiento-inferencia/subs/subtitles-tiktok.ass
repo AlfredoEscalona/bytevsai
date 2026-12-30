@@ -1,0 +1,57 @@
+[Script Info]
+; ByteVsAI — Plantilla ASS para TikTok (1080x1920)
+; Identidad: Terminal Nítido (SF Compact Display + Menlo)
+; Zonas seguras (fuente única: .agents/rules/brand.md):
+;   TikTok: x 60–920 (MarginL=60, MarginR=160), y 220–1440 (top=220, bottom=480)
+;   Común (usada en Hook): x 60–920 (MarginL=60, MarginR=160), y 250–1440
+; Nota: para palabras clave inline usar tags ASS en el diálogo:
+;   Tech #22D3EE -> {\c&H00EED322&}texto{\r}
+;   IA   #F59E0B -> {\c&H000B9EF5&}texto{\r}
+;   Err  #EF4444 -> {\c&H004444EF&}texto{\r}
+;   OK   #22C55E -> {\c&H005EC522&}texto{\r}
+Title: ByteVsAI — TikTok Template
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,SF Compact Display,58,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H80140F0B,-1,0,0,0,100,100,0,0,1,5,2,2,66,166,486,1
+Style: SubtitleBox,SF Compact Display,54,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,14,0,2,74,174,494,1
+Style: Hook,SF Compact Display,72,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,16,0,8,76,176,266,1
+Style: TechTag,Menlo,40,&H00EED322,&H00EED322,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,7,70,170,230,1
+Style: AITag,Menlo,40,&H000B9EF5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,9,70,170,230,1
+Style: Code,Menlo,36,&H00FAF7F5,&H00EED322,&H00140F0B,&H00140F0B,0,0,0,0,100,100,0,0,3,12,0,4,72,172,492,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+; Ejemplo (sustituir o eliminar al copiar a videos/<id>/):
+; Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\c&H00EED322&}TECH{\r} VS {\c&H000B9EF5&}IA{\r}: PRUEBA REAL
+; Dialogue: 0,0:00:00.00,0:00:03.00,Default,,0,0,0,,Subtítulo legible desde el primer {\c&H000B9EF5&}segundo{\r}.
+Dialogue: 0,0:00:00.20,0:00:02.87,Default,,0,0,0,,Durante años, la carrera de la\NIA fue entrenar modelos
+Dialogue: 0,0:00:02.89,0:00:03.74,Default,,0,0,0,,{\c&H00EED322&}más grandes{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:04.39,0:00:05.40,Default,,0,0,0,,Ahora el cambio está en
+Dialogue: 0,0:00:05.42,0:00:07.20,Default,,0,0,0,,{\c&H000B9EF5&}gastar cómputo{\c&H00FAF7F5&} cuando responden.
+Dialogue: 0,0:00:08.17,0:00:10.56,Default,,0,0,0,,Un modelo clásico escupe la\Nrespuesta de golpe,
+Dialogue: 0,0:00:10.61,0:00:11.67,Default,,0,0,0,,como un reflejo.
+Dialogue: 0,0:00:12.32,0:00:14.65,Default,,0,0,0,,Un modelo de {\c&H000B9EF5&}razonamiento{\c&H00FAF7F5&}\Ndedica {\c&H000B9EF5&}tokens internos{\c&H00FAF7F5&}
+Dialogue: 0,0:00:14.67,0:00:16.77,Default,,0,0,0,,a comprobar pasos,\Ndescartar rutas
+Dialogue: 0,0:00:16.79,0:00:18.62,Default,,0,0,0,,y {\c&H005EC522&}corregir errores{\c&H00FAF7F5&}\Nantes de hablarte.
+Dialogue: 0,0:00:19.60,0:00:22.13,Default,,0,0,0,,En problemas de lógica,\Ncódigo o matemáticas,
+Dialogue: 0,0:00:22.20,0:00:24.25,Default,,0,0,0,,ese pensar más sube mucho\Nla {\c&H005EC522&}precisión{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:24.89,0:00:26.16,Default,,0,0,0,,El problema es\Nla {\c&H004444EF&}factura{\c&H00FAF7F5&}:
+Dialogue: 0,0:00:26.32,0:00:28.39,Default,,0,0,0,,más tokens generados significan\nmás {\c&H004444EF&}latencia{\c&H00FAF7F5&}
+Dialogue: 0,0:00:28.41,0:00:29.81,Default,,0,0,0,,y más {\c&H004444EF&}coste{\c&H00FAF7F5&} por consulta.
+Dialogue: 0,0:00:30.79,0:00:32.63,Default,,0,0,0,,Por eso la ingeniería real\Nya no es solo
+Dialogue: 0,0:00:32.65,0:00:34.12,Default,,0,0,0,,pedir el modelo más pesado.
+Dialogue: 0,0:00:34.76,0:00:36.61,Default,,0,0,0,,Es {\c&H000B9EF5&}enrutar{\c&H00FAF7F5&}: mandar\Nlo simple
+Dialogue: 0,0:00:36.63,0:00:37.38,Default,,0,0,0,,a un modelo {\c&H005EC522&}barato{\c&H00FAF7F5&}
+Dialogue: 0,0:00:37.40,0:00:38.94,Default,,0,0,0,,y reservar el {\c&H000B9EF5&}razonamiento profundo{\c&H00FAF7F5&}
+Dialogue: 0,0:00:38.96,0:00:40.47,Default,,0,0,0,,para lo que de verdad\Nlo exige.
+Dialogue: 0,0:00:41.45,0:00:42.77,Default,,0,0,0,,Pensar más no es {\c&H004444EF&}gratis{\c&H00FAF7F5&}:
+Dialogue: 0,0:00:42.82,0:00:44.14,Default,,0,0,0,,es {\c&H000B9EF5&}cómputo en inferencia{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:44.78,0:00:45.63,Default,,0,0,0,,En {\c&H00EED322&}Byte{\c&H00FAF7F5&}Vs{\c&H000B9EF5&}AI{\c&H00FAF7F5&}
+Dialogue: 0,0:00:45.65,0:00:47.49,Default,,0,0,0,,la desmontamos\Npaso a paso.

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Durante años, la carrera de la IA fue entrenar modelos más grandes. Ahora el cambio está en gastar cómputo cuando responden.",
+    "sub": "Durante años, la carrera de la IA fue entrenar modelos más grandes. Ahora el cambio está en gastar cómputo cuando responden."
+  },
+  {
+    "id": "E-02",
+    "tts": "Un modelo clásico escupe la respuesta de golpe, como un reflejo. Un modelo de razonamiento dedica tokens internos a comprobar pasos, descartar rutas y corregir errores antes de hablarte.",
+    "sub": "Un modelo clásico escupe la respuesta de golpe, como un reflejo. Un modelo de razonamiento dedica tokens internos a comprobar pasos, descartar rutas y corregir errores antes de hablarte."
+  },
+  {
+    "id": "E-03",
+    "tts": "En problemas de lógica, código o matemáticas, ese pensar más sube mucho la precisión. El problema es la factura: más tokens generados significan más latencia y más coste por consulta.",
+    "sub": "En problemas de lógica, código o matemáticas, ese pensar más sube mucho la precisión. El problema es la factura: más tokens generados significan más latencia y más coste por consulta."
+  },
+  {
+    "id": "E-04",
+    "tts": "Por eso la ingeniería real ya no es solo pedir el modelo más pesado. Es enrutar: mandar lo simple a un modelo barato y reservar el razonamiento profundo para lo que de verdad lo exige.",
+    "sub": "Por eso la ingeniería real ya no es solo pedir el modelo más pesado. Es enrutar: mandar lo simple a un modelo barato y reservar el razonamiento profundo para lo que de verdad lo exige."
+  },
+  {
+    "id": "E-05",
+    "tts": "Pensar más no es gratis: es cómputo en inferencia. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "Pensar más no es gratis: es cómputo en inferencia. En ByteVsAI la desmontamos paso a paso."
+  }
+]

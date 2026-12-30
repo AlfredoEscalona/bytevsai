@@ -13,6 +13,7 @@
   - Prueba de quemado `.ass` + export (`1080x1920`, H.264 `High`, `yuv420p`, `SAR 1:1`, `30 fps`, AAC `48 kHz`, estéreo) validada con `ffprobe` y decodificación completa (`ffmpeg -f null -`).
 - **Fuentes disponibles:**
   - Seleccionadas para marca (verificadas con `fc-match` / `libass`): `SF Compact Display` (`Bold`/`Black`) y `Menlo` (`Regular`/`Bold`). Otras verificadas en `/Library/Fonts`: `Arial Unicode.ttf`.
+- **Entorno Python/TTS (2026-12-30):** el Python de sistema (Homebrew, *externally-managed*) no tiene `edge_tts`. Usar el venv del repo `.venv/` (ignorado por Git) con `edge-tts` instalado: `.venv/bin/python videos/<id>/audio/generate_tts.py`. `assemble_audio.py` solo necesita la stdlib + FFmpeg.
 
 ## Flujo de producción consolidado
 
@@ -40,6 +41,8 @@
 | ID | Tema | Estado | Aprendizajes |
 | :--- | :--- | :--- | :--- |
 | `origen-ia-transformer` | Origen de la IA actual desde el algoritmo Transformer (2017–2022) | producido (exports validados 2026-12-29; sin publicar, pendiente T-10) | SDD en `videos/origen-ia-transformer/`; 9 hechos verificados (`F-01`–`F-09`). Producción: TTS `edge-tts` (`es-ES-AlvaroNeural +12%`, `96,17 s`, `-14,03 LUFS`, TP máster `-1,60` / export `-1,57 dBTP`), gráficos HTML/CSS→PNG (`img/e01–e09.png`), subtítulos por `WordBoundary` (`subs/`), composición con `compose_and_export.py`. Exports: `outputs/reels/origen-ia-transformer-reels.mp4` y `outputs/tiktok/origen-ia-transformer-tiktok.mp4` (`96,167 s`, H.264 High/BT.709/30 fps/AAC 48 kHz, decodificación OK). Pendiente: escucha humana completa y prueba como borrador en las apps reales; la cabecera del paper es reconstrucción propia, no captura. |
+
+| `modelos-razonamiento-inferencia` | Modelos de razonamiento: gastar cómputo en inferencia y enrutado (Short/Reel/TikTok) | producido (exports validados 2026-12-30; sin publicar, pendiente prueba en apps reales) | SDD en `videos/modelos-razonamiento-inferencia/`; guion del usuario (`131` palabras, `E-01`–`E-05`), hechos `F-01`–`F-06` verificados (OpenAI o1, Snell et al. arXiv:2408.03314, DeepSeek-R1 arXiv:2501.12948, Wei et al. arXiv:2201.11903, Anthropic *routing*). Sin cifras de precio/latencia inventadas: barras cualitativas ilustrativas. Voz TTS `48,37 s` (`-14,04 LUFS`, TP export `-1,55 dBTP`), gráficos HTML→PNG, subtítulos por `WordBoundary` (24 cues). Exports `outputs/{reels,tiktok}/modelos-razonamiento-inferencia-*.mp4` validados (`ffprobe`/decodificación/`loudnorm`/revisión visual). Método: pipeline determinista HTML+FFmpeg (no vídeo generativo) para no deformar texto/diagramas. |
 
 ## Errores conocidos y soluciones aplicadas
 

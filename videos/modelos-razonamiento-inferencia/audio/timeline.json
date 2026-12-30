@@ -1,0 +1,732 @@
+{
+  "total_duration": 48.374,
+  "loudness_input_i": "-14.04",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 7.852,
+      "scene_end": 8.072,
+      "duration": 7.752,
+      "sub": "Durante años, la carrera de la IA fue entrenar modelos más grandes. Ahora el cambio está en gastar cómputo cuando responden.",
+      "words": [
+        {
+          "text": "Durante",
+          "start": 0.197,
+          "end": 0.599
+        },
+        {
+          "text": "años",
+          "start": 0.61,
+          "end": 0.934
+        },
+        {
+          "text": "la",
+          "start": 1.157,
+          "end": 1.258
+        },
+        {
+          "text": "carrera",
+          "start": 1.269,
+          "end": 1.581
+        },
+        {
+          "text": "de",
+          "start": 1.592,
+          "end": 1.659
+        },
+        {
+          "text": "la",
+          "start": 1.671,
+          "end": 1.771
+        },
+        {
+          "text": "IA",
+          "start": 1.782,
+          "end": 1.972
+        },
+        {
+          "text": "fue",
+          "start": 1.983,
+          "end": 2.139
+        },
+        {
+          "text": "entrenar",
+          "start": 2.15,
+          "end": 2.508
+        },
+        {
+          "text": "modelos",
+          "start": 2.519,
+          "end": 2.876
+        },
+        {
+          "text": "más",
+          "start": 2.887,
+          "end": 3.054
+        },
+        {
+          "text": "grandes",
+          "start": 3.066,
+          "end": 3.624
+        },
+        {
+          "text": "Ahora",
+          "start": 4.391,
+          "end": 4.704
+        },
+        {
+          "text": "el",
+          "start": 4.715,
+          "end": 4.793
+        },
+        {
+          "text": "cambio",
+          "start": 4.804,
+          "end": 5.105
+        },
+        {
+          "text": "está",
+          "start": 5.116,
+          "end": 5.306
+        },
+        {
+          "text": "en",
+          "start": 5.317,
+          "end": 5.407
+        },
+        {
+          "text": "gastar",
+          "start": 5.418,
+          "end": 5.73
+        },
+        {
+          "text": "cómputo",
+          "start": 5.741,
+          "end": 6.166
+        },
+        {
+          "text": "cuando",
+          "start": 6.177,
+          "end": 6.422
+        },
+        {
+          "text": "responden",
+          "start": 6.433,
+          "end": 7.081
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 8.072,
+      "end": 19.28,
+      "scene_end": 19.5,
+      "duration": 11.208,
+      "sub": "Un modelo clásico escupe la respuesta de golpe, como un reflejo. Un modelo de razonamiento dedica tokens internos a comprobar pasos, descartar rutas y corregir errores antes de hablarte.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 8.169,
+          "end": 8.359
+        },
+        {
+          "text": "modelo",
+          "start": 8.37,
+          "end": 8.672
+        },
+        {
+          "text": "clásico",
+          "start": 8.683,
+          "end": 9.096
+        },
+        {
+          "text": "escupe",
+          "start": 9.107,
+          "end": 9.43
+        },
+        {
+          "text": "la",
+          "start": 9.442,
+          "end": 9.52
+        },
+        {
+          "text": "respuesta",
+          "start": 9.531,
+          "end": 9.955
+        },
+        {
+          "text": "de",
+          "start": 9.966,
+          "end": 10.044
+        },
+        {
+          "text": "golpe",
+          "start": 10.056,
+          "end": 10.435
+        },
+        {
+          "text": "como",
+          "start": 10.614,
+          "end": 10.814
+        },
+        {
+          "text": "un",
+          "start": 10.826,
+          "end": 10.937
+        },
+        {
+          "text": "reflejo",
+          "start": 10.948,
+          "end": 11.551
+        },
+        {
+          "text": "Un",
+          "start": 12.318,
+          "end": 12.53
+        },
+        {
+          "text": "modelo",
+          "start": 12.542,
+          "end": 12.843
+        },
+        {
+          "text": "de",
+          "start": 12.854,
+          "end": 12.932
+        },
+        {
+          "text": "razonamiento",
+          "start": 12.943,
+          "end": 13.49
+        },
+        {
+          "text": "dedica",
+          "start": 13.501,
+          "end": 13.814
+        },
+        {
+          "text": "tokens",
+          "start": 13.825,
+          "end": 14.227
+        },
+        {
+          "text": "internos",
+          "start": 14.238,
+          "end": 14.662
+        },
+        {
+          "text": "a",
+          "start": 14.673,
+          "end": 14.707
+        },
+        {
+          "text": "comprobar",
+          "start": 14.718,
+          "end": 15.131
+        },
+        {
+          "text": "pasos",
+          "start": 15.142,
+          "end": 15.566
+        },
+        {
+          "text": "descartar",
+          "start": 15.831,
+          "end": 16.434
+        },
+        {
+          "text": "rutas",
+          "start": 16.445,
+          "end": 16.78
+        },
+        {
+          "text": "y",
+          "start": 16.791,
+          "end": 16.825
+        },
+        {
+          "text": "corregir",
+          "start": 16.836,
+          "end": 17.238
+        },
+        {
+          "text": "errores",
+          "start": 17.249,
+          "end": 17.617
+        },
+        {
+          "text": "antes",
+          "start": 17.628,
+          "end": 17.874
+        },
+        {
+          "text": "de",
+          "start": 17.885,
+          "end": 17.941
+        },
+        {
+          "text": "hablarte",
+          "start": 17.952,
+          "end": 18.499
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 19.5,
+      "end": 30.468,
+      "scene_end": 30.688,
+      "duration": 10.968,
+      "sub": "En problemas de lógica, código o matemáticas, ese pensar más sube mucho la precisión. El problema es la factura: más tokens generados significan más latencia y más coste por consulta.",
+      "words": [
+        {
+          "text": "En",
+          "start": 19.597,
+          "end": 19.787
+        },
+        {
+          "text": "problemas",
+          "start": 19.798,
+          "end": 20.166
+        },
+        {
+          "text": "de",
+          "start": 20.178,
+          "end": 20.245
+        },
+        {
+          "text": "lógica",
+          "start": 20.256,
+          "end": 20.68
+        },
+        {
+          "text": "código",
+          "start": 20.925,
+          "end": 21.271
+        },
+        {
+          "text": "o",
+          "start": 21.283,
+          "end": 21.316
+        },
+        {
+          "text": "matemáticas",
+          "start": 21.327,
+          "end": 22.008
+        },
+        {
+          "text": "ese",
+          "start": 22.198,
+          "end": 22.354
+        },
+        {
+          "text": "pensar",
+          "start": 22.365,
+          "end": 22.7
+        },
+        {
+          "text": "más",
+          "start": 22.711,
+          "end": 22.879
+        },
+        {
+          "text": "sube",
+          "start": 22.89,
+          "end": 23.102
+        },
+        {
+          "text": "mucho",
+          "start": 23.113,
+          "end": 23.358
+        },
+        {
+          "text": "la",
+          "start": 23.37,
+          "end": 23.448
+        },
+        {
+          "text": "precisión",
+          "start": 23.459,
+          "end": 24.129
+        },
+        {
+          "text": "El",
+          "start": 24.893,
+          "end": 25.083
+        },
+        {
+          "text": "problema",
+          "start": 25.094,
+          "end": 25.429
+        },
+        {
+          "text": "es",
+          "start": 25.44,
+          "end": 25.529
+        },
+        {
+          "text": "la",
+          "start": 25.541,
+          "end": 25.619
+        },
+        {
+          "text": "factura",
+          "start": 25.63,
+          "end": 26.043
+        },
+        {
+          "text": "más",
+          "start": 26.322,
+          "end": 26.478
+        },
+        {
+          "text": "tokens",
+          "start": 26.489,
+          "end": 26.869
+        },
+        {
+          "text": "generados",
+          "start": 26.88,
+          "end": 27.293
+        },
+        {
+          "text": "significan",
+          "start": 27.304,
+          "end": 27.795
+        },
+        {
+          "text": "más",
+          "start": 27.806,
+          "end": 27.963
+        },
+        {
+          "text": "latencia",
+          "start": 27.974,
+          "end": 28.398
+        },
+        {
+          "text": "y",
+          "start": 28.409,
+          "end": 28.454
+        },
+        {
+          "text": "más",
+          "start": 28.465,
+          "end": 28.632
+        },
+        {
+          "text": "coste",
+          "start": 28.643,
+          "end": 28.9
+        },
+        {
+          "text": "por",
+          "start": 28.911,
+          "end": 29.045
+        },
+        {
+          "text": "consulta",
+          "start": 29.056,
+          "end": 29.692
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 30.688,
+      "end": 41.128,
+      "scene_end": 41.348,
+      "duration": 10.44,
+      "sub": "Por eso la ingeniería real ya no es solo pedir el modelo más pesado. Es enrutar: mandar lo simple a un modelo barato y reservar el razonamiento profundo para lo que de verdad lo exige.",
+      "words": [
+        {
+          "text": "Por",
+          "start": 30.788,
+          "end": 31.0
+        },
+        {
+          "text": "eso",
+          "start": 31.011,
+          "end": 31.19
+        },
+        {
+          "text": "la",
+          "start": 31.201,
+          "end": 31.279
+        },
+        {
+          "text": "ingeniería",
+          "start": 31.29,
+          "end": 31.781
+        },
+        {
+          "text": "real",
+          "start": 31.792,
+          "end": 32.049
+        },
+        {
+          "text": "ya",
+          "start": 32.06,
+          "end": 32.183
+        },
+        {
+          "text": "no",
+          "start": 32.194,
+          "end": 32.328
+        },
+        {
+          "text": "es",
+          "start": 32.339,
+          "end": 32.429
+        },
+        {
+          "text": "solo",
+          "start": 32.44,
+          "end": 32.641
+        },
+        {
+          "text": "pedir",
+          "start": 32.652,
+          "end": 32.886
+        },
+        {
+          "text": "el",
+          "start": 32.897,
+          "end": 32.964
+        },
+        {
+          "text": "modelo",
+          "start": 32.976,
+          "end": 33.255
+        },
+        {
+          "text": "más",
+          "start": 33.266,
+          "end": 33.444
+        },
+        {
+          "text": "pesado",
+          "start": 33.455,
+          "end": 34.002
+        },
+        {
+          "text": "Es",
+          "start": 34.764,
+          "end": 34.988
+        },
+        {
+          "text": "enrutar",
+          "start": 34.999,
+          "end": 35.534
+        },
+        {
+          "text": "mandar",
+          "start": 35.771,
+          "end": 36.207
+        },
+        {
+          "text": "lo",
+          "start": 36.218,
+          "end": 36.307
+        },
+        {
+          "text": "simple",
+          "start": 36.318,
+          "end": 36.62
+        },
+        {
+          "text": "a",
+          "start": 36.631,
+          "end": 36.664
+        },
+        {
+          "text": "un",
+          "start": 36.675,
+          "end": 36.754
+        },
+        {
+          "text": "modelo",
+          "start": 36.765,
+          "end": 37.033
+        },
+        {
+          "text": "barato",
+          "start": 37.044,
+          "end": 37.39
+        },
+        {
+          "text": "y",
+          "start": 37.401,
+          "end": 37.446
+        },
+        {
+          "text": "reservar",
+          "start": 37.457,
+          "end": 37.892
+        },
+        {
+          "text": "el",
+          "start": 37.903,
+          "end": 37.981
+        },
+        {
+          "text": "razonamiento",
+          "start": 37.992,
+          "end": 38.539
+        },
+        {
+          "text": "profundo",
+          "start": 38.55,
+          "end": 38.952
+        },
+        {
+          "text": "para",
+          "start": 38.963,
+          "end": 39.131
+        },
+        {
+          "text": "lo",
+          "start": 39.142,
+          "end": 39.231
+        },
+        {
+          "text": "que",
+          "start": 39.242,
+          "end": 39.343
+        },
+        {
+          "text": "de",
+          "start": 39.354,
+          "end": 39.432
+        },
+        {
+          "text": "verdad",
+          "start": 39.443,
+          "end": 39.734
+        },
+        {
+          "text": "lo",
+          "start": 39.745,
+          "end": 39.823
+        },
+        {
+          "text": "exige",
+          "start": 39.834,
+          "end": 40.347
+        }
+      ]
+    },
+    {
+      "id": "E-05",
+      "slug": "e05",
+      "start": 41.348,
+      "end": 47.924,
+      "scene_end": 48.374,
+      "duration": 6.576,
+      "sub": "Pensar más no es gratis: es cómputo en inferencia. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Pensar",
+          "start": 41.448,
+          "end": 41.85
+        },
+        {
+          "text": "más",
+          "start": 41.861,
+          "end": 42.04
+        },
+        {
+          "text": "no",
+          "start": 42.051,
+          "end": 42.151
+        },
+        {
+          "text": "es",
+          "start": 42.162,
+          "end": 42.252
+        },
+        {
+          "text": "gratis",
+          "start": 42.263,
+          "end": 42.653
+        },
+        {
+          "text": "es",
+          "start": 42.821,
+          "end": 42.921
+        },
+        {
+          "text": "cómputo",
+          "start": 42.932,
+          "end": 43.278
+        },
+        {
+          "text": "en",
+          "start": 43.29,
+          "end": 43.345
+        },
+        {
+          "text": "inferencia",
+          "start": 43.357,
+          "end": 44.015
+        },
+        {
+          "text": "En",
+          "start": 44.777,
+          "end": 44.967
+        },
+        {
+          "text": "Byte",
+          "start": 44.978,
+          "end": 45.156
+        },
+        {
+          "text": "Versus",
+          "start": 45.168,
+          "end": 45.536
+        },
+        {
+          "text": "A",
+          "start": 45.547,
+          "end": 45.592
+        },
+        {
+          "text": "I",
+          "start": 45.603,
+          "end": 45.636
+        },
+        {
+          "text": "la",
+          "start": 45.648,
+          "end": 45.726
+        },
+        {
+          "text": "desmontamos",
+          "start": 45.737,
+          "end": 46.317
+        },
+        {
+          "text": "paso",
+          "start": 46.328,
+          "end": 46.585
+        },
+        {
+          "text": "a",
+          "start": 46.596,
+          "end": 46.63
+        },
+        {
+          "text": "paso",
+          "start": 46.641,
+          "end": 47.143
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "scene": "E-01",
+    "start": 0.197,
+    "end": 2.867,
+    "text": "Durante años, la carrera de la\\NIA fue entrenar modelos"
+  },
+  {
+    "scene": "E-01",
+    "start": 2.887,
+    "end": 3.744,
+    "text": "{\\c&H00EED322&}más grandes{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-01",
+    "start": 4.391,
+    "end": 5.398,
+    "text": "Ahora el cambio está en"
+  },
+  {
+    "scene": "E-01",
+    "start": 5.418,
+    "end": 7.201,
+    "text": "{\\c&H000B9EF5&}gastar cómputo{\\c&H00FAF7F5&} cuando responden."
+  },
+  {
+    "scene": "E-02",
+    "start": 8.169,
+    "end": 10.555,
+    "text": "Un modelo clásico escupe la\\Nrespuesta de golpe,"
+  },
+  {
+    "scene": "E-02",
+    "start": 10.614,
+    "end": 11.671,
+    "text": "como un reflejo."
+  },
+  {
+    "scene": "E-02",
+    "start": 12.318,
+    "end": 14.653,
+    "text": "Un modelo de {\\c&H000B9EF5&}razonamiento{\\c&H00FAF7F5&}\\Ndedica {\\c&H000B9EF5&}tokens internos{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-02",
+    "start": 14.673,
+    "end": 16.771,
+    "text": "a comprobar pasos,\\Ndescartar rutas"
+  },
+  {
+    "scene": "E-02",
+    "start": 16.791,
+    "end": 18.619,
+    "text": "y {\\c&H005EC522&}corregir errores{\\c&H00FAF7F5&}\\Nantes de hablarte."
+  },
+  {
+    "scene": "E-03",
+    "start": 19.597,
+    "end": 22.128,
+    "text": "En problemas de lógica,\\Ncódigo o matemáticas,"
+  },
+  {
+    "scene": "E-03",
+    "start": 22.198,
+    "end": 24.249,
+    "text": "ese pensar más sube mucho\\Nla {\\c&H005EC522&}precisión{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 24.893,
+    "end": 26.163,
+    "text": "El problema es\\Nla {\\c&H004444EF&}factura{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-03",
+    "start": 26.322,
+    "end": 28.389,
+    "text": "más tokens generados significan\\nmás {\\c&H004444EF&}latencia{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-03",
+    "start": 28.409,
+    "end": 29.812,
+    "text": "y más {\\c&H004444EF&}coste{\\c&H00FAF7F5&} por consulta."
+  },
+  {
+    "scene": "E-04",
+    "start": 30.788,
+    "end": 32.632,
+    "text": "Por eso la ingeniería real\\Nya no es solo"
+  },
+  {
+    "scene": "E-04",
+    "start": 32.652,
+    "end": 34.122,
+    "text": "pedir el modelo más pesado."
+  },
+  {
+    "scene": "E-04",
+    "start": 34.764,
+    "end": 36.611,
+    "text": "Es {\\c&H000B9EF5&}enrutar{\\c&H00FAF7F5&}: mandar\\Nlo simple"
+  },
+  {
+    "scene": "E-04",
+    "start": 36.631,
+    "end": 37.381,
+    "text": "a un modelo {\\c&H005EC522&}barato{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 37.401,
+    "end": 38.943,
+    "text": "y reservar el {\\c&H000B9EF5&}razonamiento profundo{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 38.963,
+    "end": 40.467,
+    "text": "para lo que de verdad\\Nlo exige."
+  },
+  {
+    "scene": "E-05",
+    "start": 41.448,
+    "end": 42.773,
+    "text": "Pensar más no es {\\c&H004444EF&}gratis{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-05",
+    "start": 42.821,
+    "end": 44.135,
+    "text": "es {\\c&H000B9EF5&}cómputo en inferencia{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-05",
+    "start": 44.777,
+    "end": 45.628,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-05",
+    "start": 45.648,
+    "end": 47.493,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]
