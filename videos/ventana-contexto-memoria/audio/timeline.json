@@ -1,0 +1,802 @@
+{
+  "total_duration": 50.39,
+  "loudness_input_i": "-14.04",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 11.956,
+      "scene_end": 12.176,
+      "duration": 11.856,
+      "sub": "Que un chat «recuerde» tu última frase no significa que tenga memoria real. Por defecto, un modelo base no conserva estado entre llamadas: cada turno es casi como empezar de cero con un resumen pegado.",
+      "words": [
+        {
+          "text": "Que",
+          "start": 0.2,
+          "end": 0.39
+        },
+        {
+          "text": "un",
+          "start": 0.401,
+          "end": 0.501
+        },
+        {
+          "text": "chat",
+          "start": 0.512,
+          "end": 0.758
+        },
+        {
+          "text": "recuerde",
+          "start": 0.937,
+          "end": 1.383
+        },
+        {
+          "text": "tu",
+          "start": 1.595,
+          "end": 1.696
+        },
+        {
+          "text": "última",
+          "start": 1.707,
+          "end": 1.997
+        },
+        {
+          "text": "frase",
+          "start": 2.008,
+          "end": 2.276
+        },
+        {
+          "text": "no",
+          "start": 2.287,
+          "end": 2.376
+        },
+        {
+          "text": "significa",
+          "start": 2.388,
+          "end": 2.901
+        },
+        {
+          "text": "que",
+          "start": 2.912,
+          "end": 3.012
+        },
+        {
+          "text": "tenga",
+          "start": 3.024,
+          "end": 3.247
+        },
+        {
+          "text": "memoria",
+          "start": 3.258,
+          "end": 3.604
+        },
+        {
+          "text": "real",
+          "start": 3.615,
+          "end": 4.039
+        },
+        {
+          "text": "Por",
+          "start": 4.804,
+          "end": 5.016
+        },
+        {
+          "text": "defecto",
+          "start": 5.027,
+          "end": 5.496
+        },
+        {
+          "text": "un",
+          "start": 5.708,
+          "end": 5.786
+        },
+        {
+          "text": "modelo",
+          "start": 5.797,
+          "end": 6.076
+        },
+        {
+          "text": "base",
+          "start": 6.087,
+          "end": 6.344
+        },
+        {
+          "text": "no",
+          "start": 6.355,
+          "end": 6.456
+        },
+        {
+          "text": "conserva",
+          "start": 6.467,
+          "end": 6.88
+        },
+        {
+          "text": "estado",
+          "start": 6.891,
+          "end": 7.159
+        },
+        {
+          "text": "entre",
+          "start": 7.17,
+          "end": 7.337
+        },
+        {
+          "text": "llamadas",
+          "start": 7.349,
+          "end": 7.784
+        },
+        {
+          "text": "cada",
+          "start": 8.049,
+          "end": 8.306
+        },
+        {
+          "text": "turno",
+          "start": 8.317,
+          "end": 8.618
+        },
+        {
+          "text": "es",
+          "start": 8.629,
+          "end": 8.752
+        },
+        {
+          "text": "casi",
+          "start": 8.763,
+          "end": 8.998
+        },
+        {
+          "text": "como",
+          "start": 9.009,
+          "end": 9.199
+        },
+        {
+          "text": "empezar",
+          "start": 9.21,
+          "end": 9.567
+        },
+        {
+          "text": "de",
+          "start": 9.578,
+          "end": 9.679
+        },
+        {
+          "text": "cero",
+          "start": 9.69,
+          "end": 9.924
+        },
+        {
+          "text": "con",
+          "start": 9.935,
+          "end": 10.08
+        },
+        {
+          "text": "un",
+          "start": 10.092,
+          "end": 10.181
+        },
+        {
+          "text": "resumen",
+          "start": 10.192,
+          "end": 10.616
+        },
+        {
+          "text": "pegado",
+          "start": 10.627,
+          "end": 11.174
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 12.176,
+      "end": 23.768,
+      "scene_end": 23.988,
+      "duration": 11.592,
+      "sub": "La ventana de contexto es su mesa de trabajo, como la RAM: todo lo que cabe ahí en ese momento. La memoria es el archivo o el disco duro: dónde guardas datos fuera de la conversación para traerlos cuando toca.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.273,
+          "end": 12.463
+        },
+        {
+          "text": "ventana",
+          "start": 12.474,
+          "end": 12.809
+        },
+        {
+          "text": "de",
+          "start": 12.82,
+          "end": 12.898
+        },
+        {
+          "text": "contexto",
+          "start": 12.91,
+          "end": 13.412
+        },
+        {
+          "text": "es",
+          "start": 13.423,
+          "end": 13.523
+        },
+        {
+          "text": "su",
+          "start": 13.535,
+          "end": 13.635
+        },
+        {
+          "text": "mesa",
+          "start": 13.646,
+          "end": 13.869
+        },
+        {
+          "text": "de",
+          "start": 13.88,
+          "end": 13.959
+        },
+        {
+          "text": "trabajo",
+          "start": 13.97,
+          "end": 14.439
+        },
+        {
+          "text": "como",
+          "start": 14.651,
+          "end": 14.851
+        },
+        {
+          "text": "la",
+          "start": 14.863,
+          "end": 14.952
+        },
+        {
+          "text": "RAM",
+          "start": 14.963,
+          "end": 15.22
+        },
+        {
+          "text": "todo",
+          "start": 15.465,
+          "end": 15.655
+        },
+        {
+          "text": "lo",
+          "start": 15.666,
+          "end": 15.755
+        },
+        {
+          "text": "que",
+          "start": 15.767,
+          "end": 15.867
+        },
+        {
+          "text": "cabe",
+          "start": 15.878,
+          "end": 16.101
+        },
+        {
+          "text": "ahí",
+          "start": 16.113,
+          "end": 16.258
+        },
+        {
+          "text": "en",
+          "start": 16.269,
+          "end": 16.358
+        },
+        {
+          "text": "ese",
+          "start": 16.369,
+          "end": 16.526
+        },
+        {
+          "text": "momento",
+          "start": 16.537,
+          "end": 17.095
+        },
+        {
+          "text": "La",
+          "start": 17.86,
+          "end": 18.06
+        },
+        {
+          "text": "memoria",
+          "start": 18.072,
+          "end": 18.429
+        },
+        {
+          "text": "es",
+          "start": 18.44,
+          "end": 18.551
+        },
+        {
+          "text": "el",
+          "start": 18.563,
+          "end": 18.641
+        },
+        {
+          "text": "archivo",
+          "start": 18.652,
+          "end": 19.054
+        },
+        {
+          "text": "o",
+          "start": 19.065,
+          "end": 19.132
+        },
+        {
+          "text": "el",
+          "start": 19.143,
+          "end": 19.221
+        },
+        {
+          "text": "disco",
+          "start": 19.232,
+          "end": 19.5
+        },
+        {
+          "text": "duro",
+          "start": 19.511,
+          "end": 19.779
+        },
+        {
+          "text": "dónde",
+          "start": 20.014,
+          "end": 20.192
+        },
+        {
+          "text": "guardas",
+          "start": 20.203,
+          "end": 20.493
+        },
+        {
+          "text": "datos",
+          "start": 20.505,
+          "end": 20.772
+        },
+        {
+          "text": "fuera",
+          "start": 20.784,
+          "end": 20.984
+        },
+        {
+          "text": "de",
+          "start": 20.996,
+          "end": 21.063
+        },
+        {
+          "text": "la",
+          "start": 21.074,
+          "end": 21.141
+        },
+        {
+          "text": "conversación",
+          "start": 21.152,
+          "end": 21.743
+        },
+        {
+          "text": "para",
+          "start": 21.755,
+          "end": 21.911
+        },
+        {
+          "text": "traerlos",
+          "start": 21.922,
+          "end": 22.301
+        },
+        {
+          "text": "cuando",
+          "start": 22.313,
+          "end": 22.558
+        },
+        {
+          "text": "toca",
+          "start": 22.569,
+          "end": 22.993
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 23.988,
+      "end": 35.724,
+      "scene_end": 35.944,
+      "duration": 11.736,
+      "sub": "El error típico es inflar el contexto con PDFs enormes esperando milagros. Cuando la mesa se llena, la atención se diluye, suben los costes y los detalles clave del medio se pierden con facilidad.",
+      "words": [
+        {
+          "text": "El",
+          "start": 24.105,
+          "end": 24.25
+        },
+        {
+          "text": "error",
+          "start": 24.261,
+          "end": 24.496
+        },
+        {
+          "text": "típico",
+          "start": 24.507,
+          "end": 24.864
+        },
+        {
+          "text": "es",
+          "start": 24.875,
+          "end": 24.998
+        },
+        {
+          "text": "inflar",
+          "start": 25.009,
+          "end": 25.299
+        },
+        {
+          "text": "el",
+          "start": 25.31,
+          "end": 25.388
+        },
+        {
+          "text": "contexto",
+          "start": 25.4,
+          "end": 25.902
+        },
+        {
+          "text": "con",
+          "start": 25.913,
+          "end": 26.114
+        },
+        {
+          "text": "PDFs",
+          "start": 26.125,
+          "end": 26.761
+        },
+        {
+          "text": "enormes",
+          "start": 26.772,
+          "end": 27.141
+        },
+        {
+          "text": "esperando",
+          "start": 27.152,
+          "end": 27.554
+        },
+        {
+          "text": "milagros",
+          "start": 27.565,
+          "end": 28.167
+        },
+        {
+          "text": "Cuando",
+          "start": 28.938,
+          "end": 29.25
+        },
+        {
+          "text": "la",
+          "start": 29.261,
+          "end": 29.339
+        },
+        {
+          "text": "mesa",
+          "start": 29.35,
+          "end": 29.585
+        },
+        {
+          "text": "se",
+          "start": 29.596,
+          "end": 29.719
+        },
+        {
+          "text": "llena",
+          "start": 29.73,
+          "end": 29.975
+        },
+        {
+          "text": "la",
+          "start": 30.243,
+          "end": 30.321
+        },
+        {
+          "text": "atención",
+          "start": 30.333,
+          "end": 30.746
+        },
+        {
+          "text": "se",
+          "start": 30.757,
+          "end": 30.846
+        },
+        {
+          "text": "diluye",
+          "start": 30.857,
+          "end": 31.292
+        },
+        {
+          "text": "suben",
+          "start": 31.547,
+          "end": 31.915
+        },
+        {
+          "text": "los",
+          "start": 31.926,
+          "end": 32.082
+        },
+        {
+          "text": "costes",
+          "start": 32.093,
+          "end": 32.451
+        },
+        {
+          "text": "y",
+          "start": 32.462,
+          "end": 32.495
+        },
+        {
+          "text": "los",
+          "start": 32.506,
+          "end": 32.64
+        },
+        {
+          "text": "detalles",
+          "start": 32.651,
+          "end": 33.064
+        },
+        {
+          "text": "clave",
+          "start": 33.076,
+          "end": 33.31
+        },
+        {
+          "text": "del",
+          "start": 33.321,
+          "end": 33.466
+        },
+        {
+          "text": "medio",
+          "start": 33.477,
+          "end": 33.756
+        },
+        {
+          "text": "se",
+          "start": 33.767,
+          "end": 33.913
+        },
+        {
+          "text": "pierden",
+          "start": 33.924,
+          "end": 34.247
+        },
+        {
+          "text": "con",
+          "start": 34.259,
+          "end": 34.404
+        },
+        {
+          "text": "facilidad",
+          "start": 34.415,
+          "end": 34.95
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 35.944,
+      "end": 42.832,
+      "scene_end": 43.052,
+      "duration": 6.888,
+      "sub": "En producción suele ganar la combinación: recuperar solo lo relevante, guardar hechos estables aparte y limpiar el ruido.",
+      "words": [
+        {
+          "text": "En",
+          "start": 36.044,
+          "end": 36.256
+        },
+        {
+          "text": "producción",
+          "start": 36.267,
+          "end": 36.747
+        },
+        {
+          "text": "suele",
+          "start": 36.758,
+          "end": 36.959
+        },
+        {
+          "text": "ganar",
+          "start": 36.97,
+          "end": 37.216
+        },
+        {
+          "text": "la",
+          "start": 37.227,
+          "end": 37.305
+        },
+        {
+          "text": "combinación",
+          "start": 37.316,
+          "end": 37.908
+        },
+        {
+          "text": "recuperar",
+          "start": 38.153,
+          "end": 38.667
+        },
+        {
+          "text": "solo",
+          "start": 38.678,
+          "end": 38.879
+        },
+        {
+          "text": "lo",
+          "start": 38.89,
+          "end": 38.968
+        },
+        {
+          "text": "relevante",
+          "start": 38.979,
+          "end": 39.515
+        },
+        {
+          "text": "guardar",
+          "start": 39.8,
+          "end": 40.19
+        },
+        {
+          "text": "hechos",
+          "start": 40.202,
+          "end": 40.436
+        },
+        {
+          "text": "estables",
+          "start": 40.447,
+          "end": 40.827
+        },
+        {
+          "text": "aparte",
+          "start": 40.838,
+          "end": 41.161
+        },
+        {
+          "text": "y",
+          "start": 41.173,
+          "end": 41.206
+        },
+        {
+          "text": "limpiar",
+          "start": 41.217,
+          "end": 41.541
+        },
+        {
+          "text": "el",
+          "start": 41.552,
+          "end": 41.641
+        },
+        {
+          "text": "ruido",
+          "start": 41.652,
+          "end": 42.065
+        }
+      ]
+    },
+    {
+      "id": "E-05",
+      "slug": "e05",
+      "start": 43.052,
+      "end": 49.94,
+      "scene_end": 50.39,
+      "duration": 6.888,
+      "sub": "Contexto no es memoria: es lo que cabe sobre la mesa. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Contexto",
+          "start": 43.152,
+          "end": 43.71
+        },
+        {
+          "text": "no",
+          "start": 43.721,
+          "end": 43.877
+        },
+        {
+          "text": "es",
+          "start": 43.889,
+          "end": 43.989
+        },
+        {
+          "text": "memoria",
+          "start": 44.0,
+          "end": 44.447
+        },
+        {
+          "text": "es",
+          "start": 44.648,
+          "end": 44.77
+        },
+        {
+          "text": "lo",
+          "start": 44.781,
+          "end": 44.871
+        },
+        {
+          "text": "que",
+          "start": 44.882,
+          "end": 44.982
+        },
+        {
+          "text": "cabe",
+          "start": 44.994,
+          "end": 45.217
+        },
+        {
+          "text": "sobre",
+          "start": 45.228,
+          "end": 45.462
+        },
+        {
+          "text": "la",
+          "start": 45.473,
+          "end": 45.552
+        },
+        {
+          "text": "mesa",
+          "start": 45.563,
+          "end": 46.02
+        },
+        {
+          "text": "En",
+          "start": 46.782,
+          "end": 46.972
+        },
+        {
+          "text": "Byte",
+          "start": 46.983,
+          "end": 47.162
+        },
+        {
+          "text": "Versus",
+          "start": 47.173,
+          "end": 47.541
+        },
+        {
+          "text": "A",
+          "start": 47.552,
+          "end": 47.597
+        },
+        {
+          "text": "I",
+          "start": 47.608,
+          "end": 47.642
+        },
+        {
+          "text": "la",
+          "start": 47.653,
+          "end": 47.731
+        },
+        {
+          "text": "desmontamos",
+          "start": 47.742,
+          "end": 48.323
+        },
+        {
+          "text": "paso",
+          "start": 48.334,
+          "end": 48.59
+        },
+        {
+          "text": "a",
+          "start": 48.602,
+          "end": 48.635
+        },
+        {
+          "text": "paso",
+          "start": 48.646,
+          "end": 49.148
+        }
+      ]
+    }
+  ]
+}

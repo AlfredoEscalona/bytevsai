@@ -15,6 +15,9 @@ videos/**/*.wav
 videos/**/*.m4a
 videos/**/*.mp3
 videos/**/tmp/
+# Frames y prompts de trabajo por vídeo (regenerables; no versionar)
+videos/**/*.png
+videos/**/*.txt
 
 # Archivos fuente pesados (opcional: quitar si se usa Git LFS)
 assets/**/*.mp4

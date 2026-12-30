@@ -50,7 +50,17 @@
 
 | `modelos-razonamiento-inferencia` | Modelos de razonamiento: gastar cómputo en inferencia y enrutado (Short/Reel/TikTok) | producido (exports validados 2026-12-30; sin publicar, pendiente prueba en apps reales) | SDD en `videos/modelos-razonamiento-inferencia/`; guion del usuario (`131` palabras, `E-01`–`E-05`), hechos `F-01`–`F-06` verificados (OpenAI o1, Snell et al. arXiv:2408.03314, DeepSeek-R1 arXiv:2501.12948, Wei et al. arXiv:2201.11903, Anthropic *routing*). Sin cifras de precio/latencia inventadas: barras cualitativas ilustrativas. Voz TTS `48,37 s` (`-14,04 LUFS`, TP export `-1,55 dBTP`), gráficos HTML→PNG, subtítulos por `WordBoundary` (24 cues). Exports `outputs/{reels,tiktok}/modelos-razonamiento-inferencia-*.mp4` validados (`ffprobe`/decodificación/`loudnorm`/revisión visual). Método: pipeline determinista HTML+FFmpeg (no vídeo generativo) para no deformar texto/diagramas. |
 
+| `ventana-contexto-memoria` | Ventana de contexto, memoria externa y recuperación | producido (2026-12-30), validación técnica completa; escucha/prueba en apps pendientes | 50,4 s; dirección visual tridimensional aprobada, 4 ilustraciones, 12 planos, 26 cues; logo/título desde frame 0. Audio -14,04 LUFS / -1,56 dBTP. SDD y evidencias en `videos/ventana-contexto-memoria/`; ver T-09. |
+
 ## Errores conocidos y soluciones aplicadas
+
+- **2026-12-30 — Voz de `ventana-contexto-memoria`:** ejecución en sandbox sin resolución DNS; petición de acceso de red rechazada por revisión automática porque enviaría el guion a `speech.platform.bing.com` sin consentimiento específico. Tras el «procede» del usuario a la solicitud concreta de autorización, se reintentó con acceso de red autorizado y se generó la voz. Incidencia resuelta sin sustituir el destino.
+
+## Producciones en curso
+
+- **`ventana-contexto-memoria` (2026-12-30):** producido, exports validados técnicamente; pendiente escucha humana y prueba en apps (T-09). Usuario aprobó dirección v1 y envío TTS mediante «procede». Duración 50,4 s; audio final -14,04 LUFS / -1,56 dBTP; 4 ilustraciones generadas con imagegen, 12 planos/reencuadres, 26 cues ASS y logo/título originales desde frame 0 durante 4,8 s. Exports `outputs/reels/ventana-contexto-memoria-reels.mp4` y `outputs/tiktok/ventana-contexto-memoria-tiktok.mp4`. Evidencias y SDD en `videos/ventana-contexto-memoria/`. La sesión pudo inspeccionar imágenes, no percibir el audio retornado por Video Understanding; CA-06 queda pendiente de escucha. Sin publicar.
+
+## Incidencias históricas resueltas
 
 - **`libass` `BorderStyle=3` con alpha + cambios de color inline:** genera franjas verticales más oscuras por solapamiento entre spans. **Solución:** usar `OutlineColour` opaco (`&H00140F0B`) en los estilos con caja (`SubtitleBox`, `Hook`, `TechTag`, `AITag`, `Code`) y `Default` con `BorderStyle=1` (`Outline=5, Shadow=2`) cuando se quiera estética limpia sin caja.
 - **Metadatos `BT.709` en `libx264` desde entrada sin etiquetar:** pasar solo `-color_primaries`/`-color_trc`/`-colorspace` deja `color_transfer=unknown` y `color_primaries=unknown`. **Solución:** añadir `out_color_matrix=bt709:out_range=tv` en `scale` y `setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv` en `-vf` junto a los flags de codificación (solo para fuentes SDR; aplicar *tone mapping* previo en HDR).

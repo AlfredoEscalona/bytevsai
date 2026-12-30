@@ -1,0 +1,157 @@
+[
+  {
+    "shot": 1,
+    "start": 0.0,
+    "end": 4.8,
+    "art": "e01",
+    "logo": true,
+    "texts": [
+      "Ventana de contexto",
+      "vs. memoria",
+      "Recordar no es guardar.",
+      "CONTEXTO",
+      "MEMORIA EXTERNA"
+    ]
+  },
+  {
+    "shot": 2,
+    "start": 4.8,
+    "end": 8.033333333333333,
+    "art": "e02",
+    "logo": false,
+    "texts": [
+      "LLAMADAS INDEPENDIENTES",
+      "El modelo no guarda\nel turno anterior.",
+      "El estado lo gestiona la aplicación."
+    ]
+  },
+  {
+    "shot": 3,
+    "start": 8.033333333333333,
+    "end": 12.166666666666666,
+    "art": "e02",
+    "logo": false,
+    "texts": [
+      "LA APLICACIÓN CONECTA LOS TURNOS",
+      "Historial o resumen.\nDe nuevo, en contexto.",
+      "No siempre es un resumen."
+    ]
+  },
+  {
+    "shot": 4,
+    "start": 12.166666666666666,
+    "end": 17.866666666666667,
+    "art": "e02",
+    "logo": false,
+    "texts": [
+      "CONTEXTO · AHORA",
+      "La mesa\nde trabajo.",
+      "Analogía · presupuesto de tokens",
+      "ENTRADA + SALIDA"
+    ]
+  },
+  {
+    "shot": 5,
+    "start": 17.866666666666667,
+    "end": 24.0,
+    "art": "e01",
+    "logo": false,
+    "texts": [
+      "MEMORIA EXTERNA · PERSISTE",
+      "El archivo\nfuera del chat.",
+      "Datos guardados por la aplicación.",
+      "SE RECUPERAN CUANDO HACEN FALTA"
+    ]
+  },
+  {
+    "shot": 6,
+    "start": 24.0,
+    "end": 28.933333333333334,
+    "art": "e03",
+    "logo": false,
+    "texts": [
+      "MÁS NO SIEMPRE ES MEJOR",
+      "Más contexto\nno garantiza acierto.",
+      "Esquema ilustrativo · sin métricas inventadas"
+    ]
+  },
+  {
+    "shot": 7,
+    "start": 28.933333333333334,
+    "end": 32.46666666666667,
+    "art": "e03",
+    "logo": false,
+    "texts": [
+      "LA MESA SE LLENA",
+      "El ruido\ncompite con la señal.",
+      "Coste según modelo y caché."
+    ]
+  },
+  {
+    "shot": 8,
+    "start": 32.46666666666667,
+    "end": 35.93333333333333,
+    "art": "e03",
+    "logo": false,
+    "texts": [
+      "LO IMPORTANTE PUEDE PASAR DESAPERCIBIDO",
+      "¿Y el detalle\nque quedó en medio?",
+      "Depende del modelo y la tarea.",
+      "Lost in the Middle · Liu et al., 2023"
+    ]
+  },
+  {
+    "shot": 9,
+    "start": 35.93333333333333,
+    "end": 39.8,
+    "art": "e04",
+    "logo": false,
+    "texts": [
+      "DEL ARCHIVO A LA MESA",
+      "Recupera solo\nlo relevante.",
+      "ARCHIVO",
+      "RECUPERA",
+      "CONTEXTO",
+      "Esquema ilustrativo"
+    ]
+  },
+  {
+    "shot": 10,
+    "start": 39.8,
+    "end": 43.06666666666667,
+    "art": "e04",
+    "logo": false,
+    "texts": [
+      "MENOS RUIDO · MÁS FOCO",
+      "Guardar fuera.\nTraer cuando toca.",
+      "MEMORIA EXTERNA",
+      "CONTEXTO ÚTIL"
+    ]
+  },
+  {
+    "shot": 11,
+    "start": 43.06666666666667,
+    "end": 46.766666666666666,
+    "art": "e02",
+    "logo": false,
+    "texts": [
+      "LA IDEA CLAVE",
+      "Contexto\nno es memoria.",
+      "Es lo que cabe sobre la mesa."
+    ]
+  },
+  {
+    "shot": 12,
+    "start": 46.766666666666666,
+    "end": 50.4,
+    "art": "e01",
+    "logo": true,
+    "texts": [
+      "ByteVsAI",
+      "Paso a paso.",
+      "Contexto ≠ memoria",
+      "MESA",
+      "ARCHIVO"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "reels": {
+    "path": "outputs/reels/ventana-contexto-memoria-reels.mp4",
+    "duration": 50.4,
+    "lufs": -14.04,
+    "true_peak_dbtp": -1.56,
+    "size_bytes": 8642322,
+    "technical_checks": "pass",
+    "decode": "pass",
+    "faststart": true,
+    "audio_listening": "pending: active model cannot perceive returned audio",
+    "in_app_preview": "pending"
+  },
+  "tiktok": {
+    "path": "outputs/tiktok/ventana-contexto-memoria-tiktok.mp4",
+    "duration": 50.4,
+    "lufs": -14.04,
+    "true_peak_dbtp": -1.56,
+    "size_bytes": 8661498,
+    "technical_checks": "pass",
+    "decode": "pass",
+    "faststart": true,
+    "audio_listening": "pending: active model cannot perceive returned audio",
+    "in_app_preview": "pending"
+  },
+  "subtitles": {
+    "cues": 26,
+    "text_fidelity": "pass",
+    "word_boundary_alignment": "pass; generated TTS boundaries, no independent listening verification"
+  }
+}

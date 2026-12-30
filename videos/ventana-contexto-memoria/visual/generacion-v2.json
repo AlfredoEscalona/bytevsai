@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "tool": "image_gen.imagegen",
+  "assets": [
+    {
+      "path": "visual/e03-art-v1.png",
+      "prompt": "Use case: stylized-concept. NEW educational portrait 9:16 illustration matching reference image 1's physical world. Concept: an overflowing context worktable with a relevant detail lost among too many documents. A single beautiful dark graphite worktable with translucent CYAN glass desktop, three-quarter elevated camera, has a large but believable jumble of cream paper sheets, several thick paper stacks and open folders on top. At the center of the tabletop a small AMBER document edge is half-hidden under the cream sheets, caught by a narrow warm spotlight. The scene must read as overloaded desk, NOT garbage. The table occupies middle band of portrait y35%-65% and x10%-80%, in spacious dark navy studio #0B0F14. Cyan edge light, subtle amber spotlight revealing hidden center, physically convincing paper texture, brushed metal, crisp cinematic 3D editorial rendering, similar quality and materials to reference. No filing cabinet in this frame. No humans, no robot, no brain, no text, no writing, no numbers, no logos, no chart or UI. Large dark negative space at top 30% for typography and below 68% for subtitles. NOT a numeric benchmark. High production value. Portrait 9:16."
+    },
+    {
+      "path": "visual/e02-art-v1.png",
+      "prompt": "Use case: stylized-concept. A NEW portrait 9:16 close educational scene in the same premium physical miniature world as reference. Context as a limited work surface. A single beautiful graphite worktable with transparent CYAN glass desktop in an almost black navy studio, elevated three-quarter angle. Only THREE clearly separate cream paper sheets lying neatly on the desk, plenty of free work surface. No cabinet. On the desk a very subtle thin cyan perimeter of light emphasizes its finite surface. Focus on material craft: translucent beveled glass, brushed metal legs, tactile paper, soft cyan bounce, delicate warm amber light on paper corners. Hero occupies middle band y35%-65% of canvas, x10%-80%. Spacious dark negative area above 32% and below 68% for later exact text/subtitles. Cinematic 3D editorial/product rendering, clean and beautiful. No people, no robots, no brains, no labels, no text, no writing, no numbers, no logos, no arrows, no UI panels. Match the reference's lighting and premium style. Portrait 9:16."
+    }
+  ]
+}
