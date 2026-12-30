@@ -28,7 +28,7 @@
 
 | Recurso | Ruta o fuente | Disponible / pendiente | Procedencia y permiso de uso | Derivado previsto |
 | --- | --- | --- | --- | --- |
-| Logo ByteVsAI | `assets/bytevsai_logo.jpeg` (desde la raíz) | Comprobar antes de producir | Recurso de marca aportado por el usuario; original inmutable | Composición de apertura; derivados en la carpeta del vídeo si son necesarios |
+| Logo ByteVsAI | `assets/byte-vs-ai-logo/byte-vs-ai-logo.png` (desde la raíz) | Comprobar antes de producir | Recurso de marca aportado por el usuario; original inmutable | Composición de apertura; derivados en la carpeta del vídeo si son necesarios |
 
 Guardar derivados en la carpeta del vídeo; los originales de `assets/` son inmutables.
 

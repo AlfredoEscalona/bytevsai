@@ -1,0 +1,147 @@
+[
+  {
+    "text": "Un",
+    "start": 0.096,
+    "end": 0.283
+  },
+  {
+    "text": "modelo",
+    "start": 0.294,
+    "end": 0.565
+  },
+  {
+    "text": "de",
+    "start": 0.575,
+    "end": 0.679
+  },
+  {
+    "text": "IA",
+    "start": 0.69,
+    "end": 0.856
+  },
+  {
+    "text": "puede",
+    "start": 0.867,
+    "end": 1.096
+  },
+  {
+    "text": "ser",
+    "start": 1.106,
+    "end": 1.273
+  },
+  {
+    "text": "gigante",
+    "start": 1.283,
+    "end": 1.669
+  },
+  {
+    "text": "y",
+    "start": 1.679,
+    "end": 1.742
+  },
+  {
+    "text": "aun",
+    "start": 2.002,
+    "end": 2.148
+  },
+  {
+    "text": "así",
+    "start": 2.158,
+    "end": 2.408
+  },
+  {
+    "text": "no",
+    "start": 2.679,
+    "end": 2.762
+  },
+  {
+    "text": "encender",
+    "start": 2.773,
+    "end": 3.169
+  },
+  {
+    "text": "todo",
+    "start": 3.179,
+    "end": 3.356
+  },
+  {
+    "text": "el",
+    "start": 3.367,
+    "end": 3.45
+  },
+  {
+    "text": "cerebro",
+    "start": 3.46,
+    "end": 3.762
+  },
+  {
+    "text": "cada",
+    "start": 3.773,
+    "end": 3.95
+  },
+  {
+    "text": "vez",
+    "start": 3.96,
+    "end": 4.137
+  },
+  {
+    "text": "que",
+    "start": 4.148,
+    "end": 4.231
+  },
+  {
+    "text": "te",
+    "start": 4.242,
+    "end": 4.315
+  },
+  {
+    "text": "responde",
+    "start": 4.325,
+    "end": 4.856
+  },
+  {
+    "text": "Ese",
+    "start": 5.567,
+    "end": 5.827
+  },
+  {
+    "text": "truco",
+    "start": 5.838,
+    "end": 6.098
+  },
+  {
+    "text": "se",
+    "start": 6.108,
+    "end": 6.212
+  },
+  {
+    "text": "llama",
+    "start": 6.223,
+    "end": 6.39
+  },
+  {
+    "text": "Mixture",
+    "start": 6.4,
+    "end": 6.723
+  },
+  {
+    "text": "of",
+    "start": 6.733,
+    "end": 6.827
+  },
+  {
+    "text": "Experts",
+    "start": 6.838,
+    "end": 7.254
+  },
+  {
+    "text": "o",
+    "start": 7.494,
+    "end": 7.515
+  },
+  {
+    "text": "MoE",
+    "start": 7.525,
+    "end": 7.869
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "scene": "E-01",
+    "start": 0.196,
+    "end": 1.759,
+    "text": "Un modelo de IA puede\\Nser gigante"
+  },
+  {
+    "scene": "E-01",
+    "start": 1.779,
+    "end": 3.853,
+    "text": "y aun así no encender todo\\Nel {\\c&H000B9EF5&}cerebro{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-01",
+    "start": 3.873,
+    "end": 5.076,
+    "text": "cada vez que\\nte responde."
+  },
+  {
+    "scene": "E-01",
+    "start": 5.667,
+    "end": 6.48,
+    "text": "Ese truco se llama"
+  },
+  {
+    "scene": "E-01",
+    "start": 6.5,
+    "end": 8.089,
+    "text": "{\\c&H000B9EF5&}Mixture of Experts{\\c&H00FAF7F5&}, o MoE."
+  },
+  {
+    "scene": "E-02",
+    "start": 9.008,
+    "end": 11.05,
+    "text": "En un modelo {\\c&H00EED322&}denso{\\c&H00FAF7F5&}\\ntradicional, cada palabra"
+  },
+  {
+    "scene": "E-02",
+    "start": 11.07,
+    "end": 13.138,
+    "text": "que procesa pasa por\\ntodos sus parámetros."
+  },
+  {
+    "scene": "E-02",
+    "start": 13.729,
+    "end": 15.24,
+    "text": "Es como pedirle a\\nun hospital entero"
+  },
+  {
+    "scene": "E-02",
+    "start": 15.26,
+    "end": 16.177,
+    "text": "que se reúna en\\nuna sala"
+  },
+  {
+    "scene": "E-02",
+    "start": 16.197,
+    "end": 17.88,
+    "text": "solo para recetarte\\nun ibuprofeno."
+  },
+  {
+    "scene": "E-03",
+    "start": 18.804,
+    "end": 21.226,
+    "text": "Con {\\c&H000B9EF5&}MoE{\\c&H00FAF7F5&}, la red se divide\\nen especialistas."
+  },
+  {
+    "scene": "E-03",
+    "start": 21.82,
+    "end": 24.295,
+    "text": "Delante hay un {\\c&H000B9EF5&}router{\\c&H00FAF7F5&},\\nuna especie de recepcionista,"
+  },
+  {
+    "scene": "E-03",
+    "start": 24.441,
+    "end": 25.953,
+    "text": "que decide qué {\\c&H000B9EF5&}dos o tres expertos{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-03",
+    "start": 25.973,
+    "end": 27.494,
+    "text": "son los más adecuados\\npara cada token"
+  },
+  {
+    "scene": "E-03",
+    "start": 27.514,
+    "end": 28.801,
+    "text": "y deja el {\\c&H00EED322&}resto apagado{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 29.728,
+    "end": 32.046,
+    "text": "Así tienes el conocimiento\\nacumulado de un gigante,"
+  },
+  {
+    "scene": "E-04",
+    "start": 32.161,
+    "end": 33.881,
+    "text": "pero en cada paso solo\\npagas el {\\c&H005EC522&}cómputo{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 33.901,
+    "end": 35.417,
+    "text": "de un modelo mucho\\nmás pequeño."
+  },
+  {
+    "scene": "E-04",
+    "start": 36.011,
+    "end": 37.183,
+    "text": "El truco no es {\\c&H004444EF&}gratis{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-04",
+    "start": 37.261,
+    "end": 39.444,
+    "text": "todos esos expertos siguen\\nocupando memoria {\\c&H004444EF&}VRAM{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-04",
+    "start": 39.532,
+    "end": 40.412,
+    "text": "aunque no trabajen,"
+  },
+  {
+    "scene": "E-04",
+    "start": 40.553,
+    "end": 42.402,
+    "text": "y si el {\\c&H000B9EF5&}router{\\c&H00FAF7F5&} reparte mal\\nel tráfico,"
+  },
+  {
+    "scene": "E-04",
+    "start": 42.48,
+    "end": 43.892,
+    "text": "el rendimiento {\\c&H004444EF&}se resiente{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-05",
+    "start": 44.804,
+    "end": 46.924,
+    "text": "Menos fuerza bruta y\\nmás {\\c&H000B9EF5&}especialización{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-05",
+    "start": 47.514,
+    "end": 48.307,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-05",
+    "start": 48.327,
+    "end": 50.073,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

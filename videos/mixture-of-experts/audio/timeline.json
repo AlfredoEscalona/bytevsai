@@ -1,0 +1,867 @@
+{
+  "total_duration": 50.894,
+  "loudness_input_i": "-14.06",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 8.692,
+      "scene_end": 8.912,
+      "duration": 8.592,
+      "sub": "Un modelo de IA puede ser gigante y, aun así, no encender todo el cerebro cada vez que te responde. Ese truco se llama Mixture of Experts, o MoE.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.196,
+          "end": 0.383
+        },
+        {
+          "text": "modelo",
+          "start": 0.394,
+          "end": 0.665
+        },
+        {
+          "text": "de",
+          "start": 0.675,
+          "end": 0.779
+        },
+        {
+          "text": "IA",
+          "start": 0.79,
+          "end": 0.956
+        },
+        {
+          "text": "puede",
+          "start": 0.967,
+          "end": 1.196
+        },
+        {
+          "text": "ser",
+          "start": 1.206,
+          "end": 1.373
+        },
+        {
+          "text": "gigante",
+          "start": 1.383,
+          "end": 1.769
+        },
+        {
+          "text": "y",
+          "start": 1.779,
+          "end": 1.842
+        },
+        {
+          "text": "aun",
+          "start": 2.102,
+          "end": 2.248
+        },
+        {
+          "text": "así",
+          "start": 2.258,
+          "end": 2.508
+        },
+        {
+          "text": "no",
+          "start": 2.779,
+          "end": 2.862
+        },
+        {
+          "text": "encender",
+          "start": 2.873,
+          "end": 3.269
+        },
+        {
+          "text": "todo",
+          "start": 3.279,
+          "end": 3.456
+        },
+        {
+          "text": "el",
+          "start": 3.467,
+          "end": 3.55
+        },
+        {
+          "text": "cerebro",
+          "start": 3.56,
+          "end": 3.862
+        },
+        {
+          "text": "cada",
+          "start": 3.873,
+          "end": 4.05
+        },
+        {
+          "text": "vez",
+          "start": 4.06,
+          "end": 4.237
+        },
+        {
+          "text": "que",
+          "start": 4.248,
+          "end": 4.331
+        },
+        {
+          "text": "te",
+          "start": 4.342,
+          "end": 4.415
+        },
+        {
+          "text": "responde",
+          "start": 4.425,
+          "end": 4.956
+        },
+        {
+          "text": "Ese",
+          "start": 5.667,
+          "end": 5.927
+        },
+        {
+          "text": "truco",
+          "start": 5.938,
+          "end": 6.198
+        },
+        {
+          "text": "se",
+          "start": 6.208,
+          "end": 6.312
+        },
+        {
+          "text": "llama",
+          "start": 6.323,
+          "end": 6.49
+        },
+        {
+          "text": "Mixture",
+          "start": 6.5,
+          "end": 6.823
+        },
+        {
+          "text": "of",
+          "start": 6.833,
+          "end": 6.927
+        },
+        {
+          "text": "Experts",
+          "start": 6.938,
+          "end": 7.354
+        },
+        {
+          "text": "o",
+          "start": 7.594,
+          "end": 7.615
+        },
+        {
+          "text": "MoE",
+          "start": 7.625,
+          "end": 7.969
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 8.912,
+      "end": 18.488,
+      "scene_end": 18.708,
+      "duration": 9.576,
+      "sub": "En un modelo denso tradicional, cada palabra que procesa pasa por todos sus parámetros. Es como pedirle a un hospital entero que se reúna en una sala solo para recetarte un ibuprofeno.",
+      "words": [
+        {
+          "text": "En",
+          "start": 9.008,
+          "end": 9.174
+        },
+        {
+          "text": "un",
+          "start": 9.185,
+          "end": 9.258
+        },
+        {
+          "text": "modelo",
+          "start": 9.268,
+          "end": 9.539
+        },
+        {
+          "text": "denso",
+          "start": 9.549,
+          "end": 9.789
+        },
+        {
+          "text": "tradicional",
+          "start": 9.799,
+          "end": 10.352
+        },
+        {
+          "text": "cada",
+          "start": 10.549,
+          "end": 10.747
+        },
+        {
+          "text": "palabra",
+          "start": 10.758,
+          "end": 11.06
+        },
+        {
+          "text": "que",
+          "start": 11.07,
+          "end": 11.174
+        },
+        {
+          "text": "procesa",
+          "start": 11.185,
+          "end": 11.57
+        },
+        {
+          "text": "pasa",
+          "start": 11.581,
+          "end": 11.841
+        },
+        {
+          "text": "por",
+          "start": 11.852,
+          "end": 12.008
+        },
+        {
+          "text": "todos",
+          "start": 12.018,
+          "end": 12.247
+        },
+        {
+          "text": "sus",
+          "start": 12.258,
+          "end": 12.383
+        },
+        {
+          "text": "parámetros",
+          "start": 12.393,
+          "end": 13.018
+        },
+        {
+          "text": "Es",
+          "start": 13.729,
+          "end": 13.927
+        },
+        {
+          "text": "como",
+          "start": 13.937,
+          "end": 14.114
+        },
+        {
+          "text": "pedirle",
+          "start": 14.125,
+          "end": 14.458
+        },
+        {
+          "text": "a",
+          "start": 14.468,
+          "end": 14.5
+        },
+        {
+          "text": "un",
+          "start": 14.51,
+          "end": 14.593
+        },
+        {
+          "text": "hospital",
+          "start": 14.604,
+          "end": 14.947
+        },
+        {
+          "text": "entero",
+          "start": 14.958,
+          "end": 15.249
+        },
+        {
+          "text": "que",
+          "start": 15.26,
+          "end": 15.354
+        },
+        {
+          "text": "se",
+          "start": 15.364,
+          "end": 15.468
+        },
+        {
+          "text": "reúna",
+          "start": 15.479,
+          "end": 15.729
+        },
+        {
+          "text": "en",
+          "start": 15.739,
+          "end": 15.812
+        },
+        {
+          "text": "una",
+          "start": 15.822,
+          "end": 15.947
+        },
+        {
+          "text": "sala",
+          "start": 15.958,
+          "end": 16.187
+        },
+        {
+          "text": "solo",
+          "start": 16.197,
+          "end": 16.437
+        },
+        {
+          "text": "para",
+          "start": 16.447,
+          "end": 16.614
+        },
+        {
+          "text": "recetarte",
+          "start": 16.625,
+          "end": 17.052
+        },
+        {
+          "text": "un",
+          "start": 17.062,
+          "end": 17.145
+        },
+        {
+          "text": "ibuprofeno",
+          "start": 17.156,
+          "end": 17.76
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 18.708,
+      "end": 29.412,
+      "scene_end": 29.632,
+      "duration": 10.704,
+      "sub": "Con MoE, la red se divide en especialistas. Delante hay un router, una especie de recepcionista, que decide qué dos o tres expertos son los más adecuados para cada token y deja el resto apagado.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 18.804,
+          "end": 19.023
+        },
+        {
+          "text": "MoE",
+          "start": 19.033,
+          "end": 19.283
+        },
+        {
+          "text": "la",
+          "start": 19.564,
+          "end": 19.637
+        },
+        {
+          "text": "red",
+          "start": 19.648,
+          "end": 19.783
+        },
+        {
+          "text": "se",
+          "start": 19.793,
+          "end": 19.929
+        },
+        {
+          "text": "divide",
+          "start": 19.939,
+          "end": 20.21
+        },
+        {
+          "text": "en",
+          "start": 20.22,
+          "end": 20.283
+        },
+        {
+          "text": "especialistas",
+          "start": 20.293,
+          "end": 21.106
+        },
+        {
+          "text": "Delante",
+          "start": 21.82,
+          "end": 22.248
+        },
+        {
+          "text": "hay",
+          "start": 22.258,
+          "end": 22.341
+        },
+        {
+          "text": "un",
+          "start": 22.352,
+          "end": 22.445
+        },
+        {
+          "text": "router",
+          "start": 22.456,
+          "end": 22.81
+        },
+        {
+          "text": "una",
+          "start": 22.977,
+          "end": 23.07
+        },
+        {
+          "text": "especie",
+          "start": 23.081,
+          "end": 23.383
+        },
+        {
+          "text": "de",
+          "start": 23.393,
+          "end": 23.456
+        },
+        {
+          "text": "recepcionista",
+          "start": 23.466,
+          "end": 24.175
+        },
+        {
+          "text": "que",
+          "start": 24.441,
+          "end": 24.587
+        },
+        {
+          "text": "decide",
+          "start": 24.598,
+          "end": 24.931
+        },
+        {
+          "text": "qué",
+          "start": 24.941,
+          "end": 25.045
+        },
+        {
+          "text": "dos",
+          "start": 25.056,
+          "end": 25.243
+        },
+        {
+          "text": "o",
+          "start": 25.254,
+          "end": 25.306
+        },
+        {
+          "text": "tres",
+          "start": 25.316,
+          "end": 25.493
+        },
+        {
+          "text": "expertos",
+          "start": 25.504,
+          "end": 25.962
+        },
+        {
+          "text": "son",
+          "start": 25.973,
+          "end": 26.118
+        },
+        {
+          "text": "los",
+          "start": 26.129,
+          "end": 26.254
+        },
+        {
+          "text": "más",
+          "start": 26.264,
+          "end": 26.41
+        },
+        {
+          "text": "adecuados",
+          "start": 26.421,
+          "end": 26.868
+        },
+        {
+          "text": "para",
+          "start": 26.879,
+          "end": 27.025
+        },
+        {
+          "text": "cada",
+          "start": 27.035,
+          "end": 27.212
+        },
+        {
+          "text": "token",
+          "start": 27.223,
+          "end": 27.504
+        },
+        {
+          "text": "y",
+          "start": 27.514,
+          "end": 27.546
+        },
+        {
+          "text": "deja",
+          "start": 27.556,
+          "end": 27.795
+        },
+        {
+          "text": "el",
+          "start": 27.806,
+          "end": 27.9
+        },
+        {
+          "text": "resto",
+          "start": 27.91,
+          "end": 28.15
+        },
+        {
+          "text": "apagado",
+          "start": 28.16,
+          "end": 28.681
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 29.632,
+      "end": 44.488,
+      "scene_end": 44.708,
+      "duration": 14.856,
+      "sub": "Así tienes el conocimiento acumulado de un gigante, pero en cada paso solo pagas el cómputo de un modelo mucho más pequeño. El truco no es gratis: todos esos expertos siguen ocupando memoria VRAM, aunque no trabajen, y si el router reparte mal el tráfico, el rendimiento se resiente.",
+      "words": [
+        {
+          "text": "Así",
+          "start": 29.728,
+          "end": 29.988
+        },
+        {
+          "text": "tienes",
+          "start": 29.999,
+          "end": 30.28
+        },
+        {
+          "text": "el",
+          "start": 30.29,
+          "end": 30.363
+        },
+        {
+          "text": "conocimiento",
+          "start": 30.374,
+          "end": 30.863
+        },
+        {
+          "text": "acumulado",
+          "start": 30.874,
+          "end": 31.269
+        },
+        {
+          "text": "de",
+          "start": 31.28,
+          "end": 31.363
+        },
+        {
+          "text": "un",
+          "start": 31.374,
+          "end": 31.457
+        },
+        {
+          "text": "gigante",
+          "start": 31.467,
+          "end": 31.926
+        },
+        {
+          "text": "pero",
+          "start": 32.161,
+          "end": 32.369
+        },
+        {
+          "text": "en",
+          "start": 32.38,
+          "end": 32.442
+        },
+        {
+          "text": "cada",
+          "start": 32.453,
+          "end": 32.64
+        },
+        {
+          "text": "paso",
+          "start": 32.651,
+          "end": 32.911
+        },
+        {
+          "text": "solo",
+          "start": 32.922,
+          "end": 33.14
+        },
+        {
+          "text": "pagas",
+          "start": 33.151,
+          "end": 33.432
+        },
+        {
+          "text": "el",
+          "start": 33.442,
+          "end": 33.526
+        },
+        {
+          "text": "cómputo",
+          "start": 33.536,
+          "end": 33.89
+        },
+        {
+          "text": "de",
+          "start": 33.901,
+          "end": 33.994
+        },
+        {
+          "text": "un",
+          "start": 34.005,
+          "end": 34.088
+        },
+        {
+          "text": "modelo",
+          "start": 34.099,
+          "end": 34.38
+        },
+        {
+          "text": "mucho",
+          "start": 34.39,
+          "end": 34.651
+        },
+        {
+          "text": "más",
+          "start": 34.661,
+          "end": 34.817
+        },
+        {
+          "text": "pequeño",
+          "start": 34.828,
+          "end": 35.297
+        },
+        {
+          "text": "El",
+          "start": 36.011,
+          "end": 36.209
+        },
+        {
+          "text": "truco",
+          "start": 36.22,
+          "end": 36.459
+        },
+        {
+          "text": "no",
+          "start": 36.47,
+          "end": 36.584
+        },
+        {
+          "text": "es",
+          "start": 36.595,
+          "end": 36.688
+        },
+        {
+          "text": "gratis",
+          "start": 36.699,
+          "end": 37.063
+        },
+        {
+          "text": "todos",
+          "start": 37.261,
+          "end": 37.511
+        },
+        {
+          "text": "esos",
+          "start": 37.522,
+          "end": 37.73
+        },
+        {
+          "text": "expertos",
+          "start": 37.74,
+          "end": 38.147
+        },
+        {
+          "text": "siguen",
+          "start": 38.157,
+          "end": 38.376
+        },
+        {
+          "text": "ocupando",
+          "start": 38.386,
+          "end": 38.74
+        },
+        {
+          "text": "memoria",
+          "start": 38.751,
+          "end": 39.084
+        },
+        {
+          "text": "VRAM",
+          "start": 39.095,
+          "end": 39.324
+        },
+        {
+          "text": "aunque",
+          "start": 39.532,
+          "end": 39.709
+        },
+        {
+          "text": "no",
+          "start": 39.72,
+          "end": 39.813
+        },
+        {
+          "text": "trabajen",
+          "start": 39.824,
+          "end": 40.292
+        },
+        {
+          "text": "y",
+          "start": 40.553,
+          "end": 40.688
+        },
+        {
+          "text": "si",
+          "start": 40.699,
+          "end": 40.813
+        },
+        {
+          "text": "el",
+          "start": 40.824,
+          "end": 40.928
+        },
+        {
+          "text": "router",
+          "start": 40.938,
+          "end": 41.22
+        },
+        {
+          "text": "reparte",
+          "start": 41.23,
+          "end": 41.574
+        },
+        {
+          "text": "mal",
+          "start": 41.584,
+          "end": 41.719
+        },
+        {
+          "text": "el",
+          "start": 41.73,
+          "end": 41.813
+        },
+        {
+          "text": "tráfico",
+          "start": 41.824,
+          "end": 42.282
+        },
+        {
+          "text": "el",
+          "start": 42.48,
+          "end": 42.605
+        },
+        {
+          "text": "rendimiento",
+          "start": 42.615,
+          "end": 43.074
+        },
+        {
+          "text": "se",
+          "start": 43.084,
+          "end": 43.188
+        },
+        {
+          "text": "resiente",
+          "start": 43.199,
+          "end": 43.772
+        }
+      ]
+    },
+    {
+      "id": "E-05",
+      "slug": "e05",
+      "start": 44.708,
+      "end": 50.444,
+      "scene_end": 50.894,
+      "duration": 5.736,
+      "sub": "Menos fuerza bruta y más especialización. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Menos",
+          "start": 44.804,
+          "end": 45.158
+        },
+        {
+          "text": "fuerza",
+          "start": 45.168,
+          "end": 45.429
+        },
+        {
+          "text": "bruta",
+          "start": 45.439,
+          "end": 45.7
+        },
+        {
+          "text": "y",
+          "start": 45.71,
+          "end": 45.752
+        },
+        {
+          "text": "más",
+          "start": 45.762,
+          "end": 45.908
+        },
+        {
+          "text": "especialización",
+          "start": 45.918,
+          "end": 46.804
+        },
+        {
+          "text": "En",
+          "start": 47.514,
+          "end": 47.691
+        },
+        {
+          "text": "Byte",
+          "start": 47.702,
+          "end": 47.868
+        },
+        {
+          "text": "Versus",
+          "start": 47.879,
+          "end": 48.223
+        },
+        {
+          "text": "A",
+          "start": 48.233,
+          "end": 48.275
+        },
+        {
+          "text": "I",
+          "start": 48.285,
+          "end": 48.316
+        },
+        {
+          "text": "la",
+          "start": 48.327,
+          "end": 48.4
+        },
+        {
+          "text": "desmontamos",
+          "start": 48.41,
+          "end": 48.952
+        },
+        {
+          "text": "paso",
+          "start": 48.962,
+          "end": 49.202
+        },
+        {
+          "text": "a",
+          "start": 49.212,
+          "end": 49.243
+        },
+        {
+          "text": "paso",
+          "start": 49.254,
+          "end": 49.723
+        }
+      ]
+    }
+  ]
+}

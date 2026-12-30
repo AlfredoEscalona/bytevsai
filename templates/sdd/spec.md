@@ -49,7 +49,7 @@ Adaptar estos criterios al vídeo. Conservar IDs estables para enlazarlos desde 
 | CA-05 | Textos y elementos clave cumplen `brand.md` en cada versión. | Revisión visual de escenas y cambios de subtítulos; anotar aparte si falta previsualización en la app. |
 | CA-06 | Voz y subtítulos están sincronizados y el audio cumple la referencia del skill, o se documenta una pieza silenciosa. | Escucha, revisión de subtítulos y medición de audio. |
 | CA-07 | La dirección visual cuenta con muestras revisadas por el usuario o con una delegación explícita de la elección; los gráficos finales mantienen el acabado elegido y explican la escena, con datos y etiquetas exactos. | Registrar la decisión en `direccion-visual.md` y comparar fotogramas finales por escena con las muestras, incluyendo revisión a tamaño móvil y de artefactos. |
-| CA-08 | El fotograma 0 de ambos exports muestra el logo original `assets/bytevsai_logo.jpeg` y el título editorial exacto, completos y legibles en la zona segura común; permanecen durante el tiempo de lectura definido en el plan, integrados en el gancho. | Inspeccionar y guardar el primer fotograma decodificado de cada export, cotejar logo y título y revisar la apertura en reproducción conforme a `brand.md`. |
+| CA-08 | El fotograma 0 de ambos exports muestra el logo original `assets/byte-vs-ai-logo/byte-vs-ai-logo.png` y el título editorial exacto, completos y legibles en la zona segura común; permanecen durante el tiempo de lectura definido en el plan, integrados en el gancho. | Inspeccionar y guardar el primer fotograma decodificado de cada export, cotejar logo y título y revisar la apertura en reproducción conforme a `brand.md`. |
 
 ## Supuestos y decisiones pendientes
 

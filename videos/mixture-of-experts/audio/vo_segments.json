@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Un modelo de IA puede ser gigante y, aun así, no encender todo el cerebro cada vez que te responde. Ese truco se llama Mixture of Experts, o MoE.",
+    "sub": "Un modelo de IA puede ser gigante y, aun así, no encender todo el cerebro cada vez que te responde. Ese truco se llama Mixture of Experts, o MoE."
+  },
+  {
+    "id": "E-02",
+    "tts": "En un modelo denso tradicional, cada palabra que procesa pasa por todos sus parámetros. Es como pedirle a un hospital entero que se reúna en una sala solo para recetarte un ibuprofeno.",
+    "sub": "En un modelo denso tradicional, cada palabra que procesa pasa por todos sus parámetros. Es como pedirle a un hospital entero que se reúna en una sala solo para recetarte un ibuprofeno."
+  },
+  {
+    "id": "E-03",
+    "tts": "Con MoE, la red se divide en especialistas. Delante hay un router, una especie de recepcionista, que decide qué dos o tres expertos son los más adecuados para cada token y deja el resto apagado.",
+    "sub": "Con MoE, la red se divide en especialistas. Delante hay un router, una especie de recepcionista, que decide qué dos o tres expertos son los más adecuados para cada token y deja el resto apagado."
+  },
+  {
+    "id": "E-04",
+    "tts": "Así tienes el conocimiento acumulado de un gigante, pero en cada paso solo pagas el cómputo de un modelo mucho más pequeño. El truco no es gratis: todos esos expertos siguen ocupando memoria VRAM, aunque no trabajen, y si el router reparte mal el tráfico, el rendimiento se resiente.",
+    "sub": "Así tienes el conocimiento acumulado de un gigante, pero en cada paso solo pagas el cómputo de un modelo mucho más pequeño. El truco no es gratis: todos esos expertos siguen ocupando memoria VRAM, aunque no trabajen, y si el router reparte mal el tráfico, el rendimiento se resiente."
+  },
+  {
+    "id": "E-05",
+    "tts": "Menos fuerza bruta y más especialización. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "Menos fuerza bruta y más especialización. En ByteVsAI la desmontamos paso a paso."
+  }
+]

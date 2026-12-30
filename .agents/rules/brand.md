@@ -32,7 +32,7 @@ description: Identidad de marca ByteVsAI, criterios editoriales (Tech vs IA sin 
 
 ### Identidad desde el primer fotograma
 
-En cada nuevo vídeo, el **primer fotograma del archivo final (fotograma 0)** debe mostrar simultáneamente el logo original `assets/bytevsai_logo.jpeg` y el **título editorial exacto** definido en `spec.md` (no el ID técnico de la carpeta). Ambos deben estar completos, reconocibles y legibles dentro de la zona segura común de Reels y TikTok, sin tapar la demostración ni los subtítulos.
+En cada nuevo vídeo, el **primer fotograma del archivo final (fotograma 0)** debe mostrar simultáneamente el logo original `assets/byte-vs-ai-logo/byte-vs-ai-logo.png` y el **título editorial exacto** definido en `spec.md` (no el ID técnico de la carpeta). Ambos deben estar completos, reconocibles y legibles dentro de la zona segura común de Reels y TikTok, sin tapar la demostración ni los subtítulos. Recurso canónico en slots cuadrados: `assets/byte-vs-ai-logo/byte-vs-ai-logo.png`. Variantes por contexto en esa carpeta: `byte-vs-ai-icono.png` para tamaños pequeños donde el texto del lockup no se lea, y `byte-vs-ai-horizontal.png` para cierres o formatos anchos; no recortar el lockup para forzar otra proporción.
 
 Integrarlos en la escena de apertura junto al gancho, sin una intro adicional ni un fundido desde negro que oculte el logo o el título al comienzo. Mantenerlos el tiempo necesario para leerlos y registrar esa duración en `plan.md`; no limitar su aparición a un único fotograma imperceptible.
 

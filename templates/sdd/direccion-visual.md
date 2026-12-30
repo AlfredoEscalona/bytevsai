@@ -17,7 +17,7 @@
 - Movimiento previsto y función narrativa:
 - Patrones que evitar (p. ej., todas las escenas como tarjetas con texto):
 - Zonas seguras y reserva de subtítulos: `brand.md`.
-- Apertura: incluir en la muestra el logo real `assets/bytevsai_logo.jpeg` y el título editorial exacto de `spec.md`, tal como se verán desde el fotograma 0; indicar posición, tamaño y tiempo de lectura previsto.
+- Apertura: incluir en la muestra el logo real `assets/byte-vs-ai-logo/byte-vs-ai-logo.png` y el título editorial exacto de `spec.md`, tal como se verán desde el fotograma 0; indicar posición, tamaño y tiempo de lectura previsto.
 
 ## Técnica por escena
 

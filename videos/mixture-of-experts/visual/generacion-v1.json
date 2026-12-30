@@ -1,0 +1,7 @@
+{
+  "tool": "generate_image (opencode) — NO DISPONIBLE",
+  "date": "2026-12-30",
+  "failure": "Saldo vacío en OpenCode Console: los modelos opencode/muse-image-2.0 (por defecto), opencode/seedream-5.5 y opencode/grok-imagine-image-2.0 devolvieron 'billed from your balance. Your balance is empty'. Sin ningún modelo de imagen gratuito utilizable en la sesión.",
+  "assets": [],
+  "fallback": "Muestras vectoriales SVG exactas (visual/make_samples.py): red de nodos, router→expertos y rack de memoria. Textos como capas HTML exactas. Técnica propuesta al usuario en direccion-visual.md; si recarga saldo, pueden regenerarse las ilustraciones con los prompts de este registro."
+}

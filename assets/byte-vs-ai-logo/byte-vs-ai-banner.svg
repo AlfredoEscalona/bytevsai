@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" role="img" aria-labelledby="title desc">
+  <title id="title">BYTE VS AI (banner)</title>
+  <desc id="desc">Logo vectorial BYTE VS AI: una B de circuito frente a una AI de red neuronal dentro de un chip, en degradado verde, cian, violeta y magenta sobre fondo oscuro.</desc>
+
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="85%">
+      <stop offset="0%" stop-color="#0d1d33"/>
+      <stop offset="55%" stop-color="#071222"/>
+      <stop offset="100%" stop-color="#040a14"/>
+    </radialGradient>
+    <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1a2e"/>
+      <stop offset="100%" stop-color="#050d18"/>
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00e5a0"/>
+      <stop offset="45%" stop-color="#00cfff"/>
+      <stop offset="75%" stop-color="#8b5cff"/>
+      <stop offset="100%" stop-color="#ff2fd6"/>
+    </linearGradient>
+    <!-- Degradado vertical compartido por B, A e I: verde arriba, magenta abajo -->
+    <linearGradient id="letterGrad" gradientUnits="userSpaceOnUse" x1="0" y1="285" x2="0" y2="655">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="38%" stop-color="#00e5ff"/>
+      <stop offset="72%" stop-color="#8b5cff"/>
+      <stop offset="100%" stop-color="#ff2fd6"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" gradientUnits="userSpaceOnUse" x1="205" y1="0" x2="995" y2="0">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="35%" stop-color="#00e5ff"/>
+      <stop offset="68%" stop-color="#8b5cff"/>
+      <stop offset="100%" stop-color="#ff2fd6"/>
+    </linearGradient>
+    <linearGradient id="wordGradBanner" gradientUnits="userSpaceOnUse" x1="1055" y1="0" x2="2015" y2="0">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="35%" stop-color="#00e5ff"/>
+      <stop offset="68%" stop-color="#8b5cff"/>
+      <stop offset="100%" stop-color="#ff2fd6"/>
+    </linearGradient>
+    <linearGradient id="wordGradHorizontal" gradientUnits="userSpaceOnUse" x1="890" y1="0" x2="1945" y2="0">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="35%" stop-color="#00e5ff"/>
+      <stop offset="68%" stop-color="#8b5cff"/>
+      <stop offset="100%" stop-color="#ff2fd6"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3c27c"/>
+      <stop offset="100%" stop-color="#9a7a3c"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#00cfff" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bgGrad)"/>
+
+  <g fill="none" stroke="#1e3d5c" stroke-width="4" opacity="0.6">
+    <path d="M-10 300 H300 L400 400 V560"/>
+    <path d="M-10 1140 H280 L380 1040 V900"/>
+    <path d="M2570 280 H2260 L2160 380 V540"/>
+    <path d="M2570 1160 H2280 L2180 1060 V920"/>
+    <path d="M420 -10 V180 L520 280"/>
+    <path d="M2140 -10 V180 L2040 280"/>
+    <path d="M420 1450 V1260 L520 1160"/>
+    <path d="M2140 1450 V1260 L2040 1160"/>
+    <path d="M-10 720 H240 L320 800"/>
+    <path d="M2570 720 H2320 L2240 800"/>
+  </g>
+  <g fill="#2a5578">
+    <circle cx="400" cy="575" r="9"/><circle cx="380" cy="885" r="9"/>
+    <circle cx="2160" cy="555" r="9"/><circle cx="2180" cy="905" r="9"/>
+    <circle cx="535" cy="280" r="9"/><circle cx="2025" cy="280" r="9"/>
+    <circle cx="535" cy="1160" r="9"/><circle cx="2025" cy="1160" r="9"/>
+    <circle cx="335" cy="800" r="9"/><circle cx="2225" cy="800" r="9"/>
+  </g>
+  <g transform="translate(455.6 469.8) scale(0.52)">  <g fill="url(#goldGrad)">
+      <rect x="285" y="112" width="20" height="42" rx="7"/>
+      <rect x="285" y="806" width="20" height="42" rx="7"/>
+      <rect x="361" y="112" width="20" height="42" rx="7"/>
+      <rect x="361" y="806" width="20" height="42" rx="7"/>
+      <rect x="437" y="112" width="20" height="42" rx="7"/>
+      <rect x="437" y="806" width="20" height="42" rx="7"/>
+      <rect x="513" y="112" width="20" height="42" rx="7"/>
+      <rect x="513" y="806" width="20" height="42" rx="7"/>
+      <rect x="589" y="112" width="20" height="42" rx="7"/>
+      <rect x="589" y="806" width="20" height="42" rx="7"/>
+      <rect x="665" y="112" width="20" height="42" rx="7"/>
+      <rect x="665" y="806" width="20" height="42" rx="7"/>
+      <rect x="741" y="112" width="20" height="42" rx="7"/>
+      <rect x="741" y="806" width="20" height="42" rx="7"/>
+      <rect x="817" y="112" width="20" height="42" rx="7"/>
+      <rect x="817" y="806" width="20" height="42" rx="7"/>
+      <rect x="893" y="112" width="20" height="42" rx="7"/>
+      <rect x="893" y="806" width="20" height="42" rx="7"/>
+      <rect x="172" y="225" width="42" height="20" rx="7"/>
+      <rect x="986" y="225" width="42" height="20" rx="7"/>
+      <rect x="172" y="307" width="42" height="20" rx="7"/>
+      <rect x="986" y="307" width="42" height="20" rx="7"/>
+      <rect x="172" y="389" width="42" height="20" rx="7"/>
+      <rect x="986" y="389" width="42" height="20" rx="7"/>
+      <rect x="172" y="471" width="42" height="20" rx="7"/>
+      <rect x="986" y="471" width="42" height="20" rx="7"/>
+      <rect x="172" y="553" width="42" height="20" rx="7"/>
+      <rect x="986" y="553" width="42" height="20" rx="7"/>
+      <rect x="172" y="635" width="42" height="20" rx="7"/>
+      <rect x="986" y="635" width="42" height="20" rx="7"/>
+      <rect x="172" y="717" width="42" height="20" rx="7"/>
+      <rect x="986" y="717" width="42" height="20" rx="7"/>
+  </g>
+  <rect x="210" y="150" width="780" height="660" rx="56" fill="url(#chipGrad)"
+        stroke="url(#edgeGrad)" stroke-width="3"/>
+  <rect x="232" y="172" width="736" height="616" rx="42" fill="none"
+        stroke="#2a4a6e" stroke-width="2" opacity="0.55"/>
+  <g filter="url(#glow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- B: doble trazado de circuito -->
+    <path d="M315 645 V295 H408 Q488 295 488 380 C488 434 472 460 442 470 C474 480 498 508 498 558 Q498 645 408 645 Z"
+          stroke="url(#letterGrad)" stroke-width="27"/>
+    <path d="M353 607 V333 H400 Q451 333 451 384 Q451 435 398 435 H353
+             M353 503 H408 Q460 503 460 555 Q460 607 406 607 H353"
+          stroke="url(#letterGrad)" stroke-width="10" opacity="0.9"/>
+    <path d="M315 380 H405 M315 556 H415" stroke="url(#letterGrad)" stroke-width="9" opacity="0.85"/>
+    <!-- A: red neuronal -->
+    <path d="M602 645 L702 295 L802 645" stroke="url(#letterGrad)" stroke-width="23"/>
+    <path d="M645 540 H760" stroke="url(#letterGrad)" stroke-width="16"/>
+    <path d="M652 470 L760 540 M752 470 L645 540 M702 505 L652 470 M702 505 L752 470"
+          stroke="#37d8ff" stroke-width="8" opacity="0.85"/>
+    <!-- I: columna de nodos -->
+    <path d="M867 295 V645 M827 295 H907 M827 645 H907"
+          stroke="url(#letterGrad)" stroke-width="21"/>
+    <path d="M867 412 L827 470 M867 412 L907 470 M867 528 L827 470 M867 528 L907 470"
+          stroke="#37d8ff" stroke-width="6" opacity="0.45"/>
+  </g>
+  <g>
+      <circle cx="405" cy="380" r="10" fill="#00e5ff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="415" cy="556" r="10" fill="#b45cff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="702" cy="295" r="16" fill="#00ff9d" stroke="#06101e" stroke-width="5"/>
+      <circle cx="652" cy="470" r="13" fill="#00e5ff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="752" cy="470" r="13" fill="#00e5ff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="645" cy="540" r="12" fill="#8b5cff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="760" cy="540" r="12" fill="#c44dff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="702" cy="505" r="12" fill="#5ce8ff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="602" cy="645" r="14" fill="#ff2fd6" stroke="#06101e" stroke-width="5"/>
+      <circle cx="802" cy="645" r="14" fill="#ff2fd6" stroke="#06101e" stroke-width="5"/>
+      <circle cx="867" cy="295" r="14" fill="#00ff9d" stroke="#06101e" stroke-width="5"/>
+      <circle cx="867" cy="412" r="12" fill="#00e5ff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="867" cy="528" r="12" fill="#b45cff" stroke="#06101e" stroke-width="5"/>
+      <circle cx="867" cy="645" r="14" fill="#ff2fd6" stroke="#06101e" stroke-width="5"/>
+  </g>
+  <!-- Pastilla VS entre la B y la AI -->
+  <rect x="496" y="432" width="118" height="76" rx="38" fill="#071426"
+        stroke="#00d8ff" stroke-width="3"/>
+  <g>
+      <path d="M557.159 453.444 544.523 492.0H532.265L519.683 453.444H531.401L536.639 472.992Q536.909 474.072 537.287 475.8Q537.665 477.528 538.016 479.256Q538.367 480.984 538.421 482.064Q538.529 480.984 538.826 479.283Q539.123 477.582 539.474 475.881Q539.825 474.18 540.149 473.1L545.495 453.444Z" fill="#aef4ff"/>
+      <path d="M588.535 480.282Q588.535 483.414 586.942 486.222Q585.349 489.03 582.028 490.78499999999997Q578.707 492.54 573.415 492.54Q570.769 492.54 568.798 492.297Q566.827 492.054 565.0989999999999 491.514Q563.371 490.974 561.535 490.11V480.822Q564.667 482.388 567.8530000000001 483.225Q571.039 484.062 573.631 484.062Q575.953 484.062 577.0329999999999 483.252Q578.1129999999999 482.442 578.1129999999999 481.2Q578.1129999999999 479.688 576.52 478.743Q574.927 477.798 571.1469999999999 476.124Q568.285 474.774 566.179 473.289Q564.073 471.804 562.939 469.644Q561.805 467.484 561.805 464.19Q561.805 460.464 563.641 457.953Q565.477 455.442 568.7439999999999 454.173Q572.011 452.904 576.331 452.904Q580.111 452.904 583.135 453.741Q586.159 454.578 588.535 455.658L585.349 463.704Q582.865 462.57 580.462 461.895Q578.059 461.22 576.007 461.22Q574.009 461.22 573.0640000000001 461.922Q572.119 462.624 572.119 463.704Q572.119 464.622 572.821 465.324Q573.523 466.026 575.1700000000001 466.863Q576.817 467.7 579.679 468.996Q582.487 470.238 584.458 471.723Q586.429 473.208 587.482 475.233Q588.535 477.258 588.535 480.282Z" fill="#aef4ff"/>
+  </g></g>
+  <g filter="url(#glow)">
+      <path d="M1109.768 628.048Q1135.808 628.048 1146.896 635.7760000000001Q1157.984 643.504 1157.984 657.952Q1157.984 665.848 1155.128 671.308Q1152.272 676.768 1147.9879999999998 679.96Q1143.704 683.152 1139.1680000000001 684.328V685.168Q1144.04 686.344 1148.912 689.2Q1153.784 692.056 1157.06 697.684Q1160.336 703.312 1160.336 712.888Q1160.336 729.184 1148.0720000000001 738.592Q1135.808 748.0 1114.64 748.0H1067.936V628.048ZM1110.104 674.08Q1118.1680000000001 674.08 1121.444 670.72Q1124.72 667.36 1124.72 662.656Q1124.72 652.576 1109.432 652.576H1100.36V674.08ZM1100.36 697.768V722.968H1111.784Q1120.184 722.968 1123.5439999999999 719.356Q1126.904 715.744 1126.904 710.2Q1126.904 705.328 1123.5439999999999 701.548Q1120.184 697.768 1111.112 697.768Z" fill="url(#wordGradBanner)"/>
+      <path d="M1229.008 672.568 1249.672 628.048H1284.7839999999999L1245.304 701.128V748.0H1212.712V702.136L1173.232 628.048H1208.512Z" fill="url(#wordGradBanner)"/>
+      <path d="M1355.6399999999999 748.0H1323.216V654.592H1293.984V628.048H1384.8719999999998V654.592H1355.6399999999999Z" fill="url(#wordGradBanner)"/>
+      <path d="M1478.2399999999998 748.0H1407.0079999999998V628.048H1478.2399999999998V654.088H1439.4319999999998V672.904H1475.384V698.944H1439.4319999999998V721.624H1478.2399999999998Z" fill="url(#wordGradBanner)"/>
+      <path d="M1656.576 628.048 1617.264 748.0H1579.128L1539.984 628.048H1576.4399999999998L1592.7359999999999 688.864Q1593.576 692.224 1594.752 697.6Q1595.9279999999999 702.976 1597.02 708.352Q1598.1119999999999 713.728 1598.28 717.088Q1598.616 713.728 1599.54 708.4359999999999Q1600.464 703.144 1601.556 697.852Q1602.648 692.56 1603.656 689.2L1620.288 628.048Z" fill="url(#wordGradBanner)"/>
+      <path d="M1752.968 711.544Q1752.968 721.288 1748.0120000000002 730.024Q1743.056 738.76 1732.7240000000002 744.22Q1722.392 749.68 1705.928 749.68Q1697.696 749.68 1691.5639999999999 748.924Q1685.432 748.168 1680.056 746.488Q1674.68 744.808 1668.968 742.12V713.224Q1678.712 718.096 1688.624 720.7Q1698.536 723.304 1706.6 723.304Q1713.824 723.304 1717.1840000000002 720.784Q1720.544 718.264 1720.544 714.4Q1720.544 709.696 1715.5880000000002 706.7560000000001Q1710.632 703.816 1698.872 698.608Q1689.968 694.408 1683.4160000000002 689.788Q1676.864 685.168 1673.336 678.448Q1669.808 671.728 1669.808 661.48Q1669.808 649.888 1675.52 642.076Q1681.232 634.264 1691.396 630.316Q1701.56 626.3679999999999 1715.0 626.3679999999999Q1726.76 626.3679999999999 1736.1680000000001 628.972Q1745.576 631.576 1752.968 634.936L1743.056 659.968Q1735.328 656.44 1727.8519999999999 654.34Q1720.376 652.24 1713.992 652.24Q1707.776 652.24 1704.836 654.424Q1701.896 656.608 1701.896 659.968Q1701.896 662.824 1704.08 665.008Q1706.2640000000001 667.192 1711.388 669.796Q1716.512 672.4 1725.416 676.432Q1734.152 680.296 1740.284 684.9159999999999Q1746.416 689.536 1749.692 695.836Q1752.968 702.136 1752.968 711.544Z" fill="url(#wordGradBanner)"/>
+      <path d="M1898.712 748.0 1892.832 725.488H1853.856L1847.808 748.0H1812.192L1851.336 627.544H1894.512L1934.16 748.0ZM1880.904 679.288Q1880.064 676.096 1878.5520000000001 670.1320000000001Q1877.04 664.168 1875.528 657.784Q1874.016 651.4 1873.176 647.3679999999999Q1872.504 651.4 1871.076 657.448Q1869.648 663.496 1868.2199999999998 669.376Q1866.792 675.256 1865.784 679.288L1860.576 698.944H1886.112Z" fill="url(#wordGradBanner)"/>
+      <path d="M2007.3680000000002 748.0H1944.872V729.52L1959.824 723.808V652.072L1944.872 646.528V628.048H2007.3680000000002V646.528L1992.4160000000002 652.072V723.808L2007.3680000000002 729.52Z" fill="url(#wordGradBanner)"/>
+  </g>
+  <rect x="1333" y="792" width="402" height="8" rx="4" fill="url(#wordGradBanner)"/>
+  <circle cx="1299" cy="796" r="9" fill="#00ff9d"/>
+  <circle cx="1769" cy="796" r="9" fill="#ff2fd6"/>
+</svg>
