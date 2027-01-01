@@ -12,9 +12,10 @@
 
 | Escena | Tiempo inicio–fin | Visual o demostración | Voz | Texto/subtítulos | Hechos y criterios cubiertos |
 | --- | --- | --- | --- | --- | --- |
-| E-01 | 0–3 s | Gancho con logo original visible desde el fotograma 0 | Por definir | Título editorial exacto de `spec.md` desde el fotograma 0 | CA-02, CA-08 |
+| Tarjeta inicial | `0 s`–inicio del gancho (< 3 s) | Plano dedicado solo al logo original y al título editorial exacto, sin gancho ni subtítulos | — | Título editorial exacto de `spec.md` | CA-08 |
+| E-01 | Tras la tarjeta, antes de 3 s | Gancho (escena de apertura del contenido) | Por definir | Subtítulo del gancho | CA-02 |
 
-- Apertura: definir posición y tamaño del logo y título según `brand.md`, duración de su permanencia para permitir lectura y relación con el gancho. Evitar fundidos o transiciones iniciales que los oculten en el fotograma 0.
+- Apertura: definir posición y tamaño del logo y el título en la tarjeta inicial según `brand.md`, su duración (orientativo: `1,5–2,5 s`, suficiente para leerlos) y el instante en que empieza el gancho, que debe ser anterior a los 3 s. Evitar fundidos o transiciones iniciales que oculten la tarjeta en el fotograma 0.
 
 ## Dirección visual
 

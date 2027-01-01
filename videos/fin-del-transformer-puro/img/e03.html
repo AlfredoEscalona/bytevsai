@@ -1,0 +1,38 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#05080D; color:#F5F7FA;
+  font-family:"SF Compact Display","SF Pro Display",-apple-system,sans-serif; }
+.bg { position:absolute; inset:0; background:
+  radial-gradient(circle at 18% 16%, rgba(34,211,238,0.12), transparent 45%),
+  radial-gradient(circle at 85% 78%, rgba(245,158,11,0.10), transparent 46%),
+  linear-gradient(rgba(245,247,250,0.035) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(245,247,250,0.035) 1px, transparent 1px);
+  background-size:100% 100%,100% 100%,60px 60px,60px 60px; }
+.pill { font-family:Menlo,monospace; font-weight:700; letter-spacing:0.08em; border-radius:8px; }
+.amber{color:#F59E0B}.cyan{color:#22D3EE}.red{color:#EF4444}.green{color:#22C55E}.muted{color:rgba(245,247,250,0.62)}
+.labels { position:absolute; left:60px; width:860px; top:1226px; display:flex; justify-content:space-between;
+  font-family:Menlo,monospace; font-weight:700; font-size:30px; }
+</style></head><body><div class="bg"></div>
+<div class="pill cyan" style="position:absolute;left:60px;top:260px;font-size:27px;padding:12px 18px;border:2px solid rgba(34,211,238,0.55);background:rgba(34,211,238,0.12)">SUBCUADRÁTICAS</div>
+<div style="position:absolute;left:60px;top:330px;font-size:72px;font-weight:800;line-height:1.08">Resumir la secuencia:<br><span class="cyan">coste casi lineal</span></div>
+<div style="position:absolute;left:60px;top:600px"><svg width="860" height="520" viewBox="0 0 860 520">
+<defs><filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+<feGaussianBlur stdDeviation="9" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="ambercore"><stop offset="0%" stop-color="#FFD9A0"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+</defs>
+<line x1="90" y1="60" x2="90" y2="450" stroke="rgba(245,247,250,0.35)" stroke-width="2"/>
+<line x1="90" y1="450" x2="700" y2="450" stroke="rgba(245,247,250,0.35)" stroke-width="2"/>
+<path d="M90,450 C320,445 560,360 660,90" fill="none" stroke="#EF4444" stroke-width="5"/>
+<path d="M90,450 C300,440 520,380 660,235" fill="none" stroke="#F59E0B" stroke-width="5"/>
+<path d="M90,450 L660,300" fill="none" stroke="#22D3EE" stroke-width="5"/>
+<circle cx="660" cy="90" r="10" fill="#EF4444" filter="url(#glow)"/>
+<circle cx="660" cy="235" r="10" fill="#F59E0B" filter="url(#glow)"/>
+<circle cx="660" cy="300" r="10" fill="#22D3EE" filter="url(#glow)"/>
+<text x="685" y="98" fill="#EF4444" font-family="Menlo" font-size="27" font-weight="700">CUADRÁTICA</text>
+<text x="685" y="243" fill="#F59E0B" font-family="Menlo" font-size="27" font-weight="700">HÍBRIDA</text>
+<text x="685" y="308" fill="#22D3EE" font-family="Menlo" font-size="27" font-weight="700">LINEAL</text>
+<text x="90" y="495" fill="rgba(245,247,250,0.6)" font-family="Menlo" font-size="23">LONGITUD DEL CONTEXTO →</text>
+<text x="30" y="80" fill="rgba(245,247,250,0.6)" font-family="Menlo" font-size="23" transform="rotate(-90 30 80)">COSTE</text>
+</svg></div>
+<div class="muted" style="position:absolute;left:60px;top:1272px;font-size:25px">Curvas ilustrativas</div></body></html>

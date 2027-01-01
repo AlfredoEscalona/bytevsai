@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#05080D; color:#F5F7FA;
+  font-family:"SF Compact Display","SF Pro Display",-apple-system,sans-serif; }
+.bg { position:absolute; inset:0; background:
+  radial-gradient(circle at 18% 16%, rgba(34,211,238,0.12), transparent 45%),
+  radial-gradient(circle at 85% 78%, rgba(245,158,11,0.10), transparent 46%),
+  linear-gradient(rgba(245,247,250,0.035) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(245,247,250,0.035) 1px, transparent 1px);
+  background-size:100% 100%,100% 100%,60px 60px,60px 60px; }
+.pill { font-family:Menlo,monospace; font-weight:700; letter-spacing:0.08em; border-radius:8px; }
+.amber{color:#F59E0B}.cyan{color:#22D3EE}.red{color:#EF4444}.green{color:#22C55E}.muted{color:rgba(245,247,250,0.62)}
+.labels { position:absolute; left:60px; width:860px; top:1226px; display:flex; justify-content:space-between;
+  font-family:Menlo,monospace; font-weight:700; font-size:30px; }
+</style></head><body><div class="bg"></div>
+<div class="pill amber" style="position:absolute;left:60px;top:260px;font-size:27px;padding:12px 18px;border:2px solid rgba(245,158,11,0.55);background:rgba(245,158,11,0.12)">LO QUE FUNCIONA</div>
+<div style="position:absolute;left:60px;top:330px;font-size:72px;font-weight:800;line-height:1.08">El clásico sigue fuerte.<br><span class="amber">Gana lo híbrido</span>.</div>
+<div style="position:absolute;left:60px;top:600px"><svg width="860" height="520" viewBox="0 0 860 520">
+<defs><filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+<feGaussianBlur stdDeviation="9" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="ambercore"><stop offset="0%" stop-color="#FFD9A0"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></radialGradient>
+</defs><rect x="15" y="150" width="230" height="180" rx="22" fill="#0E1726" stroke="#F59E0B" stroke-width="4"/><text x="130" y="232" fill="#F5F7FA" font-family="Menlo" font-size="32" font-weight="700" text-anchor="middle">ATENCIÓN</text><text x="130" y="278" fill="rgba(245,247,250,0.62)" font-size="24" text-anchor="middle">detalle exacto</text><line x1="247" y1="240" x2="313" y2="240" stroke="rgba(245,247,250,0.5)" stroke-width="4"/><rect x="315" y="150" width="230" height="180" rx="22" fill="#0E1726" stroke="#22D3EE" stroke-width="4"/><text x="430" y="232" fill="#F5F7FA" font-family="Menlo" font-size="32" font-weight="700" text-anchor="middle">ESTADO</text><text x="430" y="278" fill="rgba(245,247,250,0.62)" font-size="24" text-anchor="middle">resumen lineal</text><line x1="547" y1="240" x2="613" y2="240" stroke="rgba(245,247,250,0.5)" stroke-width="4"/><rect x="615" y="150" width="230" height="180" rx="22" fill="#0E1726" stroke="#F59E0B" stroke-width="4"/><text x="730" y="232" fill="#F5F7FA" font-family="Menlo" font-size="32" font-weight="700" text-anchor="middle">ATENCIÓN</text><text x="730" y="278" fill="rgba(245,247,250,0.62)" font-size="24" text-anchor="middle">detalle exacto</text>
+<rect x="265" y="392" width="330" height="74" rx="37" fill="url(#ambercore)" filter="url(#glow)"/>
+<text x="430" y="442" fill="#0B0F14" font-family="Menlo" font-size="36" font-weight="700" text-anchor="middle">HÍBRIDO</text>
+</svg></div>
+<div class="labels"><span class="green">HARDWARE OPTIMIZADO</span><span class="amber">DETALLE EXACTO</span></div>
+<div class="muted" style="position:absolute;left:60px;top:1272px;font-size:25px">Esquema ilustrativo</div></body></html>

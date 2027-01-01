@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Si el cuello de botella del Transformer era comparar cada palabra con todas, ese coste al cuadrado, ¿ya tiene sustituto? La respuesta corta es: no del todo, pero sí alternativas muy serias.",
+    "sub": "Si el cuello de botella del Transformer era comparar cada palabra con todas —ese coste al cuadrado—, ¿ya tiene sustituto? La respuesta corta es: no del todo, pero sí alternativas muy serias."
+  },
+  {
+    "id": "E-02",
+    "tts": "Por un lado está la atención dispersa o por ventanas: en vez de mirar todo el texto a la vez, el modelo se fija en vecinos cercanos y en unos pocos anclajes clave.",
+    "sub": "Por un lado está la atención dispersa o por ventanas: en vez de mirar todo el texto a la vez, el modelo se fija en vecinos cercanos y en unos pocos anclajes clave."
+  },
+  {
+    "id": "E-03",
+    "tts": "Por otro, las arquitecturas subcuadráticas, como los modelos de espacio de estados o variantes híbridas, intentan resumir la secuencia con un coste mucho más cercano a lo lineal. En contextos larguísimos o en streaming, eso ahorra memoria y latencia.",
+    "sub": "Por otro, las arquitecturas subcuadráticas —como los modelos de espacio de estados o variantes híbridas— intentan resumir la secuencia con un coste mucho más cercano a lo lineal. En contextos larguísimos o en streaming, eso ahorra memoria y latencia."
+  },
+  {
+    "id": "E-04",
+    "tts": "Pero el Transformer clásico sigue teniendo una ventaja brutal: su hardware está hiperoptimizado y su capacidad de recuperar detalles exactos en medio del texto es difícil de igualar. Por eso hoy gana más lo híbrido que el reemplazo total.",
+    "sub": "Pero el Transformer clásico sigue teniendo una ventaja brutal: su hardware está hiperoptimizado y su capacidad de recuperar detalles exactos en medio del texto es difícil de igualar. Por eso hoy gana más lo híbrido que el reemplazo total."
+  },
+  {
+    "id": "E-05",
+    "tts": "No es un entierro, es una evolución por tramos. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "No es un entierro, es una evolución por tramos. En ByteVsAI la desmontamos paso a paso."
+  }
+]

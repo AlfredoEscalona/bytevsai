@@ -1,0 +1,17 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Entrenar una IA con textos e imágenes generados por otra IA suena a atajo infinito. En la práctica, si cierras el bucle sin datos frescos, el modelo se empobrece.",
+    "sub": "Entrenar una IA con textos e imágenes generados por otra IA suena a atajo infinito. En la práctica, si cierras el bucle sin datos frescos, el modelo se empobrece."
+  },
+  {
+    "id": "E-02",
+    "tts": "Es el efecto fotocopia de una fotocopia: primero se pierden los matices raros, luego se homogeneiza el estilo y al final el modelo olvida la cola larga de la realidad. A eso se le llama colapso de modelos.",
+    "sub": "Es el efecto fotocopia de una fotocopia: primero se pierden los matices raros, luego se homogeneiza el estilo y al final el modelo olvida la cola larga de la realidad. A eso se le llama colapso de modelos."
+  },
+  {
+    "id": "E-03",
+    "tts": "¿Significa que los datos sintéticos no sirven? No. Sirven para formatear, simular casos difíciles o ampliar ejemplos, siempre que haya datos reales como ancla y un filtro humano o de verificación. Si el dataset es todo eco, la respuesta acaba siendo un eco. Ancla real, filtro estricto y cero bucles ciegos. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "¿Significa que los datos sintéticos no sirven? No. Sirven para formatear, simular casos difíciles o ampliar ejemplos, siempre que haya datos reales como ancla y un filtro humano o de verificación. Si el dataset es todo eco, la respuesta acaba siendo un eco. Ancla real, filtro estricto y cero bucles ciegos. En ByteVsAI la desmontamos paso a paso."
+  }
+]

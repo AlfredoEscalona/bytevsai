@@ -1,0 +1,122 @@
+[
+  {
+    "scene": "E-01",
+    "start": 2.2,
+    "end": 4.78,
+    "text": "Entrenar una IA con textos e\\nimágenes generados"
+  },
+  {
+    "scene": "E-01",
+    "start": 4.8,
+    "end": 7.262,
+    "text": "por otra IA suena\\na {\\c&H004444EF&}atajo infinito{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-01",
+    "start": 7.775,
+    "end": 9.768,
+    "text": "En la práctica, si cierras\\nel bucle"
+  },
+  {
+    "scene": "E-01",
+    "start": 9.788,
+    "end": 12.687,
+    "text": "sin datos frescos, el modelo\\n{\\c&H004444EF&}se empobrece{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-02",
+    "start": 13.532,
+    "end": 15.925,
+    "text": "Es el {\\c&H004444EF&}efecto fotocopia{\\c&H00FAF7F5&}\\nde una fotocopia:"
+  },
+  {
+    "scene": "E-02",
+    "start": 15.945,
+    "end": 18.087,
+    "text": "primero se pierden los\\nmatices raros,"
+  },
+  {
+    "scene": "E-02",
+    "start": 18.107,
+    "end": 19.687,
+    "text": "luego se homogeneiza\\nel estilo"
+  },
+  {
+    "scene": "E-02",
+    "start": 19.707,
+    "end": 21.024,
+    "text": "y al final el modelo\\nolvida"
+  },
+  {
+    "scene": "E-02",
+    "start": 21.044,
+    "end": 22.795,
+    "text": "la {\\c&H000B9EF5&}cola larga{\\c&H00FAF7F5&} de\\nla realidad."
+  },
+  {
+    "scene": "E-02",
+    "start": 23.307,
+    "end": 25.807,
+    "text": "A eso se le llama\\n{\\c&H004444EF&}colapso de modelos{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 26.64,
+    "end": 29.503,
+    "text": "¿Significa que los datos sintéticos\\nno sirven?"
+  },
+  {
+    "scene": "E-03",
+    "start": 30.015,
+    "end": 34.27,
+    "text": "No. Sirven para {\\c&H005EC522&}formatear{\\c&H00FAF7F5&},\\nsimular casos difíciles"
+  },
+  {
+    "scene": "E-03",
+    "start": 34.29,
+    "end": 37.108,
+    "text": "o ampliar ejemplos, siempre\\nque haya datos reales"
+  },
+  {
+    "scene": "E-03",
+    "start": 37.128,
+    "end": 38.27,
+    "text": "como {\\c&H005EC522&}ancla{\\c&H00FAF7F5&} y un {\\c&H005EC522&}filtro{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-03",
+    "start": 38.29,
+    "end": 40.065,
+    "text": "humano o de verificación."
+  },
+  {
+    "scene": "E-03",
+    "start": 40.577,
+    "end": 42.332,
+    "text": "Si el dataset es todo {\\c&H004444EF&}eco{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-03",
+    "start": 42.352,
+    "end": 44.503,
+    "text": "la respuesta acaba\\nsiendo un {\\c&H004444EF&}eco{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 45.015,
+    "end": 48.578,
+    "text": "{\\c&H005EC522&}Ancla real{\\c&H00FAF7F5&}, filtro estricto\\ny cero bucles ciegos."
+  },
+  {
+    "scene": "E-03",
+    "start": 49.09,
+    "end": 50.045,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-03",
+    "start": 50.065,
+    "end": 52.09,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

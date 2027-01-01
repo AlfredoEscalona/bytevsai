@@ -1,0 +1,22 @@
+[
+  {
+    "id": "E-01",
+    "tts": "El fine-tuning no es una base de datos. Si intentas meter ahí precios, políticas o PDFs que cambian cada semana, vas a quemar dinero y seguirás teniendo alucinaciones.",
+    "sub": "El fine-tuning no es una base de datos. Si intentas meter ahí precios, políticas o PDFs que cambian cada semana, vas a quemar dinero y seguirás teniendo alucinaciones."
+  },
+  {
+    "id": "E-02",
+    "tts": "El prompting define el encargo. El RAG aporta los hechos vivos. El fine-tuning ajusta cómo responde el modelo: su tono, un formato estricto o un estilo muy específico que cuesta explicar con ejemplos.",
+    "sub": "El prompting define el encargo. El RAG aporta los hechos vivos. El fine-tuning ajusta cómo responde el modelo: su tono, un formato estricto o un estilo muy específico que cuesta explicar con ejemplos."
+  },
+  {
+    "id": "E-03",
+    "tts": "¿Cuándo compensa de verdad? Cuando tienes miles de casos reales, un volumen alto de llamadas y necesitas un modelo especializado más rápido o barato en inferencia. Si el problema es falta de información, no reentrenes: recupera.",
+    "sub": "¿Cuándo compensa de verdad? Cuando tienes miles de casos reales, un volumen alto de llamadas y necesitas un modelo especializado más rápido o barato en inferencia. Si el problema es falta de información, no reentrenes: recupera."
+  },
+  {
+    "id": "E-04",
+    "tts": "Entrena la forma, no el archivo. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "Entrena la forma, no el archivo. En ByteVsAI la desmontamos paso a paso."
+  }
+]

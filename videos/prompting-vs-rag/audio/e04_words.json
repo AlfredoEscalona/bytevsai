@@ -1,0 +1,207 @@
+[
+  {
+    "text": "El",
+    "start": 0.1,
+    "end": 0.294
+  },
+  {
+    "text": "error",
+    "start": 0.305,
+    "end": 0.52
+  },
+  {
+    "text": "caro",
+    "start": 0.531,
+    "end": 0.714
+  },
+  {
+    "text": "es",
+    "start": 0.725,
+    "end": 0.822
+  },
+  {
+    "text": "forzar",
+    "start": 0.833,
+    "end": 1.156
+  },
+  {
+    "text": "fine-tuning",
+    "start": 1.167,
+    "end": 1.641
+  },
+  {
+    "text": "para",
+    "start": 1.652,
+    "end": 1.792
+  },
+  {
+    "text": "meter",
+    "start": 1.803,
+    "end": 2.05
+  },
+  {
+    "text": "datos",
+    "start": 2.061,
+    "end": 2.331
+  },
+  {
+    "text": "que",
+    "start": 2.341,
+    "end": 2.417
+  },
+  {
+    "text": "cambian",
+    "start": 2.428,
+    "end": 2.762
+  },
+  {
+    "text": "cada",
+    "start": 2.772,
+    "end": 2.934
+  },
+  {
+    "text": "semana",
+    "start": 2.945,
+    "end": 3.322
+  },
+  {
+    "text": "o",
+    "start": 3.584,
+    "end": 3.735
+  },
+  {
+    "text": "montar",
+    "start": 3.746,
+    "end": 4.026
+  },
+  {
+    "text": "un",
+    "start": 4.037,
+    "end": 4.123
+  },
+  {
+    "text": "RAG",
+    "start": 4.134,
+    "end": 4.511
+  },
+  {
+    "text": "gigante",
+    "start": 4.522,
+    "end": 4.921
+  },
+  {
+    "text": "para",
+    "start": 4.931,
+    "end": 5.093
+  },
+  {
+    "text": "responder",
+    "start": 5.104,
+    "end": 5.546
+  },
+  {
+    "text": "tres",
+    "start": 5.556,
+    "end": 5.74
+  },
+  {
+    "text": "preguntas",
+    "start": 5.75,
+    "end": 6.397
+  },
+  {
+    "text": "Primero",
+    "start": 7.141,
+    "end": 7.528
+  },
+  {
+    "text": "pide",
+    "start": 7.539,
+    "end": 7.733
+  },
+  {
+    "text": "bien",
+    "start": 7.744,
+    "end": 8.003
+  },
+  {
+    "text": "luego",
+    "start": 8.207,
+    "end": 8.423
+  },
+  {
+    "text": "recupera",
+    "start": 8.434,
+    "end": 8.929
+  },
+  {
+    "text": "solo",
+    "start": 9.156,
+    "end": 9.382
+  },
+  {
+    "text": "al",
+    "start": 9.393,
+    "end": 9.468
+  },
+  {
+    "text": "final",
+    "start": 9.479,
+    "end": 9.716
+  },
+  {
+    "text": "entrena",
+    "start": 9.727,
+    "end": 10.233
+  },
+  {
+    "text": "En",
+    "start": 10.973,
+    "end": 11.156
+  },
+  {
+    "text": "Byte",
+    "start": 11.167,
+    "end": 11.34
+  },
+  {
+    "text": "Versus",
+    "start": 11.35,
+    "end": 11.706
+  },
+  {
+    "text": "A",
+    "start": 11.717,
+    "end": 11.76
+  },
+  {
+    "text": "I",
+    "start": 11.771,
+    "end": 11.803
+  },
+  {
+    "text": "la",
+    "start": 11.814,
+    "end": 11.889
+  },
+  {
+    "text": "desmontamos",
+    "start": 11.9,
+    "end": 12.46
+  },
+  {
+    "text": "paso",
+    "start": 12.471,
+    "end": 12.719
+  },
+  {
+    "text": "a",
+    "start": 12.73,
+    "end": 12.762
+  },
+  {
+    "text": "paso",
+    "start": 12.773,
+    "end": 13.258
+  }
+]

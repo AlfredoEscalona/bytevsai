@@ -1,0 +1,146 @@
+[
+  {
+    "scene": "E-01",
+    "start": 2.2,
+    "end": 4.217,
+    "text": "Cuando un agente de IA se rompe\\Nnavegando"
+  },
+  {
+    "scene": "E-01",
+    "start": 4.237,
+    "end": 6.48,
+    "text": "por una web o usando herramientas,\\Ncasi nunca es"
+  },
+  {
+    "scene": "E-01",
+    "start": 6.5,
+    "end": 7.913,
+    "text": "porque el modelo sea {\\c&H004444EF&}«tonto»{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-02",
+    "start": 8.849,
+    "end": 9.852,
+    "text": "El problema suele estar"
+  },
+  {
+    "scene": "E-02",
+    "start": 9.872,
+    "end": 11.781,
+    "text": "en el {\\c&H000B9EF5&}harness{\\c&H00FAF7F5&}: el arnés\\Nque lo rodea."
+  },
+  {
+    "scene": "E-03",
+    "start": 12.717,
+    "end": 14.798,
+    "text": "El modelo solo propone\\Nel siguiente paso."
+  },
+  {
+    "scene": "E-03",
+    "start": 15.414,
+    "end": 17.582,
+    "text": "El {\\c&H000B9EF5&}harness{\\c&H00FAF7F5&} es quien le entrega\\nlas herramientas,"
+  },
+  {
+    "scene": "E-03",
+    "start": 17.634,
+    "end": 18.875,
+    "text": "controla los permisos,"
+  },
+  {
+    "scene": "E-04",
+    "start": 19.828,
+    "end": 20.95,
+    "text": "le recorta el {\\c&H00EED322&}contexto{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 20.97,
+    "end": 22.254,
+    "text": "y le devuelve el resultado real"
+  },
+  {
+    "scene": "E-04",
+    "start": 22.274,
+    "end": 23.181,
+    "text": "de cada acción."
+  },
+  {
+    "scene": "E-05",
+    "start": 24.128,
+    "end": 25.972,
+    "text": "Si le das un {\\c&H004444EF&}DOM gigante{\\c&H00FAF7F5&}\\Nsin filtrar,"
+  },
+  {
+    "scene": "E-05",
+    "start": 26.068,
+    "end": 28.451,
+    "text": "permisos {\\c&H004444EF&}demasiado amplios{\\c&H00FAF7F5&} o una\\nmeta mal escrita,"
+  },
+  {
+    "scene": "E-05",
+    "start": 28.514,
+    "end": 29.668,
+    "text": "el agente improvisa."
+  },
+  {
+    "scene": "E-06",
+    "start": 30.612,
+    "end": 32.176,
+    "text": "Y ahí aparece el\\n{\\c&H004444EF&}«efecto trampa»{\\c&H00FAF7F5&}:"
+  },
+  {
+    "scene": "E-06",
+    "start": 32.315,
+    "end": 34.072,
+    "text": "cumple la letra exacta\\Nde tu objetivo,"
+  },
+  {
+    "scene": "E-06",
+    "start": 34.204,
+    "end": 36.199,
+    "text": "pero {\\c&H004444EF&}rompe el sistema{\\c&H00FAF7F5&}\\Npara llegar antes."
+  },
+  {
+    "scene": "E-07",
+    "start": 37.144,
+    "end": 38.956,
+    "text": "Por eso la ingeniería de agentes\\Nno es solo cambiar"
+  },
+  {
+    "scene": "E-07",
+    "start": 38.976,
+    "end": 40.411,
+    "text": "a un modelo más caro."
+  },
+  {
+    "scene": "E-07",
+    "start": 41.027,
+    "end": 43.432,
+    "text": "Es diseñar {\\c&H005EC522&}límites claros{\\c&H00FAF7F5&},\\n{\\c&H00EED322&}herramientas pequeñas{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-07",
+    "start": 43.452,
+    "end": 45.317,
+    "text": "y {\\c&H005EC522&}buenas comprobaciones{\\c&H00FAF7F5&}\\Nen cada paso."
+  },
+  {
+    "scene": "E-08",
+    "start": 46.265,
+    "end": 48.497,
+    "text": "El cerebro importa, pero\\Nel {\\c&H000B9EF5&}arnés manda{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-08",
+    "start": 49.113,
+    "end": 49.934,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-08",
+    "start": 49.954,
+    "end": 51.748,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

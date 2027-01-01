@@ -7,6 +7,9 @@
 # Renders y exports finales (no se suben a Git)
 outputs/
 
+# Temporales aportados por el usuario (no versionar)
+tmp/
+
 # Medios intermedios pesados
 videos/**/*.mp4
 videos/**/*.mov

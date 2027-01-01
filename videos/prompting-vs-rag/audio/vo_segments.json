@@ -1,0 +1,22 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Si tu IA inventa datos de tu empresa, el primer impulso es reescribir el prompt. Pero a veces el problema no es cómo pides las cosas, sino qué tiene delante.",
+    "sub": "Si tu IA inventa datos de tu empresa, el primer impulso es reescribir el prompt. Pero a veces el problema no es cómo pides las cosas, sino qué tiene delante."
+  },
+  {
+    "id": "E-02",
+    "tts": "El prompting es la instrucción y el estilo: funciona genial para formato, tono y reglas fijas. El RAG, recuperación aumentada, es buscar primero en tus documentos y pegar solo los fragmentos relevantes en el contexto.",
+    "sub": "El prompting es la instrucción y el estilo: funciona genial para formato, tono y reglas fijas. El RAG —recuperación aumentada— es buscar primero en tus documentos y pegar solo los fragmentos relevantes en el contexto."
+  },
+  {
+    "id": "E-03",
+    "tts": "¿Cuándo conviene cada uno? Si el conocimiento cabe en unas líneas y cambia poco, prompt. Si tienes manuales, precios vivos o cientos de PDFs, RAG.",
+    "sub": "¿Cuándo conviene cada uno? Si el conocimiento cabe en unas líneas y cambia poco, prompt. Si tienes manuales, precios vivos o cientos de PDFs, RAG."
+  },
+  {
+    "id": "E-04",
+    "tts": "El error caro es forzar fine-tuning para meter datos que cambian cada semana, o montar un RAG gigante para responder tres preguntas. Primero pide bien; luego recupera; solo al final entrena. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "El error caro es forzar fine-tuning para meter datos que cambian cada semana, o montar un RAG gigante para responder tres preguntas. Primero pide bien; luego recupera; solo al final entrena. En ByteVsAI la desmontamos paso a paso."
+  }
+]

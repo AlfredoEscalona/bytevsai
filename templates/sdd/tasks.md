@@ -10,7 +10,7 @@ Estados de tarea: `pendiente`, `en curso`, `bloqueada`, `hecha`. Una tarea hecha
 | T-02 | Definir dirección visual y preparar 2–3 muestras cuando esté autorizada la producción | Guion y objetivo visual definidos | CA-02, CA-07 | pendiente | — |
 | T-03 | Presentar las muestras y registrar elección/ajustes del usuario o delegación explícita | T-02 | CA-07 | pendiente | — |
 | T-04 | Producir gráficos por escena siguiendo la dirección elegida | T-03 resuelta | CA-05, CA-07 | pendiente | — |
-| T-05 | Integrar logo original y título editorial desde el fotograma 0 y comprobar la apertura de ambos exports | Composición y exports disponibles | CA-02, CA-08 | pendiente | Primer fotograma de cada export y revisión de su tiempo de lectura |
+| T-05 | Tarjeta inicial dedicada solo a logo + título: comprobar fotograma 0, duración de la tarjeta e inicio del gancho (< 3 s) en ambos exports | Composición y exports disponibles | CA-02, CA-08 | pendiente | Primer fotograma de cada export y medición de la tarjeta/inicio del gancho |
 
 Si se reutiliza una dirección ya aprobada, adaptar T-02/T-03 para enlazar sus muestras y decisión; no inventar una aprobación nueva. Reservar IDs nuevos para el resto de tareas.
 

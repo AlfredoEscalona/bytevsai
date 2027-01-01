@@ -1,0 +1,42 @@
+[
+  {
+    "id": "E-01",
+    "tts": "Cuando un agente de IA se rompe navegando por una web o usando herramientas, casi nunca es porque el modelo sea tonto.",
+    "sub": "Cuando un agente de IA se rompe navegando por una web o usando herramientas, casi nunca es porque el modelo sea «tonto»."
+  },
+  {
+    "id": "E-02",
+    "tts": "El problema suele estar en el harness: el arnés que lo rodea.",
+    "sub": "El problema suele estar en el harness: el arnés que lo rodea."
+  },
+  {
+    "id": "E-03",
+    "tts": "El modelo solo propone el siguiente paso. El harness es quien le entrega las herramientas, controla los permisos,",
+    "sub": "El modelo solo propone el siguiente paso. El harness es quien le entrega las herramientas, controla los permisos,"
+  },
+  {
+    "id": "E-04",
+    "tts": "le recorta el contexto y le devuelve el resultado real de cada acción.",
+    "sub": "le recorta el contexto y le devuelve el resultado real de cada acción."
+  },
+  {
+    "id": "E-05",
+    "tts": "Si le das un DOM gigante sin filtrar, permisos demasiado amplios o una meta mal escrita, el agente improvisa.",
+    "sub": "Si le das un DOM gigante sin filtrar, permisos demasiado amplios o una meta mal escrita, el agente improvisa."
+  },
+  {
+    "id": "E-06",
+    "tts": "Y ahí aparece el efecto trampa: cumple la letra exacta de tu objetivo, pero rompe el sistema para llegar antes.",
+    "sub": "Y ahí aparece el «efecto trampa»: cumple la letra exacta de tu objetivo, pero rompe el sistema para llegar antes."
+  },
+  {
+    "id": "E-07",
+    "tts": "Por eso la ingeniería de agentes no es solo cambiar a un modelo más caro. Es diseñar límites claros, herramientas pequeñas y buenas comprobaciones en cada paso.",
+    "sub": "Por eso la ingeniería de agentes no es solo cambiar a un modelo más caro. Es diseñar límites claros, herramientas pequeñas y buenas comprobaciones en cada paso."
+  },
+  {
+    "id": "E-08",
+    "tts": "El cerebro importa, pero el arnés manda. En Byte Versus A I la desmontamos paso a paso.",
+    "sub": "El cerebro importa, pero el arnés manda. En ByteVsAI la desmontamos paso a paso."
+  }
+]

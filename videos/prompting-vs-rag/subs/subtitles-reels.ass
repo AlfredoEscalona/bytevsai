@@ -1,0 +1,55 @@
+[Script Info]
+; ByteVsAI — Plantilla ASS para Instagram Reels (1080x1920)
+; Identidad: Terminal Nítido (SF Compact Display + Menlo)
+; Zonas seguras (fuente única: .agents/rules/brand.md):
+;   Reels: x 60–940 (MarginL=60, MarginR=140), y 250–1470 (top=250, bottom=450)
+;   Común (usada en Hook): x 60–920 (MarginL=60, MarginR=160), y 250–1440
+; Nota: para palabras clave inline usar tags ASS en el diálogo:
+;   Tech #22D3EE -> {\c&H00EED322&}texto{\r}
+;   IA   #F59E0B -> {\c&H000B9EF5&}texto{\r}
+;   Err  #EF4444 -> {\c&H004444EF&}texto{\r}
+;   OK   #22C55E -> {\c&H005EC522&}texto{\r}
+Title: ByteVsAI — Reels Template
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,SF Compact Display,58,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H80140F0B,-1,0,0,0,100,100,0,0,1,5,2,2,66,146,456,1
+Style: SubtitleBox,SF Compact Display,54,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,14,0,2,74,154,464,1
+Style: Hook,SF Compact Display,72,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,16,0,8,76,176,266,1
+Style: TechTag,Menlo,40,&H00EED322,&H00EED322,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,7,70,150,260,1
+Style: AITag,Menlo,40,&H000B9EF5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,9,70,150,260,1
+Style: Code,Menlo,36,&H00FAF7F5,&H00EED322,&H00140F0B,&H00140F0B,0,0,0,0,100,100,0,0,3,12,0,4,72,152,462,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+; Ejemplo (sustituir o eliminar al copiar a videos/<id>/):
+; Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\c&H00EED322&}TECH{\r} VS {\c&H000B9EF5&}IA{\r}: PRUEBA REAL
+; Dialogue: 0,0:00:00.00,0:00:03.00,Default,,0,0,0,,Subtítulo legible desde el primer {\c&H000B9EF5&}segundo{\r}.
+Dialogue: 0,0:00:02.20,0:00:04.04,SubtitleBox,,0,0,0,,Si tu IA inventa datos\Nde tu empresa,
+Dialogue: 0,0:00:04.18,0:00:06.02,SubtitleBox,,0,0,0,,el primer impulso es reescribir\nel {\c&H000B9EF5&}prompt{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:06.64,0:00:07.83,SubtitleBox,,0,0,0,,Pero a veces el problema no
+Dialogue: 0,0:00:07.85,0:00:09.10,SubtitleBox,,0,0,0,,es cómo pides las cosas,
+Dialogue: 0,0:00:09.14,0:00:10.36,SubtitleBox,,0,0,0,,sino qué tiene delante.
+Dialogue: 0,0:00:11.32,0:00:13.18,SubtitleBox,,0,0,0,,El {\c&H000B9EF5&}prompting{\c&H00FAF7F5&} es la instrucción\Ny el estilo:
+Dialogue: 0,0:00:13.26,0:00:16.03,SubtitleBox,,0,0,0,,funciona genial para {\c&H00EED322&}formato, tono{\c&H00FAF7F5&}\ny reglas fijas.
+Dialogue: 0,0:00:16.65,0:00:19.74,SubtitleBox,,0,0,0,,El {\c&H000B9EF5&}RAG{\c&H00FAF7F5&}, recuperación aumentada,\nes buscar primero
+Dialogue: 0,0:00:19.76,0:00:21.68,SubtitleBox,,0,0,0,,en tus documentos y pegar\nsolo los fragmentos
+Dialogue: 0,0:00:21.70,0:00:23.10,SubtitleBox,,0,0,0,,relevantes en el {\c&H00EED322&}contexto{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:24.07,0:00:25.38,SubtitleBox,,0,0,0,,¿Cuándo conviene cada uno?
+Dialogue: 0,0:00:25.99,0:00:27.81,SubtitleBox,,0,0,0,,Si el conocimiento cabe en unas\nlíneas
+Dialogue: 0,0:00:27.83,0:00:29.23,SubtitleBox,,0,0,0,,y cambia poco, {\c&H000B9EF5&}prompt{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:29.85,0:00:31.62,SubtitleBox,,0,0,0,,Si tienes manuales, precios vivos
+Dialogue: 0,0:00:31.64,0:00:33.77,SubtitleBox,,0,0,0,,o cientos de PDFs, {\c&H000B9EF5&}RAG{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:34.73,0:00:36.26,SubtitleBox,,0,0,0,,El error caro es forzar\n{\c&H004444EF&}fine-tuning{\c&H00FAF7F5&}
+Dialogue: 0,0:00:36.28,0:00:38.07,SubtitleBox,,0,0,0,,para meter datos que cambian\ncada semana,
+Dialogue: 0,0:00:38.22,0:00:41.15,SubtitleBox,,0,0,0,,o montar un {\c&H000B9EF5&}RAG{\c&H00FAF7F5&} gigante\npara responder tres preguntas.
+Dialogue: 0,0:00:41.77,0:00:43.68,SubtitleBox,,0,0,0,,{\c&H005EC522&}Primero pide bien{\c&H00FAF7F5&}; luego {\c&H000B9EF5&}recupera{\c&H00FAF7F5&};
+Dialogue: 0,0:00:43.79,0:00:44.98,SubtitleBox,,0,0,0,,solo al final {\c&H004444EF&}entrena{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:45.60,0:00:46.43,SubtitleBox,,0,0,0,,En {\c&H00EED322&}Byte{\c&H00FAF7F5&}Vs{\c&H000B9EF5&}AI{\c&H00FAF7F5&}
+Dialogue: 0,0:00:46.45,0:00:48.24,SubtitleBox,,0,0,0,,la desmontamos\Npaso a paso.

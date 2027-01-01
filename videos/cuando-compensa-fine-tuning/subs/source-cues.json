@@ -1,0 +1,116 @@
+[
+  {
+    "scene": "E-01",
+    "start": 2.198,
+    "end": 4.238,
+    "text": "El {\\c&H004444EF&}fine-tuning{\\c&H00FAF7F5&} no es\\nuna base de datos."
+  },
+  {
+    "scene": "E-01",
+    "start": 4.898,
+    "end": 7.889,
+    "text": "Si intentas meter ahí precios,\\npolíticas o PDFs"
+  },
+  {
+    "scene": "E-01",
+    "start": 7.909,
+    "end": 10.173,
+    "text": "que cambian cada semana,\\nvas a {\\c&H004444EF&}quemar dinero{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-01",
+    "start": 10.193,
+    "end": 11.95,
+    "text": "y seguirás teniendo\\n{\\c&H004444EF&}alucinaciones{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-02",
+    "start": 12.93,
+    "end": 14.629,
+    "text": "El {\\c&H000B9EF5&}prompting{\\c&H00FAF7F5&} define\\nel encargo."
+  },
+  {
+    "scene": "E-02",
+    "start": 15.291,
+    "end": 17.309,
+    "text": "El {\\c&H000B9EF5&}RAG{\\c&H00FAF7F5&} aporta los\\nhechos vivos."
+  },
+  {
+    "scene": "E-02",
+    "start": 17.973,
+    "end": 20.195,
+    "text": "El {\\c&H004444EF&}fine-tuning{\\c&H00FAF7F5&} ajusta cómo\\nresponde el modelo:"
+  },
+  {
+    "scene": "E-02",
+    "start": 20.246,
+    "end": 23.087,
+    "text": "su {\\c&H005EC522&}tono{\\c&H00FAF7F5&}, un formato estricto\\no un estilo muy específico"
+  },
+  {
+    "scene": "E-02",
+    "start": 23.107,
+    "end": 24.807,
+    "text": "que cuesta explicar\\ncon ejemplos."
+  },
+  {
+    "scene": "E-03",
+    "start": 25.8,
+    "end": 27.125,
+    "text": "¿Cuándo compensa de verdad?"
+  },
+  {
+    "scene": "E-03",
+    "start": 27.784,
+    "end": 29.665,
+    "text": "Cuando tienes miles de\\ncasos reales,"
+  },
+  {
+    "scene": "E-03",
+    "start": 29.77,
+    "end": 31.035,
+    "text": "un volumen alto de llamadas"
+  },
+  {
+    "scene": "E-03",
+    "start": 31.055,
+    "end": 32.66,
+    "text": "y necesitas un modelo\\nespecializado"
+  },
+  {
+    "scene": "E-03",
+    "start": 32.68,
+    "end": 34.504,
+    "text": "más {\\c&H005EC522&}rápido o barato{\\c&H00FAF7F5&}\\nen inferencia."
+  },
+  {
+    "scene": "E-03",
+    "start": 35.17,
+    "end": 37.052,
+    "text": "Si el problema es falta\\nde información,"
+  },
+  {
+    "scene": "E-03",
+    "start": 37.182,
+    "end": 38.825,
+    "text": "{\\c&H004444EF&}no reentrenes{\\c&H00FAF7F5&}: {\\c&H000B9EF5&}recupera{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 39.82,
+    "end": 41.804,
+    "text": "Entrena la {\\c&H000B9EF5&}forma{\\c&H00FAF7F5&},\\nno el {\\c&H004444EF&}archivo{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 42.461,
+    "end": 43.327,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 43.347,
+    "end": 45.22,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

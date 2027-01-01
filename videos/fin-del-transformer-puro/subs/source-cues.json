@@ -1,0 +1,158 @@
+[
+  {
+    "scene": "E-01",
+    "start": 2.2,
+    "end": 3.93,
+    "text": "Si el cuello de botella del\\NTransformer era"
+  },
+  {
+    "scene": "E-01",
+    "start": 3.95,
+    "end": 5.466,
+    "text": "comparar cada palabra\\Ncon todas"
+  },
+  {
+    "scene": "E-01",
+    "start": 5.575,
+    "end": 7.912,
+    "text": "ese coste {\\c&H004444EF&}al cuadrado{\\c&H00FAF7F5&},\\n¿ya tiene sustituto?"
+  },
+  {
+    "scene": "E-01",
+    "start": 8.515,
+    "end": 10.593,
+    "text": "La respuesta corta es:\\Nno del todo,"
+  },
+  {
+    "scene": "E-01",
+    "start": 10.681,
+    "end": 12.364,
+    "text": "pero sí {\\c&H005EC522&}alternativas muy serias{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-02",
+    "start": 13.292,
+    "end": 14.803,
+    "text": "Por un lado está la {\\c&H000B9EF5&}atención dispersa{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-02",
+    "start": 14.823,
+    "end": 15.631,
+    "text": "o por ventanas:"
+  },
+  {
+    "scene": "E-02",
+    "start": 15.688,
+    "end": 17.266,
+    "text": "en vez de mirar todo el texto\\Na la vez,"
+  },
+  {
+    "scene": "E-02",
+    "start": 17.419,
+    "end": 19.139,
+    "text": "el modelo se fija en {\\c&H00EED322&}vecinos cercanos{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-02",
+    "start": 19.159,
+    "end": 20.716,
+    "text": "y en unos pocos\\N{\\c&H000B9EF5&}anclajes clave{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 21.624,
+    "end": 23.806,
+    "text": "Por otro, las arquitecturas\\Nsubcuadráticas,"
+  },
+  {
+    "scene": "E-03",
+    "start": 23.864,
+    "end": 25.302,
+    "text": "como los modelos de espacio\\Nde estados"
+  },
+  {
+    "scene": "E-03",
+    "start": 25.322,
+    "end": 27.796,
+    "text": "o variantes híbridas, intentan\\nresumir la secuencia"
+  },
+  {
+    "scene": "E-03",
+    "start": 27.816,
+    "end": 29.894,
+    "text": "con un coste mucho más\\n{\\c&H005EC522&}cercano a lo lineal{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 30.497,
+    "end": 32.398,
+    "text": "En contextos larguísimos o\\nen streaming,"
+  },
+  {
+    "scene": "E-03",
+    "start": 32.497,
+    "end": 33.981,
+    "text": "eso ahorra {\\c&H005EC522&}memoria y latencia{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 34.9,
+    "end": 37.52,
+    "text": "Pero el Transformer clásico sigue\\nteniendo una ventaja brutal:"
+  },
+  {
+    "scene": "E-04",
+    "start": 37.627,
+    "end": 39.013,
+    "text": "su {\\c&H005EC522&}hardware está hiperoptimizado{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 39.033,
+    "end": 40.93,
+    "text": "y su capacidad de recuperar\\N{\\c&H005EC522&}detalles exactos{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 40.95,
+    "end": 42.851,
+    "text": "en medio del texto es\\ndifícil de igualar."
+  },
+  {
+    "scene": "E-04",
+    "start": 42.871,
+    "end": 44.195,
+    "text": "Por eso hoy gana más\\nlo {\\c&H000B9EF5&}híbrido{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 44.215,
+    "end": 45.439,
+    "text": "que el reemplazo total."
+  },
+  {
+    "scene": "E-05",
+    "start": 46.348,
+    "end": 47.494,
+    "text": "No es un {\\c&H004444EF&}entierro{\\c&H00FAF7F5&},"
+  },
+  {
+    "scene": "E-05",
+    "start": 47.514,
+    "end": 48.812,
+    "text": "es una {\\c&H000B9EF5&}evolución por tramos{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-05",
+    "start": 49.402,
+    "end": 50.194,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-05",
+    "start": 50.214,
+    "end": 51.96,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

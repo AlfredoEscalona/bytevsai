@@ -1,0 +1,835 @@
+{
+  "total_duration": 50.594,
+  "loudness_input_i": "-14.05",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 6.532,
+      "scene_end": 6.752,
+      "duration": 6.432,
+      "sub": "Cuando un agente de IA se rompe navegando por una web o usando herramientas, casi nunca es porque el modelo sea «tonto».",
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 0.2,
+          "end": 0.512
+        },
+        {
+          "text": "un",
+          "start": 0.523,
+          "end": 0.609
+        },
+        {
+          "text": "agente",
+          "start": 0.62,
+          "end": 0.965
+        },
+        {
+          "text": "de",
+          "start": 0.976,
+          "end": 1.084
+        },
+        {
+          "text": "IA",
+          "start": 1.094,
+          "end": 1.224
+        },
+        {
+          "text": "se",
+          "start": 1.235,
+          "end": 1.353
+        },
+        {
+          "text": "rompe",
+          "start": 1.364,
+          "end": 1.633
+        },
+        {
+          "text": "navegando",
+          "start": 1.644,
+          "end": 2.075
+        },
+        {
+          "text": "por",
+          "start": 2.086,
+          "end": 2.226
+        },
+        {
+          "text": "una",
+          "start": 2.237,
+          "end": 2.388
+        },
+        {
+          "text": "web",
+          "start": 2.398,
+          "end": 2.603
+        },
+        {
+          "text": "o",
+          "start": 2.614,
+          "end": 2.646
+        },
+        {
+          "text": "usando",
+          "start": 2.657,
+          "end": 2.991
+        },
+        {
+          "text": "herramientas",
+          "start": 3.002,
+          "end": 3.573
+        },
+        {
+          "text": "casi",
+          "start": 3.789,
+          "end": 4.08
+        },
+        {
+          "text": "nunca",
+          "start": 4.09,
+          "end": 4.36
+        },
+        {
+          "text": "es",
+          "start": 4.371,
+          "end": 4.489
+        },
+        {
+          "text": "porque",
+          "start": 4.5,
+          "end": 4.715
+        },
+        {
+          "text": "el",
+          "start": 4.726,
+          "end": 4.78
+        },
+        {
+          "text": "modelo",
+          "start": 4.791,
+          "end": 5.093
+        },
+        {
+          "text": "sea",
+          "start": 5.103,
+          "end": 5.308
+        },
+        {
+          "text": "tonto",
+          "start": 5.319,
+          "end": 5.793
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 6.752,
+      "end": 10.4,
+      "scene_end": 10.62,
+      "duration": 3.648,
+      "sub": "El problema suele estar en el harness: el arnés que lo rodea.",
+      "words": [
+        {
+          "text": "El",
+          "start": 6.849,
+          "end": 7.032
+        },
+        {
+          "text": "problema",
+          "start": 7.042,
+          "end": 7.377
+        },
+        {
+          "text": "suele",
+          "start": 7.387,
+          "end": 7.614
+        },
+        {
+          "text": "estar",
+          "start": 7.624,
+          "end": 7.861
+        },
+        {
+          "text": "en",
+          "start": 7.872,
+          "end": 7.937
+        },
+        {
+          "text": "el",
+          "start": 7.948,
+          "end": 8.034
+        },
+        {
+          "text": "harness",
+          "start": 8.045,
+          "end": 8.454
+        },
+        {
+          "text": "el",
+          "start": 8.627,
+          "end": 8.713
+        },
+        {
+          "text": "arnés",
+          "start": 8.724,
+          "end": 8.993
+        },
+        {
+          "text": "que",
+          "start": 9.004,
+          "end": 9.068
+        },
+        {
+          "text": "lo",
+          "start": 9.079,
+          "end": 9.155
+        },
+        {
+          "text": "rodea",
+          "start": 9.165,
+          "end": 9.661
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 10.62,
+      "end": 17.508,
+      "scene_end": 17.728,
+      "duration": 6.888,
+      "sub": "El modelo solo propone el siguiente paso. El harness es quien le entrega las herramientas, controla los permisos,",
+      "words": [
+        {
+          "text": "El",
+          "start": 10.717,
+          "end": 10.889
+        },
+        {
+          "text": "modelo",
+          "start": 10.9,
+          "end": 11.212
+        },
+        {
+          "text": "solo",
+          "start": 11.223,
+          "end": 11.439
+        },
+        {
+          "text": "propone",
+          "start": 11.449,
+          "end": 11.773
+        },
+        {
+          "text": "el",
+          "start": 11.783,
+          "end": 11.859
+        },
+        {
+          "text": "siguiente",
+          "start": 11.87,
+          "end": 12.225
+        },
+        {
+          "text": "paso",
+          "start": 12.236,
+          "end": 12.678
+        },
+        {
+          "text": "El",
+          "start": 13.414,
+          "end": 13.619
+        },
+        {
+          "text": "harness",
+          "start": 13.63,
+          "end": 13.975
+        },
+        {
+          "text": "es",
+          "start": 13.985,
+          "end": 14.104
+        },
+        {
+          "text": "quien",
+          "start": 14.115,
+          "end": 14.255
+        },
+        {
+          "text": "le",
+          "start": 14.266,
+          "end": 14.341
+        },
+        {
+          "text": "entrega",
+          "start": 14.352,
+          "end": 14.686
+        },
+        {
+          "text": "las",
+          "start": 14.697,
+          "end": 14.858
+        },
+        {
+          "text": "herramientas",
+          "start": 14.869,
+          "end": 15.462
+        },
+        {
+          "text": "controla",
+          "start": 15.634,
+          "end": 16.011
+        },
+        {
+          "text": "los",
+          "start": 16.022,
+          "end": 16.151
+        },
+        {
+          "text": "permisos",
+          "start": 16.162,
+          "end": 16.755
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 17.728,
+      "end": 21.808,
+      "scene_end": 22.028,
+      "duration": 4.08,
+      "sub": "le recorta el contexto y le devuelve el resultado real de cada acción.",
+      "words": [
+        {
+          "text": "le",
+          "start": 17.828,
+          "end": 18.054
+        },
+        {
+          "text": "recorta",
+          "start": 18.065,
+          "end": 18.399
+        },
+        {
+          "text": "el",
+          "start": 18.41,
+          "end": 18.475
+        },
+        {
+          "text": "contexto",
+          "start": 18.485,
+          "end": 18.959
+        },
+        {
+          "text": "y",
+          "start": 18.97,
+          "end": 19.003
+        },
+        {
+          "text": "le",
+          "start": 19.013,
+          "end": 19.1
+        },
+        {
+          "text": "devuelve",
+          "start": 19.11,
+          "end": 19.444
+        },
+        {
+          "text": "el",
+          "start": 19.455,
+          "end": 19.531
+        },
+        {
+          "text": "resultado",
+          "start": 19.541,
+          "end": 20.016
+        },
+        {
+          "text": "real",
+          "start": 20.026,
+          "end": 20.263
+        },
+        {
+          "text": "de",
+          "start": 20.274,
+          "end": 20.35
+        },
+        {
+          "text": "cada",
+          "start": 20.36,
+          "end": 20.533
+        },
+        {
+          "text": "acción",
+          "start": 20.544,
+          "end": 21.061
+        }
+      ]
+    },
+    {
+      "id": "E-05",
+      "slug": "e05",
+      "start": 22.028,
+      "end": 28.292,
+      "scene_end": 28.512,
+      "duration": 6.264,
+      "sub": "Si le das un DOM gigante sin filtrar, permisos demasiado amplios o una meta mal escrita, el agente improvisa.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 22.128,
+          "end": 22.354
+        },
+        {
+          "text": "le",
+          "start": 22.365,
+          "end": 22.451
+        },
+        {
+          "text": "das",
+          "start": 22.462,
+          "end": 22.624
+        },
+        {
+          "text": "un",
+          "start": 22.634,
+          "end": 22.731
+        },
+        {
+          "text": "DOM",
+          "start": 22.742,
+          "end": 22.882
+        },
+        {
+          "text": "gigante",
+          "start": 22.893,
+          "end": 23.249
+        },
+        {
+          "text": "sin",
+          "start": 23.259,
+          "end": 23.421
+        },
+        {
+          "text": "filtrar",
+          "start": 23.432,
+          "end": 23.852
+        },
+        {
+          "text": "permisos",
+          "start": 24.068,
+          "end": 24.434
+        },
+        {
+          "text": "demasiado",
+          "start": 24.445,
+          "end": 24.854
+        },
+        {
+          "text": "amplios",
+          "start": 24.865,
+          "end": 25.242
+        },
+        {
+          "text": "o",
+          "start": 25.253,
+          "end": 25.296
+        },
+        {
+          "text": "una",
+          "start": 25.307,
+          "end": 25.458
+        },
+        {
+          "text": "meta",
+          "start": 25.469,
+          "end": 25.706
+        },
+        {
+          "text": "mal",
+          "start": 25.716,
+          "end": 25.867
+        },
+        {
+          "text": "escrita",
+          "start": 25.878,
+          "end": 26.331
+        },
+        {
+          "text": "el",
+          "start": 26.514,
+          "end": 26.6
+        },
+        {
+          "text": "agente",
+          "start": 26.611,
+          "end": 26.923
+        },
+        {
+          "text": "improvisa",
+          "start": 26.934,
+          "end": 27.548
+        }
+      ]
+    },
+    {
+      "id": "E-06",
+      "slug": "e06",
+      "start": 28.512,
+      "end": 34.824,
+      "scene_end": 35.044,
+      "duration": 6.312,
+      "sub": "Y ahí aparece el «efecto trampa»: cumple la letra exacta de tu objetivo, pero rompe el sistema para llegar antes.",
+      "words": [
+        {
+          "text": "Y",
+          "start": 28.612,
+          "end": 28.774
+        },
+        {
+          "text": "ahí",
+          "start": 28.784,
+          "end": 28.924
+        },
+        {
+          "text": "aparece",
+          "start": 28.935,
+          "end": 29.269
+        },
+        {
+          "text": "el",
+          "start": 29.28,
+          "end": 29.345
+        },
+        {
+          "text": "efecto",
+          "start": 29.356,
+          "end": 29.668
+        },
+        {
+          "text": "trampa",
+          "start": 29.679,
+          "end": 30.056
+        },
+        {
+          "text": "cumple",
+          "start": 30.315,
+          "end": 30.595
+        },
+        {
+          "text": "la",
+          "start": 30.606,
+          "end": 30.681
+        },
+        {
+          "text": "letra",
+          "start": 30.692,
+          "end": 30.907
+        },
+        {
+          "text": "exacta",
+          "start": 30.918,
+          "end": 31.252
+        },
+        {
+          "text": "de",
+          "start": 31.263,
+          "end": 31.349
+        },
+        {
+          "text": "tu",
+          "start": 31.36,
+          "end": 31.457
+        },
+        {
+          "text": "objetivo",
+          "start": 31.468,
+          "end": 31.952
+        },
+        {
+          "text": "pero",
+          "start": 32.204,
+          "end": 32.441
+        },
+        {
+          "text": "rompe",
+          "start": 32.452,
+          "end": 32.678
+        },
+        {
+          "text": "el",
+          "start": 32.689,
+          "end": 32.754
+        },
+        {
+          "text": "sistema",
+          "start": 32.765,
+          "end": 33.142
+        },
+        {
+          "text": "para",
+          "start": 33.153,
+          "end": 33.314
+        },
+        {
+          "text": "llegar",
+          "start": 33.325,
+          "end": 33.573
+        },
+        {
+          "text": "antes",
+          "start": 33.584,
+          "end": 34.079
+        }
+      ]
+    },
+    {
+      "id": "E-07",
+      "slug": "e07",
+      "start": 35.044,
+      "end": 43.948,
+      "scene_end": 44.168,
+      "duration": 8.904,
+      "sub": "Por eso la ingeniería de agentes no es solo cambiar a un modelo más caro. Es diseñar límites claros, herramientas pequeñas y buenas comprobaciones en cada paso.",
+      "words": [
+        {
+          "text": "Por",
+          "start": 35.144,
+          "end": 35.349
+        },
+        {
+          "text": "eso",
+          "start": 35.36,
+          "end": 35.51
+        },
+        {
+          "text": "la",
+          "start": 35.521,
+          "end": 35.597
+        },
+        {
+          "text": "ingeniería",
+          "start": 35.607,
+          "end": 36.038
+        },
+        {
+          "text": "de",
+          "start": 36.049,
+          "end": 36.114
+        },
+        {
+          "text": "agentes",
+          "start": 36.125,
+          "end": 36.556
+        },
+        {
+          "text": "no",
+          "start": 36.566,
+          "end": 36.685
+        },
+        {
+          "text": "es",
+          "start": 36.696,
+          "end": 36.782
+        },
+        {
+          "text": "solo",
+          "start": 36.793,
+          "end": 36.965
+        },
+        {
+          "text": "cambiar",
+          "start": 36.976,
+          "end": 37.288
+        },
+        {
+          "text": "a",
+          "start": 37.299,
+          "end": 37.331
+        },
+        {
+          "text": "un",
+          "start": 37.342,
+          "end": 37.428
+        },
+        {
+          "text": "modelo",
+          "start": 37.439,
+          "end": 37.709
+        },
+        {
+          "text": "más",
+          "start": 37.719,
+          "end": 37.881
+        },
+        {
+          "text": "caro",
+          "start": 37.892,
+          "end": 38.291
+        },
+        {
+          "text": "Es",
+          "start": 39.027,
+          "end": 39.232
+        },
+        {
+          "text": "diseñar",
+          "start": 39.243,
+          "end": 39.577
+        },
+        {
+          "text": "límites",
+          "start": 39.588,
+          "end": 39.954
+        },
+        {
+          "text": "claros",
+          "start": 39.965,
+          "end": 40.342
+        },
+        {
+          "text": "herramientas",
+          "start": 40.536,
+          "end": 41.021
+        },
+        {
+          "text": "pequeñas",
+          "start": 41.031,
+          "end": 41.441
+        },
+        {
+          "text": "y",
+          "start": 41.452,
+          "end": 41.495
+        },
+        {
+          "text": "buenas",
+          "start": 41.506,
+          "end": 41.775
+        },
+        {
+          "text": "comprobaciones",
+          "start": 41.786,
+          "end": 42.454
+        },
+        {
+          "text": "en",
+          "start": 42.465,
+          "end": 42.562
+        },
+        {
+          "text": "cada",
+          "start": 42.572,
+          "end": 42.745
+        },
+        {
+          "text": "paso",
+          "start": 42.756,
+          "end": 43.197
+        }
+      ]
+    },
+    {
+      "id": "E-08",
+      "slug": "e08",
+      "start": 44.168,
+      "end": 50.144,
+      "scene_end": 50.594,
+      "duration": 5.976,
+      "sub": "El cerebro importa, pero el arnés manda. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "El",
+          "start": 44.265,
+          "end": 44.469
+        },
+        {
+          "text": "cerebro",
+          "start": 44.48,
+          "end": 44.782
+        },
+        {
+          "text": "importa",
+          "start": 44.793,
+          "end": 45.213
+        },
+        {
+          "text": "pero",
+          "start": 45.385,
+          "end": 45.536
+        },
+        {
+          "text": "el",
+          "start": 45.547,
+          "end": 45.612
+        },
+        {
+          "text": "arnés",
+          "start": 45.622,
+          "end": 45.902
+        },
+        {
+          "text": "manda",
+          "start": 45.913,
+          "end": 46.377
+        },
+        {
+          "text": "En",
+          "start": 47.113,
+          "end": 47.296
+        },
+        {
+          "text": "Byte",
+          "start": 47.307,
+          "end": 47.48
+        },
+        {
+          "text": "Versus",
+          "start": 47.49,
+          "end": 47.846
+        },
+        {
+          "text": "A",
+          "start": 47.857,
+          "end": 47.9
+        },
+        {
+          "text": "I",
+          "start": 47.911,
+          "end": 47.943
+        },
+        {
+          "text": "la",
+          "start": 47.954,
+          "end": 48.029
+        },
+        {
+          "text": "desmontamos",
+          "start": 48.04,
+          "end": 48.6
+        },
+        {
+          "text": "paso",
+          "start": 48.611,
+          "end": 48.859
+        },
+        {
+          "text": "a",
+          "start": 48.87,
+          "end": 48.902
+        },
+        {
+          "text": "paso",
+          "start": 48.913,
+          "end": 49.398
+        }
+      ]
+    }
+  ]
+}

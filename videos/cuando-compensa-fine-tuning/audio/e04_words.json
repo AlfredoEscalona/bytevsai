@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Entrena",
+    "start": 0.1,
+    "end": 0.52
+  },
+  {
+    "text": "la",
+    "start": 0.532,
+    "end": 0.634
+  },
+  {
+    "text": "forma",
+    "start": 0.645,
+    "end": 0.964
+  },
+  {
+    "text": "no",
+    "start": 1.202,
+    "end": 1.305
+  },
+  {
+    "text": "el",
+    "start": 1.316,
+    "end": 1.384
+  },
+  {
+    "text": "archivo",
+    "start": 1.395,
+    "end": 1.964
+  },
+  {
+    "text": "En",
+    "start": 2.741,
+    "end": 2.934
+  },
+  {
+    "text": "Byte",
+    "start": 2.945,
+    "end": 3.127
+  },
+  {
+    "text": "Versus",
+    "start": 3.139,
+    "end": 3.514
+  },
+  {
+    "text": "A",
+    "start": 3.525,
+    "end": 3.57
+  },
+  {
+    "text": "I",
+    "start": 3.582,
+    "end": 3.616
+  },
+  {
+    "text": "la",
+    "start": 3.627,
+    "end": 3.707
+  },
+  {
+    "text": "desmontamos",
+    "start": 3.718,
+    "end": 4.309
+  },
+  {
+    "text": "paso",
+    "start": 4.32,
+    "end": 4.582
+  },
+  {
+    "text": "a",
+    "start": 4.593,
+    "end": 4.627
+  },
+  {
+    "text": "paso",
+    "start": 4.639,
+    "end": 5.15
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "text": "Entrenar",
+    "start": 0.1,
+    "end": 0.625
+  },
+  {
+    "text": "una",
+    "start": 0.637,
+    "end": 0.812
+  },
+  {
+    "text": "IA",
+    "start": 0.825,
+    "end": 0.975
+  },
+  {
+    "text": "con",
+    "start": 0.988,
+    "end": 1.188
+  },
+  {
+    "text": "textos",
+    "start": 1.2,
+    "end": 1.625
+  },
+  {
+    "text": "e",
+    "start": 1.637,
+    "end": 1.688
+  },
+  {
+    "text": "imágenes",
+    "start": 1.7,
+    "end": 2.163
+  },
+  {
+    "text": "generados",
+    "start": 2.175,
+    "end": 2.688
+  },
+  {
+    "text": "por",
+    "start": 2.7,
+    "end": 2.875
+  },
+  {
+    "text": "otra",
+    "start": 2.888,
+    "end": 3.113
+  },
+  {
+    "text": "IA",
+    "start": 3.125,
+    "end": 3.3
+  },
+  {
+    "text": "suena",
+    "start": 3.312,
+    "end": 3.625
+  },
+  {
+    "text": "a",
+    "start": 3.638,
+    "end": 3.738
+  },
+  {
+    "text": "atajo",
+    "start": 3.75,
+    "end": 4.125
+  },
+  {
+    "text": "infinito",
+    "start": 4.138,
+    "end": 4.812
+  },
+  {
+    "text": "En",
+    "start": 5.675,
+    "end": 5.862
+  },
+  {
+    "text": "la",
+    "start": 5.875,
+    "end": 5.975
+  },
+  {
+    "text": "práctica",
+    "start": 5.987,
+    "end": 6.513
+  },
+  {
+    "text": "si",
+    "start": 6.763,
+    "end": 6.913
+  },
+  {
+    "text": "cierras",
+    "start": 6.925,
+    "end": 7.275
+  },
+  {
+    "text": "el",
+    "start": 7.287,
+    "end": 7.387
+  },
+  {
+    "text": "bucle",
+    "start": 7.4,
+    "end": 7.675
+  },
+  {
+    "text": "sin",
+    "start": 7.688,
+    "end": 7.85
+  },
+  {
+    "text": "datos",
+    "start": 7.862,
+    "end": 8.162
+  },
+  {
+    "text": "frescos",
+    "start": 8.175,
+    "end": 8.675
+  },
+  {
+    "text": "el",
+    "start": 8.9,
+    "end": 9.025
+  },
+  {
+    "text": "modelo",
+    "start": 9.037,
+    "end": 9.387
+  },
+  {
+    "text": "se",
+    "start": 9.4,
+    "end": 9.525
+  },
+  {
+    "text": "empobrece",
+    "start": 9.537,
+    "end": 10.237
+  }
+]

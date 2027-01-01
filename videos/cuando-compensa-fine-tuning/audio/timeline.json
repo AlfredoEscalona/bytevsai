@@ -1,0 +1,616 @@
+{
+  "total_duration": 46.17,
+  "loudness_input_i": "-14.04",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 10.612,
+      "scene_end": 10.832,
+      "duration": 10.512,
+      "sub": "El fine-tuning no es una base de datos. Si intentas meter ahí precios, políticas o PDFs que cambian cada semana, vas a quemar dinero y seguirás teniendo alucinaciones.",
+      "words": [
+        {
+          "text": "El",
+          "start": 0.198,
+          "end": 0.414
+        },
+        {
+          "text": "fine-tuning",
+          "start": 0.425,
+          "end": 0.88
+        },
+        {
+          "text": "no",
+          "start": 0.891,
+          "end": 1.016
+        },
+        {
+          "text": "es",
+          "start": 1.027,
+          "end": 1.141
+        },
+        {
+          "text": "una",
+          "start": 1.152,
+          "end": 1.277
+        },
+        {
+          "text": "base",
+          "start": 1.289,
+          "end": 1.527
+        },
+        {
+          "text": "de",
+          "start": 1.539,
+          "end": 1.63
+        },
+        {
+          "text": "datos",
+          "start": 1.641,
+          "end": 2.118
+        },
+        {
+          "text": "Si",
+          "start": 2.898,
+          "end": 3.125
+        },
+        {
+          "text": "intentas",
+          "start": 3.136,
+          "end": 3.534
+        },
+        {
+          "text": "meter",
+          "start": 3.545,
+          "end": 3.795
+        },
+        {
+          "text": "ahí",
+          "start": 3.807,
+          "end": 3.943
+        },
+        {
+          "text": "precios",
+          "start": 3.955,
+          "end": 4.42
+        },
+        {
+          "text": "políticas",
+          "start": 4.614,
+          "end": 5.136
+        },
+        {
+          "text": "o",
+          "start": 5.148,
+          "end": 5.205
+        },
+        {
+          "text": "PDFs",
+          "start": 5.216,
+          "end": 5.898
+        },
+        {
+          "text": "que",
+          "start": 5.909,
+          "end": 6.011
+        },
+        {
+          "text": "cambian",
+          "start": 6.023,
+          "end": 6.375
+        },
+        {
+          "text": "cada",
+          "start": 6.386,
+          "end": 6.557
+        },
+        {
+          "text": "semana",
+          "start": 6.568,
+          "end": 6.966
+        },
+        {
+          "text": "vas",
+          "start": 7.239,
+          "end": 7.523
+        },
+        {
+          "text": "a",
+          "start": 7.534,
+          "end": 7.58
+        },
+        {
+          "text": "quemar",
+          "start": 7.591,
+          "end": 7.864
+        },
+        {
+          "text": "dinero",
+          "start": 7.875,
+          "end": 8.182
+        },
+        {
+          "text": "y",
+          "start": 8.193,
+          "end": 8.25
+        },
+        {
+          "text": "seguirás",
+          "start": 8.261,
+          "end": 8.636
+        },
+        {
+          "text": "teniendo",
+          "start": 8.648,
+          "end": 8.966
+        },
+        {
+          "text": "alucinaciones",
+          "start": 8.977,
+          "end": 9.83
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 10.832,
+      "end": 23.48,
+      "scene_end": 23.7,
+      "duration": 12.648,
+      "sub": "El prompting define el encargo. El RAG aporta los hechos vivos. El fine-tuning ajusta cómo responde el modelo: su tono, un formato estricto o un estilo muy específico que cuesta explicar con ejemplos.",
+      "words": [
+        {
+          "text": "El",
+          "start": 10.93,
+          "end": 11.134
+        },
+        {
+          "text": "prompting",
+          "start": 11.146,
+          "end": 11.543
+        },
+        {
+          "text": "define",
+          "start": 11.555,
+          "end": 11.873
+        },
+        {
+          "text": "el",
+          "start": 11.884,
+          "end": 11.952
+        },
+        {
+          "text": "encargo",
+          "start": 11.964,
+          "end": 12.509
+        },
+        {
+          "text": "El",
+          "start": 13.291,
+          "end": 13.507
+        },
+        {
+          "text": "RAG",
+          "start": 13.518,
+          "end": 13.927
+        },
+        {
+          "text": "aporta",
+          "start": 13.939,
+          "end": 14.268
+        },
+        {
+          "text": "los",
+          "start": 14.28,
+          "end": 14.45
+        },
+        {
+          "text": "hechos",
+          "start": 14.462,
+          "end": 14.7
+        },
+        {
+          "text": "vivos",
+          "start": 14.712,
+          "end": 15.189
+        },
+        {
+          "text": "El",
+          "start": 15.973,
+          "end": 16.2
+        },
+        {
+          "text": "fine-tuning",
+          "start": 16.212,
+          "end": 16.621
+        },
+        {
+          "text": "ajusta",
+          "start": 16.632,
+          "end": 17.007
+        },
+        {
+          "text": "cómo",
+          "start": 17.018,
+          "end": 17.212
+        },
+        {
+          "text": "responde",
+          "start": 17.223,
+          "end": 17.587
+        },
+        {
+          "text": "el",
+          "start": 17.598,
+          "end": 17.655
+        },
+        {
+          "text": "modelo",
+          "start": 17.666,
+          "end": 18.075
+        },
+        {
+          "text": "su",
+          "start": 18.246,
+          "end": 18.359
+        },
+        {
+          "text": "tono",
+          "start": 18.371,
+          "end": 18.7
+        },
+        {
+          "text": "un",
+          "start": 18.925,
+          "end": 19.13
+        },
+        {
+          "text": "formato",
+          "start": 19.141,
+          "end": 19.493
+        },
+        {
+          "text": "estricto",
+          "start": 19.505,
+          "end": 19.902
+        },
+        {
+          "text": "o",
+          "start": 19.914,
+          "end": 19.971
+        },
+        {
+          "text": "un",
+          "start": 19.982,
+          "end": 20.073
+        },
+        {
+          "text": "estilo",
+          "start": 20.084,
+          "end": 20.391
+        },
+        {
+          "text": "muy",
+          "start": 20.402,
+          "end": 20.562
+        },
+        {
+          "text": "específico",
+          "start": 20.573,
+          "end": 21.096
+        },
+        {
+          "text": "que",
+          "start": 21.107,
+          "end": 21.221
+        },
+        {
+          "text": "cuesta",
+          "start": 21.232,
+          "end": 21.482
+        },
+        {
+          "text": "explicar",
+          "start": 21.493,
+          "end": 21.914
+        },
+        {
+          "text": "con",
+          "start": 21.925,
+          "end": 22.039
+        },
+        {
+          "text": "ejemplos",
+          "start": 22.05,
+          "end": 22.687
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 23.7,
+      "end": 37.5,
+      "scene_end": 37.72,
+      "duration": 13.8,
+      "sub": "¿Cuándo compensa de verdad? Cuando tienes miles de casos reales, un volumen alto de llamadas y necesitas un modelo especializado más rápido o barato en inferencia. Si el problema es falta de información, no reentrenes: recupera.",
+      "words": [
+        {
+          "text": "Cuándo",
+          "start": 23.8,
+          "end": 24.095
+        },
+        {
+          "text": "compensa",
+          "start": 24.107,
+          "end": 24.516
+        },
+        {
+          "text": "de",
+          "start": 24.527,
+          "end": 24.595
+        },
+        {
+          "text": "verdad",
+          "start": 24.607,
+          "end": 25.005
+        },
+        {
+          "text": "Cuando",
+          "start": 25.784,
+          "end": 26.125
+        },
+        {
+          "text": "tienes",
+          "start": 26.136,
+          "end": 26.42
+        },
+        {
+          "text": "miles",
+          "start": 26.432,
+          "end": 26.682
+        },
+        {
+          "text": "de",
+          "start": 26.693,
+          "end": 26.761
+        },
+        {
+          "text": "casos",
+          "start": 26.773,
+          "end": 27.08
+        },
+        {
+          "text": "reales",
+          "start": 27.091,
+          "end": 27.545
+        },
+        {
+          "text": "un",
+          "start": 27.77,
+          "end": 27.975
+        },
+        {
+          "text": "volumen",
+          "start": 27.986,
+          "end": 28.327
+        },
+        {
+          "text": "alto",
+          "start": 28.339,
+          "end": 28.543
+        },
+        {
+          "text": "de",
+          "start": 28.555,
+          "end": 28.623
+        },
+        {
+          "text": "llamadas",
+          "start": 28.634,
+          "end": 29.043
+        },
+        {
+          "text": "y",
+          "start": 29.055,
+          "end": 29.1
+        },
+        {
+          "text": "necesitas",
+          "start": 29.111,
+          "end": 29.657
+        },
+        {
+          "text": "un",
+          "start": 29.668,
+          "end": 29.759
+        },
+        {
+          "text": "modelo",
+          "start": 29.77,
+          "end": 30.043
+        },
+        {
+          "text": "especializado",
+          "start": 30.055,
+          "end": 30.668
+        },
+        {
+          "text": "más",
+          "start": 30.68,
+          "end": 30.861
+        },
+        {
+          "text": "rápido",
+          "start": 30.873,
+          "end": 31.248
+        },
+        {
+          "text": "o",
+          "start": 31.259,
+          "end": 31.293
+        },
+        {
+          "text": "barato",
+          "start": 31.305,
+          "end": 31.611
+        },
+        {
+          "text": "en",
+          "start": 31.623,
+          "end": 31.691
+        },
+        {
+          "text": "inferencia",
+          "start": 31.702,
+          "end": 32.384
+        },
+        {
+          "text": "Si",
+          "start": 33.17,
+          "end": 33.42
+        },
+        {
+          "text": "el",
+          "start": 33.432,
+          "end": 33.511
+        },
+        {
+          "text": "problema",
+          "start": 33.523,
+          "end": 33.852
+        },
+        {
+          "text": "es",
+          "start": 33.864,
+          "end": 33.977
+        },
+        {
+          "text": "falta",
+          "start": 33.989,
+          "end": 34.227
+        },
+        {
+          "text": "de",
+          "start": 34.239,
+          "end": 34.307
+        },
+        {
+          "text": "información",
+          "start": 34.318,
+          "end": 34.932
+        },
+        {
+          "text": "no",
+          "start": 35.182,
+          "end": 35.273
+        },
+        {
+          "text": "reentrenes",
+          "start": 35.284,
+          "end": 35.864
+        },
+        {
+          "text": "recupera",
+          "start": 36.045,
+          "end": 36.705
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 37.72,
+      "end": 43.672,
+      "scene_end": 46.17,
+      "duration": 8.0,
+      "sub": "Entrena la forma, no el archivo. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Entrena",
+          "start": 37.82,
+          "end": 38.24
+        },
+        {
+          "text": "la",
+          "start": 38.252,
+          "end": 38.354
+        },
+        {
+          "text": "forma",
+          "start": 38.365,
+          "end": 38.684
+        },
+        {
+          "text": "no",
+          "start": 38.922,
+          "end": 39.025
+        },
+        {
+          "text": "el",
+          "start": 39.036,
+          "end": 39.104
+        },
+        {
+          "text": "archivo",
+          "start": 39.115,
+          "end": 39.684
+        },
+        {
+          "text": "En",
+          "start": 40.461,
+          "end": 40.654
+        },
+        {
+          "text": "Byte",
+          "start": 40.665,
+          "end": 40.847
+        },
+        {
+          "text": "Versus",
+          "start": 40.859,
+          "end": 41.234
+        },
+        {
+          "text": "A",
+          "start": 41.245,
+          "end": 41.29
+        },
+        {
+          "text": "I",
+          "start": 41.302,
+          "end": 41.336
+        },
+        {
+          "text": "la",
+          "start": 41.347,
+          "end": 41.427
+        },
+        {
+          "text": "desmontamos",
+          "start": 41.438,
+          "end": 42.029
+        },
+        {
+          "text": "paso",
+          "start": 42.04,
+          "end": 42.302
+        },
+        {
+          "text": "a",
+          "start": 42.313,
+          "end": 42.347
+        },
+        {
+          "text": "paso",
+          "start": 42.359,
+          "end": 42.87
+        }
+      ]
+    }
+  ]
+}

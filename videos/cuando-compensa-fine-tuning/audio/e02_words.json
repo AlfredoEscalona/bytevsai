@@ -1,0 +1,167 @@
+[
+  {
+    "text": "El",
+    "start": 0.098,
+    "end": 0.302
+  },
+  {
+    "text": "prompting",
+    "start": 0.314,
+    "end": 0.711
+  },
+  {
+    "text": "define",
+    "start": 0.723,
+    "end": 1.041
+  },
+  {
+    "text": "el",
+    "start": 1.052,
+    "end": 1.12
+  },
+  {
+    "text": "encargo",
+    "start": 1.132,
+    "end": 1.677
+  },
+  {
+    "text": "El",
+    "start": 2.459,
+    "end": 2.675
+  },
+  {
+    "text": "RAG",
+    "start": 2.686,
+    "end": 3.095
+  },
+  {
+    "text": "aporta",
+    "start": 3.107,
+    "end": 3.436
+  },
+  {
+    "text": "los",
+    "start": 3.448,
+    "end": 3.618
+  },
+  {
+    "text": "hechos",
+    "start": 3.63,
+    "end": 3.868
+  },
+  {
+    "text": "vivos",
+    "start": 3.88,
+    "end": 4.357
+  },
+  {
+    "text": "El",
+    "start": 5.141,
+    "end": 5.368
+  },
+  {
+    "text": "fine-tuning",
+    "start": 5.38,
+    "end": 5.789
+  },
+  {
+    "text": "ajusta",
+    "start": 5.8,
+    "end": 6.175
+  },
+  {
+    "text": "cómo",
+    "start": 6.186,
+    "end": 6.38
+  },
+  {
+    "text": "responde",
+    "start": 6.391,
+    "end": 6.755
+  },
+  {
+    "text": "el",
+    "start": 6.766,
+    "end": 6.823
+  },
+  {
+    "text": "modelo",
+    "start": 6.834,
+    "end": 7.243
+  },
+  {
+    "text": "su",
+    "start": 7.414,
+    "end": 7.527
+  },
+  {
+    "text": "tono",
+    "start": 7.539,
+    "end": 7.868
+  },
+  {
+    "text": "un",
+    "start": 8.093,
+    "end": 8.298
+  },
+  {
+    "text": "formato",
+    "start": 8.309,
+    "end": 8.661
+  },
+  {
+    "text": "estricto",
+    "start": 8.673,
+    "end": 9.07
+  },
+  {
+    "text": "o",
+    "start": 9.082,
+    "end": 9.139
+  },
+  {
+    "text": "un",
+    "start": 9.15,
+    "end": 9.241
+  },
+  {
+    "text": "estilo",
+    "start": 9.252,
+    "end": 9.559
+  },
+  {
+    "text": "muy",
+    "start": 9.57,
+    "end": 9.73
+  },
+  {
+    "text": "específico",
+    "start": 9.741,
+    "end": 10.264
+  },
+  {
+    "text": "que",
+    "start": 10.275,
+    "end": 10.389
+  },
+  {
+    "text": "cuesta",
+    "start": 10.4,
+    "end": 10.65
+  },
+  {
+    "text": "explicar",
+    "start": 10.661,
+    "end": 11.082
+  },
+  {
+    "text": "con",
+    "start": 11.093,
+    "end": 11.207
+  },
+  {
+    "text": "ejemplos",
+    "start": 11.218,
+    "end": 11.855
+  }
+]

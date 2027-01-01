@@ -1,0 +1,706 @@
+{
+  "total_duration": 47.098,
+  "loudness_input_i": "-14.03",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 9.004,
+      "scene_end": 9.224,
+      "duration": 8.904,
+      "sub": "Si tu IA inventa datos de tu empresa, el primer impulso es reescribir el prompt. Pero a veces el problema no es cómo pides las cosas, sino qué tiene delante.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.197,
+          "end": 0.423
+        },
+        {
+          "text": "tu",
+          "start": 0.434,
+          "end": 0.563
+        },
+        {
+          "text": "IA",
+          "start": 0.574,
+          "end": 0.66
+        },
+        {
+          "text": "inventa",
+          "start": 0.671,
+          "end": 1.005
+        },
+        {
+          "text": "datos",
+          "start": 1.015,
+          "end": 1.274
+        },
+        {
+          "text": "de",
+          "start": 1.285,
+          "end": 1.36
+        },
+        {
+          "text": "tu",
+          "start": 1.371,
+          "end": 1.468
+        },
+        {
+          "text": "empresa",
+          "start": 1.479,
+          "end": 1.921
+        },
+        {
+          "text": "el",
+          "start": 2.179,
+          "end": 2.287
+        },
+        {
+          "text": "primer",
+          "start": 2.298,
+          "end": 2.535
+        },
+        {
+          "text": "impulso",
+          "start": 2.546,
+          "end": 2.955
+        },
+        {
+          "text": "es",
+          "start": 2.966,
+          "end": 3.052
+        },
+        {
+          "text": "reescribir",
+          "start": 3.063,
+          "end": 3.505
+        },
+        {
+          "text": "el",
+          "start": 3.516,
+          "end": 3.591
+        },
+        {
+          "text": "prompt",
+          "start": 3.602,
+          "end": 3.903
+        },
+        {
+          "text": "Pero",
+          "start": 4.644,
+          "end": 4.891
+        },
+        {
+          "text": "a",
+          "start": 4.902,
+          "end": 4.924
+        },
+        {
+          "text": "veces",
+          "start": 4.935,
+          "end": 5.204
+        },
+        {
+          "text": "el",
+          "start": 5.215,
+          "end": 5.301
+        },
+        {
+          "text": "problema",
+          "start": 5.312,
+          "end": 5.678
+        },
+        {
+          "text": "no",
+          "start": 5.689,
+          "end": 5.84
+        },
+        {
+          "text": "es",
+          "start": 5.85,
+          "end": 5.947
+        },
+        {
+          "text": "cómo",
+          "start": 5.958,
+          "end": 6.152
+        },
+        {
+          "text": "pides",
+          "start": 6.163,
+          "end": 6.422
+        },
+        {
+          "text": "las",
+          "start": 6.432,
+          "end": 6.572
+        },
+        {
+          "text": "cosas",
+          "start": 6.583,
+          "end": 6.982
+        },
+        {
+          "text": "sino",
+          "start": 7.144,
+          "end": 7.359
+        },
+        {
+          "text": "qué",
+          "start": 7.37,
+          "end": 7.488
+        },
+        {
+          "text": "tiene",
+          "start": 7.499,
+          "end": 7.693
+        },
+        {
+          "text": "delante",
+          "start": 7.704,
+          "end": 8.243
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 9.224,
+      "end": 21.752,
+      "scene_end": 21.972,
+      "duration": 12.528,
+      "sub": "El prompting es la instrucción y el estilo: funciona genial para formato, tono y reglas fijas. El RAG —recuperación aumentada— es buscar primero en tus documentos y pegar solo los fragmentos relevantes en el contexto.",
+      "words": [
+        {
+          "text": "El",
+          "start": 9.321,
+          "end": 9.514
+        },
+        {
+          "text": "prompting",
+          "start": 9.525,
+          "end": 9.913
+        },
+        {
+          "text": "es",
+          "start": 9.924,
+          "end": 10.01
+        },
+        {
+          "text": "la",
+          "start": 10.021,
+          "end": 10.086
+        },
+        {
+          "text": "instrucción",
+          "start": 10.096,
+          "end": 10.538
+        },
+        {
+          "text": "y",
+          "start": 10.549,
+          "end": 10.592
+        },
+        {
+          "text": "el",
+          "start": 10.603,
+          "end": 10.668
+        },
+        {
+          "text": "estilo",
+          "start": 10.678,
+          "end": 11.055
+        },
+        {
+          "text": "funciona",
+          "start": 11.26,
+          "end": 11.648
+        },
+        {
+          "text": "genial",
+          "start": 11.659,
+          "end": 11.95
+        },
+        {
+          "text": "para",
+          "start": 11.961,
+          "end": 12.122
+        },
+        {
+          "text": "formato",
+          "start": 12.133,
+          "end": 12.596
+        },
+        {
+          "text": "tono",
+          "start": 12.79,
+          "end": 13.006
+        },
+        {
+          "text": "y",
+          "start": 13.017,
+          "end": 13.06
+        },
+        {
+          "text": "reglas",
+          "start": 13.071,
+          "end": 13.383
+        },
+        {
+          "text": "fijas",
+          "start": 13.394,
+          "end": 13.911
+        },
+        {
+          "text": "El",
+          "start": 14.651,
+          "end": 14.845
+        },
+        {
+          "text": "RAG",
+          "start": 14.856,
+          "end": 15.319
+        },
+        {
+          "text": "recuperación",
+          "start": 15.556,
+          "end": 16.127
+        },
+        {
+          "text": "aumentada",
+          "start": 16.138,
+          "end": 16.645
+        },
+        {
+          "text": "es",
+          "start": 16.911,
+          "end": 17.105
+        },
+        {
+          "text": "buscar",
+          "start": 17.115,
+          "end": 17.428
+        },
+        {
+          "text": "primero",
+          "start": 17.439,
+          "end": 17.751
+        },
+        {
+          "text": "en",
+          "start": 17.762,
+          "end": 17.848
+        },
+        {
+          "text": "tus",
+          "start": 17.859,
+          "end": 17.988
+        },
+        {
+          "text": "documentos",
+          "start": 17.999,
+          "end": 18.527
+        },
+        {
+          "text": "y",
+          "start": 18.538,
+          "end": 18.592
+        },
+        {
+          "text": "pegar",
+          "start": 18.602,
+          "end": 18.872
+        },
+        {
+          "text": "solo",
+          "start": 18.883,
+          "end": 19.087
+        },
+        {
+          "text": "los",
+          "start": 19.098,
+          "end": 19.238
+        },
+        {
+          "text": "fragmentos",
+          "start": 19.249,
+          "end": 19.691
+        },
+        {
+          "text": "relevantes",
+          "start": 19.702,
+          "end": 20.197
+        },
+        {
+          "text": "en",
+          "start": 20.208,
+          "end": 20.283
+        },
+        {
+          "text": "el",
+          "start": 20.294,
+          "end": 20.359
+        },
+        {
+          "text": "contexto",
+          "start": 20.37,
+          "end": 20.984
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 21.972,
+      "end": 32.412,
+      "scene_end": 32.632,
+      "duration": 10.44,
+      "sub": "¿Cuándo conviene cada uno? Si el conocimiento cabe en unas líneas y cambia poco, prompt. Si tienes manuales, precios vivos o cientos de PDFs, RAG.",
+      "words": [
+        {
+          "text": "Cuándo",
+          "start": 22.072,
+          "end": 22.374
+        },
+        {
+          "text": "conviene",
+          "start": 22.384,
+          "end": 22.729
+        },
+        {
+          "text": "cada",
+          "start": 22.74,
+          "end": 22.912
+        },
+        {
+          "text": "uno",
+          "start": 22.923,
+          "end": 23.257
+        },
+        {
+          "text": "Si",
+          "start": 23.994,
+          "end": 24.242
+        },
+        {
+          "text": "el",
+          "start": 24.253,
+          "end": 24.328
+        },
+        {
+          "text": "conocimiento",
+          "start": 24.339,
+          "end": 24.888
+        },
+        {
+          "text": "cabe",
+          "start": 24.899,
+          "end": 25.158
+        },
+        {
+          "text": "en",
+          "start": 25.169,
+          "end": 25.255
+        },
+        {
+          "text": "unas",
+          "start": 25.266,
+          "end": 25.459
+        },
+        {
+          "text": "líneas",
+          "start": 25.47,
+          "end": 25.815
+        },
+        {
+          "text": "y",
+          "start": 25.826,
+          "end": 25.869
+        },
+        {
+          "text": "cambia",
+          "start": 25.88,
+          "end": 26.181
+        },
+        {
+          "text": "poco",
+          "start": 26.192,
+          "end": 26.526
+        },
+        {
+          "text": "prompt",
+          "start": 26.785,
+          "end": 27.108
+        },
+        {
+          "text": "Si",
+          "start": 27.848,
+          "end": 28.085
+        },
+        {
+          "text": "tienes",
+          "start": 28.096,
+          "end": 28.355
+        },
+        {
+          "text": "manuales",
+          "start": 28.366,
+          "end": 28.85
+        },
+        {
+          "text": "precios",
+          "start": 29.044,
+          "end": 29.357
+        },
+        {
+          "text": "vivos",
+          "start": 29.368,
+          "end": 29.626
+        },
+        {
+          "text": "o",
+          "start": 29.637,
+          "end": 29.691
+        },
+        {
+          "text": "cientos",
+          "start": 29.702,
+          "end": 30.003
+        },
+        {
+          "text": "de",
+          "start": 30.014,
+          "end": 30.09
+        },
+        {
+          "text": "PDFs",
+          "start": 30.1,
+          "end": 30.833
+        },
+        {
+          "text": "RAG",
+          "start": 31.06,
+          "end": 31.652
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "slug": "e04",
+      "start": 32.632,
+      "end": 46.648,
+      "scene_end": 47.098,
+      "duration": 14.016,
+      "sub": "El error caro es forzar fine-tuning para meter datos que cambian cada semana, o montar un RAG gigante para responder tres preguntas. Primero pide bien; luego recupera; solo al final entrena. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "El",
+          "start": 32.732,
+          "end": 32.926
+        },
+        {
+          "text": "error",
+          "start": 32.937,
+          "end": 33.152
+        },
+        {
+          "text": "caro",
+          "start": 33.163,
+          "end": 33.346
+        },
+        {
+          "text": "es",
+          "start": 33.357,
+          "end": 33.454
+        },
+        {
+          "text": "forzar",
+          "start": 33.465,
+          "end": 33.788
+        },
+        {
+          "text": "fine-tuning",
+          "start": 33.799,
+          "end": 34.273
+        },
+        {
+          "text": "para",
+          "start": 34.284,
+          "end": 34.424
+        },
+        {
+          "text": "meter",
+          "start": 34.435,
+          "end": 34.682
+        },
+        {
+          "text": "datos",
+          "start": 34.693,
+          "end": 34.963
+        },
+        {
+          "text": "que",
+          "start": 34.973,
+          "end": 35.049
+        },
+        {
+          "text": "cambian",
+          "start": 35.06,
+          "end": 35.394
+        },
+        {
+          "text": "cada",
+          "start": 35.404,
+          "end": 35.566
+        },
+        {
+          "text": "semana",
+          "start": 35.577,
+          "end": 35.954
+        },
+        {
+          "text": "o",
+          "start": 36.216,
+          "end": 36.367
+        },
+        {
+          "text": "montar",
+          "start": 36.378,
+          "end": 36.658
+        },
+        {
+          "text": "un",
+          "start": 36.669,
+          "end": 36.755
+        },
+        {
+          "text": "RAG",
+          "start": 36.766,
+          "end": 37.143
+        },
+        {
+          "text": "gigante",
+          "start": 37.154,
+          "end": 37.553
+        },
+        {
+          "text": "para",
+          "start": 37.563,
+          "end": 37.725
+        },
+        {
+          "text": "responder",
+          "start": 37.736,
+          "end": 38.178
+        },
+        {
+          "text": "tres",
+          "start": 38.188,
+          "end": 38.372
+        },
+        {
+          "text": "preguntas",
+          "start": 38.382,
+          "end": 39.029
+        },
+        {
+          "text": "Primero",
+          "start": 39.773,
+          "end": 40.16
+        },
+        {
+          "text": "pide",
+          "start": 40.171,
+          "end": 40.365
+        },
+        {
+          "text": "bien",
+          "start": 40.376,
+          "end": 40.635
+        },
+        {
+          "text": "luego",
+          "start": 40.839,
+          "end": 41.055
+        },
+        {
+          "text": "recupera",
+          "start": 41.066,
+          "end": 41.561
+        },
+        {
+          "text": "solo",
+          "start": 41.788,
+          "end": 42.014
+        },
+        {
+          "text": "al",
+          "start": 42.025,
+          "end": 42.1
+        },
+        {
+          "text": "final",
+          "start": 42.111,
+          "end": 42.348
+        },
+        {
+          "text": "entrena",
+          "start": 42.359,
+          "end": 42.865
+        },
+        {
+          "text": "En",
+          "start": 43.605,
+          "end": 43.788
+        },
+        {
+          "text": "Byte",
+          "start": 43.799,
+          "end": 43.972
+        },
+        {
+          "text": "Versus",
+          "start": 43.982,
+          "end": 44.338
+        },
+        {
+          "text": "A",
+          "start": 44.349,
+          "end": 44.392
+        },
+        {
+          "text": "I",
+          "start": 44.403,
+          "end": 44.435
+        },
+        {
+          "text": "la",
+          "start": 44.446,
+          "end": 44.521
+        },
+        {
+          "text": "desmontamos",
+          "start": 44.532,
+          "end": 45.092
+        },
+        {
+          "text": "paso",
+          "start": 45.103,
+          "end": 45.351
+        },
+        {
+          "text": "a",
+          "start": 45.362,
+          "end": 45.394
+        },
+        {
+          "text": "paso",
+          "start": 45.405,
+          "end": 45.89
+        }
+      ]
+    }
+  ]
+}

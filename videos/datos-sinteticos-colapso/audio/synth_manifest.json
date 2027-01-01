@@ -1,0 +1,17 @@
+[
+  {
+    "id": "E-01",
+    "mp3": "e01.mp3",
+    "words_count": 29
+  },
+  {
+    "id": "E-02",
+    "mp3": "e02.mp3",
+    "words_count": 38
+  },
+  {
+    "id": "E-03",
+    "mp3": "e03.mp3",
+    "words_count": 61
+  }
+]

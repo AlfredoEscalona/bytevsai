@@ -1,0 +1,177 @@
+[
+  {
+    "text": "El",
+    "start": 0.097,
+    "end": 0.29
+  },
+  {
+    "text": "prompting",
+    "start": 0.301,
+    "end": 0.689
+  },
+  {
+    "text": "es",
+    "start": 0.7,
+    "end": 0.786
+  },
+  {
+    "text": "la",
+    "start": 0.797,
+    "end": 0.862
+  },
+  {
+    "text": "instrucción",
+    "start": 0.872,
+    "end": 1.314
+  },
+  {
+    "text": "y",
+    "start": 1.325,
+    "end": 1.368
+  },
+  {
+    "text": "el",
+    "start": 1.379,
+    "end": 1.444
+  },
+  {
+    "text": "estilo",
+    "start": 1.454,
+    "end": 1.831
+  },
+  {
+    "text": "funciona",
+    "start": 2.036,
+    "end": 2.424
+  },
+  {
+    "text": "genial",
+    "start": 2.435,
+    "end": 2.726
+  },
+  {
+    "text": "para",
+    "start": 2.737,
+    "end": 2.898
+  },
+  {
+    "text": "formato",
+    "start": 2.909,
+    "end": 3.372
+  },
+  {
+    "text": "tono",
+    "start": 3.566,
+    "end": 3.782
+  },
+  {
+    "text": "y",
+    "start": 3.793,
+    "end": 3.836
+  },
+  {
+    "text": "reglas",
+    "start": 3.847,
+    "end": 4.159
+  },
+  {
+    "text": "fijas",
+    "start": 4.17,
+    "end": 4.687
+  },
+  {
+    "text": "El",
+    "start": 5.427,
+    "end": 5.621
+  },
+  {
+    "text": "RAG",
+    "start": 5.632,
+    "end": 6.095
+  },
+  {
+    "text": "recuperación",
+    "start": 6.332,
+    "end": 6.903
+  },
+  {
+    "text": "aumentada",
+    "start": 6.914,
+    "end": 7.421
+  },
+  {
+    "text": "es",
+    "start": 7.687,
+    "end": 7.881
+  },
+  {
+    "text": "buscar",
+    "start": 7.891,
+    "end": 8.204
+  },
+  {
+    "text": "primero",
+    "start": 8.215,
+    "end": 8.527
+  },
+  {
+    "text": "en",
+    "start": 8.538,
+    "end": 8.624
+  },
+  {
+    "text": "tus",
+    "start": 8.635,
+    "end": 8.764
+  },
+  {
+    "text": "documentos",
+    "start": 8.775,
+    "end": 9.303
+  },
+  {
+    "text": "y",
+    "start": 9.314,
+    "end": 9.368
+  },
+  {
+    "text": "pegar",
+    "start": 9.378,
+    "end": 9.648
+  },
+  {
+    "text": "solo",
+    "start": 9.659,
+    "end": 9.863
+  },
+  {
+    "text": "los",
+    "start": 9.874,
+    "end": 10.014
+  },
+  {
+    "text": "fragmentos",
+    "start": 10.025,
+    "end": 10.467
+  },
+  {
+    "text": "relevantes",
+    "start": 10.478,
+    "end": 10.973
+  },
+  {
+    "text": "en",
+    "start": 10.984,
+    "end": 11.059
+  },
+  {
+    "text": "el",
+    "start": 11.07,
+    "end": 11.135
+  },
+  {
+    "text": "contexto",
+    "start": 11.146,
+    "end": 11.76
+  }
+]

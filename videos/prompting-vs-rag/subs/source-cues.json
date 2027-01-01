@@ -1,0 +1,134 @@
+[
+  {
+    "scene": "E-01",
+    "start": 2.197,
+    "end": 4.041,
+    "text": "Si tu IA inventa datos\\Nde tu empresa,"
+  },
+  {
+    "scene": "E-01",
+    "start": 4.179,
+    "end": 6.023,
+    "text": "el primer impulso es reescribir\\nel {\\c&H000B9EF5&}prompt{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-01",
+    "start": 6.644,
+    "end": 7.83,
+    "text": "Pero a veces el problema no"
+  },
+  {
+    "scene": "E-01",
+    "start": 7.85,
+    "end": 9.102,
+    "text": "es cómo pides las cosas,"
+  },
+  {
+    "scene": "E-01",
+    "start": 9.144,
+    "end": 10.363,
+    "text": "sino qué tiene delante."
+  },
+  {
+    "scene": "E-02",
+    "start": 11.321,
+    "end": 13.175,
+    "text": "El {\\c&H000B9EF5&}prompting{\\c&H00FAF7F5&} es la instrucción\\Ny el estilo:"
+  },
+  {
+    "scene": "E-02",
+    "start": 13.26,
+    "end": 16.031,
+    "text": "funciona genial para {\\c&H00EED322&}formato, tono{\\c&H00FAF7F5&}\\ny reglas fijas."
+  },
+  {
+    "scene": "E-02",
+    "start": 16.651,
+    "end": 19.742,
+    "text": "El {\\c&H000B9EF5&}RAG{\\c&H00FAF7F5&}, recuperación aumentada,\\nes buscar primero"
+  },
+  {
+    "scene": "E-02",
+    "start": 19.762,
+    "end": 21.682,
+    "text": "en tus documentos y pegar\\nsolo los fragmentos"
+  },
+  {
+    "scene": "E-02",
+    "start": 21.702,
+    "end": 23.104,
+    "text": "relevantes en el {\\c&H00EED322&}contexto{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 24.072,
+    "end": 25.377,
+    "text": "¿Cuándo conviene cada uno?"
+  },
+  {
+    "scene": "E-03",
+    "start": 25.994,
+    "end": 27.806,
+    "text": "Si el conocimiento cabe en unas\\nlíneas"
+  },
+  {
+    "scene": "E-03",
+    "start": 27.826,
+    "end": 29.228,
+    "text": "y cambia poco, {\\c&H000B9EF5&}prompt{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-03",
+    "start": 29.848,
+    "end": 31.617,
+    "text": "Si tienes manuales, precios vivos"
+  },
+  {
+    "scene": "E-03",
+    "start": 31.637,
+    "end": 33.772,
+    "text": "o cientos de PDFs, {\\c&H000B9EF5&}RAG{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 34.732,
+    "end": 36.264,
+    "text": "El error caro es forzar\\n{\\c&H004444EF&}fine-tuning{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 36.284,
+    "end": 38.074,
+    "text": "para meter datos que cambian\\ncada semana,"
+  },
+  {
+    "scene": "E-04",
+    "start": 38.216,
+    "end": 41.149,
+    "text": "o montar un {\\c&H000B9EF5&}RAG{\\c&H00FAF7F5&} gigante\\npara responder tres preguntas."
+  },
+  {
+    "scene": "E-04",
+    "start": 41.773,
+    "end": 43.681,
+    "text": "{\\c&H005EC522&}Primero pide bien{\\c&H00FAF7F5&}; luego {\\c&H000B9EF5&}recupera{\\c&H00FAF7F5&};"
+  },
+  {
+    "scene": "E-04",
+    "start": 43.788,
+    "end": 44.985,
+    "text": "solo al final {\\c&H004444EF&}entrena{\\c&H00FAF7F5&}."
+  },
+  {
+    "scene": "E-04",
+    "start": 45.605,
+    "end": 46.426,
+    "text": "En {\\c&H00EED322&}Byte{\\c&H00FAF7F5&}Vs{\\c&H000B9EF5&}AI{\\c&H00FAF7F5&}"
+  },
+  {
+    "scene": "E-04",
+    "start": 46.446,
+    "end": 48.24,
+    "text": "la desmontamos\\Npaso a paso."
+  }
+]

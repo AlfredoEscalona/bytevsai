@@ -1,0 +1,59 @@
+[Script Info]
+; ByteVsAI — Plantilla ASS para TikTok (1080x1920)
+; Identidad: Terminal Nítido (SF Compact Display + Menlo)
+; Zonas seguras (fuente única: .agents/rules/brand.md):
+;   TikTok: x 60–920 (MarginL=60, MarginR=160), y 220–1440 (top=220, bottom=480)
+;   Común (usada en Hook): x 60–920 (MarginL=60, MarginR=160), y 250–1440
+; Nota: para palabras clave inline usar tags ASS en el diálogo:
+;   Tech #22D3EE -> {\c&H00EED322&}texto{\r}
+;   IA   #F59E0B -> {\c&H000B9EF5&}texto{\r}
+;   Err  #EF4444 -> {\c&H004444EF&}texto{\r}
+;   OK   #22C55E -> {\c&H005EC522&}texto{\r}
+Title: ByteVsAI — TikTok Template
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,SF Compact Display,58,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H80140F0B,-1,0,0,0,100,100,0,0,1,5,2,2,66,166,486,1
+Style: SubtitleBox,SF Compact Display,54,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,14,0,2,74,174,494,1
+Style: Hook,SF Compact Display,72,&H00FAF7F5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,0,0,3,16,0,8,76,176,266,1
+Style: TechTag,Menlo,40,&H00EED322,&H00EED322,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,7,70,170,230,1
+Style: AITag,Menlo,40,&H000B9EF5,&H000B9EF5,&H00140F0B,&H00140F0B,-1,0,0,0,100,100,1,0,3,10,0,9,70,170,230,1
+Style: Code,Menlo,36,&H00FAF7F5,&H00EED322,&H00140F0B,&H00140F0B,0,0,0,0,100,100,0,0,3,12,0,4,72,172,492,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+; Ejemplo (sustituir o eliminar al copiar a videos/<id>/):
+; Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\c&H00EED322&}TECH{\r} VS {\c&H000B9EF5&}IA{\r}: PRUEBA REAL
+; Dialogue: 0,0:00:00.00,0:00:03.00,Default,,0,0,0,,Subtítulo legible desde el primer {\c&H000B9EF5&}segundo{\r}.
+Dialogue: 0,0:00:02.20,0:00:03.93,Default,,0,0,0,,Si el cuello de botella del\NTransformer era
+Dialogue: 0,0:00:03.95,0:00:05.47,Default,,0,0,0,,comparar cada palabra\Ncon todas
+Dialogue: 0,0:00:05.58,0:00:07.91,Default,,0,0,0,,ese coste {\c&H004444EF&}al cuadrado{\c&H00FAF7F5&},\n¿ya tiene sustituto?
+Dialogue: 0,0:00:08.52,0:00:10.59,Default,,0,0,0,,La respuesta corta es:\Nno del todo,
+Dialogue: 0,0:00:10.68,0:00:12.36,Default,,0,0,0,,pero sí {\c&H005EC522&}alternativas muy serias{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:13.29,0:00:14.80,Default,,0,0,0,,Por un lado está la {\c&H000B9EF5&}atención dispersa{\c&H00FAF7F5&}
+Dialogue: 0,0:00:14.82,0:00:15.63,Default,,0,0,0,,o por ventanas:
+Dialogue: 0,0:00:15.69,0:00:17.27,Default,,0,0,0,,en vez de mirar todo el texto\Na la vez,
+Dialogue: 0,0:00:17.42,0:00:19.14,Default,,0,0,0,,el modelo se fija en {\c&H00EED322&}vecinos cercanos{\c&H00FAF7F5&}
+Dialogue: 0,0:00:19.16,0:00:20.72,Default,,0,0,0,,y en unos pocos\N{\c&H000B9EF5&}anclajes clave{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:21.62,0:00:23.81,Default,,0,0,0,,Por otro, las arquitecturas\Nsubcuadráticas,
+Dialogue: 0,0:00:23.86,0:00:25.30,Default,,0,0,0,,como los modelos de espacio\Nde estados
+Dialogue: 0,0:00:25.32,0:00:27.80,Default,,0,0,0,,o variantes híbridas, intentan\nresumir la secuencia
+Dialogue: 0,0:00:27.82,0:00:29.89,Default,,0,0,0,,con un coste mucho más\n{\c&H005EC522&}cercano a lo lineal{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:30.50,0:00:32.40,Default,,0,0,0,,En contextos larguísimos o\nen streaming,
+Dialogue: 0,0:00:32.50,0:00:33.98,Default,,0,0,0,,eso ahorra {\c&H005EC522&}memoria y latencia{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:34.90,0:00:37.52,Default,,0,0,0,,Pero el Transformer clásico sigue\nteniendo una ventaja brutal:
+Dialogue: 0,0:00:37.63,0:00:39.01,Default,,0,0,0,,su {\c&H005EC522&}hardware está hiperoptimizado{\c&H00FAF7F5&}
+Dialogue: 0,0:00:39.03,0:00:40.93,Default,,0,0,0,,y su capacidad de recuperar\N{\c&H005EC522&}detalles exactos{\c&H00FAF7F5&}
+Dialogue: 0,0:00:40.95,0:00:42.85,Default,,0,0,0,,en medio del texto es\ndifícil de igualar.
+Dialogue: 0,0:00:42.87,0:00:44.20,Default,,0,0,0,,Por eso hoy gana más\nlo {\c&H000B9EF5&}híbrido{\c&H00FAF7F5&}
+Dialogue: 0,0:00:44.22,0:00:45.44,Default,,0,0,0,,que el reemplazo total.
+Dialogue: 0,0:00:46.35,0:00:47.49,Default,,0,0,0,,No es un {\c&H004444EF&}entierro{\c&H00FAF7F5&},
+Dialogue: 0,0:00:47.51,0:00:48.81,Default,,0,0,0,,es una {\c&H000B9EF5&}evolución por tramos{\c&H00FAF7F5&}.
+Dialogue: 0,0:00:49.40,0:00:50.19,Default,,0,0,0,,En {\c&H00EED322&}Byte{\c&H00FAF7F5&}Vs{\c&H000B9EF5&}AI{\c&H00FAF7F5&}
+Dialogue: 0,0:00:50.21,0:00:51.96,Default,,0,0,0,,la desmontamos\Npaso a paso.

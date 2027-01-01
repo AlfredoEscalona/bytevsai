@@ -1,0 +1,680 @@
+{
+  "total_duration": 51.054,
+  "loudness_input_i": "-14.06",
+  "loudness_input_tp": "-1.60",
+  "scenes": [
+    {
+      "id": "E-01",
+      "slug": "e01",
+      "start": 0.1,
+      "end": 11.212,
+      "scene_end": 11.432,
+      "duration": 11.112,
+      "sub": "Entrenar una IA con textos e imágenes generados por otra IA suena a atajo infinito. En la práctica, si cierras el bucle sin datos frescos, el modelo se empobrece.",
+      "words": [
+        {
+          "text": "Entrenar",
+          "start": 0.2,
+          "end": 0.725
+        },
+        {
+          "text": "una",
+          "start": 0.737,
+          "end": 0.912
+        },
+        {
+          "text": "IA",
+          "start": 0.925,
+          "end": 1.075
+        },
+        {
+          "text": "con",
+          "start": 1.088,
+          "end": 1.288
+        },
+        {
+          "text": "textos",
+          "start": 1.3,
+          "end": 1.725
+        },
+        {
+          "text": "e",
+          "start": 1.737,
+          "end": 1.788
+        },
+        {
+          "text": "imágenes",
+          "start": 1.8,
+          "end": 2.263
+        },
+        {
+          "text": "generados",
+          "start": 2.275,
+          "end": 2.788
+        },
+        {
+          "text": "por",
+          "start": 2.8,
+          "end": 2.975
+        },
+        {
+          "text": "otra",
+          "start": 2.988,
+          "end": 3.213
+        },
+        {
+          "text": "IA",
+          "start": 3.225,
+          "end": 3.4
+        },
+        {
+          "text": "suena",
+          "start": 3.412,
+          "end": 3.725
+        },
+        {
+          "text": "a",
+          "start": 3.738,
+          "end": 3.838
+        },
+        {
+          "text": "atajo",
+          "start": 3.85,
+          "end": 4.225
+        },
+        {
+          "text": "infinito",
+          "start": 4.238,
+          "end": 4.912
+        },
+        {
+          "text": "En",
+          "start": 5.775,
+          "end": 5.962
+        },
+        {
+          "text": "la",
+          "start": 5.975,
+          "end": 6.075
+        },
+        {
+          "text": "práctica",
+          "start": 6.087,
+          "end": 6.613
+        },
+        {
+          "text": "si",
+          "start": 6.863,
+          "end": 7.013
+        },
+        {
+          "text": "cierras",
+          "start": 7.025,
+          "end": 7.375
+        },
+        {
+          "text": "el",
+          "start": 7.387,
+          "end": 7.487
+        },
+        {
+          "text": "bucle",
+          "start": 7.5,
+          "end": 7.775
+        },
+        {
+          "text": "sin",
+          "start": 7.788,
+          "end": 7.95
+        },
+        {
+          "text": "datos",
+          "start": 7.962,
+          "end": 8.262
+        },
+        {
+          "text": "frescos",
+          "start": 8.275,
+          "end": 8.775
+        },
+        {
+          "text": "el",
+          "start": 9.0,
+          "end": 9.125
+        },
+        {
+          "text": "modelo",
+          "start": 9.137,
+          "end": 9.487
+        },
+        {
+          "text": "se",
+          "start": 9.5,
+          "end": 9.625
+        },
+        {
+          "text": "empobrece",
+          "start": 9.637,
+          "end": 10.337
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "slug": "e02",
+      "start": 11.432,
+      "end": 24.32,
+      "scene_end": 24.54,
+      "duration": 12.888,
+      "sub": "Es el efecto fotocopia de una fotocopia: primero se pierden los matices raros, luego se homogeneiza el estilo y al final el modelo olvida la cola larga de la realidad. A eso se le llama colapso de modelos.",
+      "words": [
+        {
+          "text": "Es",
+          "start": 11.532,
+          "end": 11.77
+        },
+        {
+          "text": "el",
+          "start": 11.782,
+          "end": 11.87
+        },
+        {
+          "text": "efecto",
+          "start": 11.882,
+          "end": 12.232
+        },
+        {
+          "text": "fotocopia",
+          "start": 12.244,
+          "end": 12.782
+        },
+        {
+          "text": "de",
+          "start": 12.795,
+          "end": 12.882
+        },
+        {
+          "text": "una",
+          "start": 12.894,
+          "end": 13.044
+        },
+        {
+          "text": "fotocopia",
+          "start": 13.057,
+          "end": 13.707
+        },
+        {
+          "text": "primero",
+          "start": 13.945,
+          "end": 14.295
+        },
+        {
+          "text": "se",
+          "start": 14.307,
+          "end": 14.457
+        },
+        {
+          "text": "pierden",
+          "start": 14.47,
+          "end": 14.782
+        },
+        {
+          "text": "los",
+          "start": 14.794,
+          "end": 14.932
+        },
+        {
+          "text": "matices",
+          "start": 14.945,
+          "end": 15.37
+        },
+        {
+          "text": "raros",
+          "start": 15.382,
+          "end": 15.794
+        },
+        {
+          "text": "luego",
+          "start": 16.107,
+          "end": 16.469
+        },
+        {
+          "text": "se",
+          "start": 16.482,
+          "end": 16.607
+        },
+        {
+          "text": "homogeneiza",
+          "start": 16.62,
+          "end": 17.207
+        },
+        {
+          "text": "el",
+          "start": 17.219,
+          "end": 17.294
+        },
+        {
+          "text": "estilo",
+          "start": 17.307,
+          "end": 17.695
+        },
+        {
+          "text": "y",
+          "start": 17.707,
+          "end": 17.77
+        },
+        {
+          "text": "al",
+          "start": 17.782,
+          "end": 17.882
+        },
+        {
+          "text": "final",
+          "start": 17.895,
+          "end": 18.195
+        },
+        {
+          "text": "el",
+          "start": 18.207,
+          "end": 18.307
+        },
+        {
+          "text": "modelo",
+          "start": 18.32,
+          "end": 18.669
+        },
+        {
+          "text": "olvida",
+          "start": 18.682,
+          "end": 19.032
+        },
+        {
+          "text": "la",
+          "start": 19.044,
+          "end": 19.169
+        },
+        {
+          "text": "cola",
+          "start": 19.182,
+          "end": 19.407
+        },
+        {
+          "text": "larga",
+          "start": 19.419,
+          "end": 19.694
+        },
+        {
+          "text": "de",
+          "start": 19.707,
+          "end": 19.782
+        },
+        {
+          "text": "la",
+          "start": 19.795,
+          "end": 19.882
+        },
+        {
+          "text": "realidad",
+          "start": 19.895,
+          "end": 20.445
+        },
+        {
+          "text": "A",
+          "start": 21.307,
+          "end": 21.469
+        },
+        {
+          "text": "eso",
+          "start": 21.482,
+          "end": 21.72
+        },
+        {
+          "text": "se",
+          "start": 21.732,
+          "end": 21.857
+        },
+        {
+          "text": "le",
+          "start": 21.87,
+          "end": 21.957
+        },
+        {
+          "text": "llama",
+          "start": 21.969,
+          "end": 22.219
+        },
+        {
+          "text": "colapso",
+          "start": 22.232,
+          "end": 22.682
+        },
+        {
+          "text": "de",
+          "start": 22.694,
+          "end": 22.769
+        },
+        {
+          "text": "modelos",
+          "start": 22.782,
+          "end": 23.457
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "slug": "e03",
+      "start": 24.54,
+      "end": 50.604,
+      "scene_end": 51.054,
+      "duration": 26.064,
+      "sub": "¿Significa que los datos sintéticos no sirven? No. Sirven para formatear, simular casos difíciles o ampliar ejemplos, siempre que haya datos reales como ancla y un filtro humano o de verificación. Si el dataset es todo eco, la respuesta acaba siendo un eco. Ancla real, filtro estricto y cero bucles ciegos. En ByteVsAI la desmontamos paso a paso.",
+      "words": [
+        {
+          "text": "Significa",
+          "start": 24.64,
+          "end": 25.34
+        },
+        {
+          "text": "que",
+          "start": 25.352,
+          "end": 25.44
+        },
+        {
+          "text": "los",
+          "start": 25.452,
+          "end": 25.59
+        },
+        {
+          "text": "datos",
+          "start": 25.602,
+          "end": 25.877
+        },
+        {
+          "text": "sintéticos",
+          "start": 25.89,
+          "end": 26.478
+        },
+        {
+          "text": "no",
+          "start": 26.49,
+          "end": 26.602
+        },
+        {
+          "text": "sirven",
+          "start": 26.615,
+          "end": 27.153
+        },
+        {
+          "text": "No.",
+          "start": 28.015,
+          "end": 28.502
+        },
+        {
+          "text": "Sirven",
+          "start": 29.365,
+          "end": 29.902
+        },
+        {
+          "text": "para",
+          "start": 29.915,
+          "end": 30.09
+        },
+        {
+          "text": "formatear",
+          "start": 30.102,
+          "end": 30.702
+        },
+        {
+          "text": "simular",
+          "start": 30.978,
+          "end": 31.39
+        },
+        {
+          "text": "casos",
+          "start": 31.402,
+          "end": 31.715
+        },
+        {
+          "text": "difíciles",
+          "start": 31.728,
+          "end": 32.277
+        },
+        {
+          "text": "o",
+          "start": 32.29,
+          "end": 32.327
+        },
+        {
+          "text": "ampliar",
+          "start": 32.34,
+          "end": 32.677
+        },
+        {
+          "text": "ejemplos",
+          "start": 32.69,
+          "end": 33.278
+        },
+        {
+          "text": "siempre",
+          "start": 33.59,
+          "end": 34.065
+        },
+        {
+          "text": "que",
+          "start": 34.077,
+          "end": 34.202
+        },
+        {
+          "text": "haya",
+          "start": 34.215,
+          "end": 34.39
+        },
+        {
+          "text": "datos",
+          "start": 34.403,
+          "end": 34.703
+        },
+        {
+          "text": "reales",
+          "start": 34.715,
+          "end": 35.115
+        },
+        {
+          "text": "como",
+          "start": 35.128,
+          "end": 35.365
+        },
+        {
+          "text": "ancla",
+          "start": 35.378,
+          "end": 35.69
+        },
+        {
+          "text": "y",
+          "start": 35.702,
+          "end": 35.765
+        },
+        {
+          "text": "un",
+          "start": 35.778,
+          "end": 35.903
+        },
+        {
+          "text": "filtro",
+          "start": 35.915,
+          "end": 36.278
+        },
+        {
+          "text": "humano",
+          "start": 36.29,
+          "end": 36.64
+        },
+        {
+          "text": "o",
+          "start": 36.653,
+          "end": 36.703
+        },
+        {
+          "text": "de",
+          "start": 36.715,
+          "end": 36.803
+        },
+        {
+          "text": "verificación",
+          "start": 36.815,
+          "end": 37.715
+        },
+        {
+          "text": "Si",
+          "start": 38.577,
+          "end": 38.84
+        },
+        {
+          "text": "el",
+          "start": 38.852,
+          "end": 38.927
+        },
+        {
+          "text": "dataset",
+          "start": 38.94,
+          "end": 39.378
+        },
+        {
+          "text": "es",
+          "start": 39.39,
+          "end": 39.503
+        },
+        {
+          "text": "todo",
+          "start": 39.515,
+          "end": 39.815
+        },
+        {
+          "text": "eco",
+          "start": 39.827,
+          "end": 40.102
+        },
+        {
+          "text": "la",
+          "start": 40.352,
+          "end": 40.44
+        },
+        {
+          "text": "respuesta",
+          "start": 40.452,
+          "end": 40.94
+        },
+        {
+          "text": "acaba",
+          "start": 40.953,
+          "end": 41.265
+        },
+        {
+          "text": "siendo",
+          "start": 41.278,
+          "end": 41.602
+        },
+        {
+          "text": "un",
+          "start": 41.615,
+          "end": 41.728
+        },
+        {
+          "text": "eco",
+          "start": 41.74,
+          "end": 42.153
+        },
+        {
+          "text": "Ancla",
+          "start": 43.015,
+          "end": 43.415
+        },
+        {
+          "text": "real",
+          "start": 43.427,
+          "end": 43.827
+        },
+        {
+          "text": "filtro",
+          "start": 44.102,
+          "end": 44.427
+        },
+        {
+          "text": "estricto",
+          "start": 44.44,
+          "end": 44.902
+        },
+        {
+          "text": "y",
+          "start": 44.915,
+          "end": 44.978
+        },
+        {
+          "text": "cero",
+          "start": 44.99,
+          "end": 45.24
+        },
+        {
+          "text": "bucles",
+          "start": 45.252,
+          "end": 45.627
+        },
+        {
+          "text": "ciegos",
+          "start": 45.64,
+          "end": 46.228
+        },
+        {
+          "text": "En",
+          "start": 47.09,
+          "end": 47.302
+        },
+        {
+          "text": "Byte",
+          "start": 47.315,
+          "end": 47.515
+        },
+        {
+          "text": "Versus",
+          "start": 47.528,
+          "end": 47.94
+        },
+        {
+          "text": "A",
+          "start": 47.953,
+          "end": 48.003
+        },
+        {
+          "text": "I",
+          "start": 48.015,
+          "end": 48.053
+        },
+        {
+          "text": "la",
+          "start": 48.065,
+          "end": 48.152
+        },
+        {
+          "text": "desmontamos",
+          "start": 48.165,
+          "end": 48.815
+        },
+        {
+          "text": "paso",
+          "start": 48.828,
+          "end": 49.115
+        },
+        {
+          "text": "a",
+          "start": 49.127,
+          "end": 49.165
+        },
+        {
+          "text": "paso",
+          "start": 49.177,
+          "end": 49.74
+        }
+      ]
+    }
+  ]
+}
